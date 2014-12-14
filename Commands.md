@@ -1,5 +1,10 @@
 Here is a place for useful custom commands. Share what you got!
 
+There are multiple ways to use these commands:
+* Open the console in ranger by typing ":" and enter the command by hand
+* Bind the command to a key or key combination by running the command ```map <keys> <command>```, for example: ```map ZZ quit```
+* Place the command into your ~/.config/ranger/rc.conf file so they are executed when ranger starts.
+
 ### Quick editing rc.conf
 
 ```map X chain shell vim -p ~/.config/ranger/rc.conf %rangerdir/config/rc.conf; source ~/.config/ranger/rc.conf```
