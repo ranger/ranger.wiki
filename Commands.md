@@ -10,3 +10,10 @@ Explanation: By starting the binding with a "chain" command, we can supply multi
 ```map cw eval fm.execute_console("bulkrename") if fm.thisdir.marked_items else fm.open_console("rename ")```
 
 When typing cw, usually the console is opened with the content "rename " for quick renaming.  But ranger includes a feature for quickly renaming multiple files at once, the so-called "bulkrename" command.  The mapping above will check whether you have any selected files in the current directory and pick the appropriate renaming method.
+
+### Go to currently played song in MPD
+```map go eval from ranger.ext.spawn import spawn; fm.select_file("/media/external/music/" + spawn("mpc -f %file% | head -1"))```
+
+This command moves to the song that is currently played in MPD, the music player daemon.  You have to specify the root directory of MPD in the command.  Here is a version that extracts the root directory from /etc/mpd.conf, but it may be unreliable:
+
+```map go eval from ranger.ext.spawn import spawn; fm.select_file(spawn("grep music_directory /etc/mpd.conf | grep -oP '(?<=\").*(?=\")'").strip() + "/" + spawn("mpc -f %file% | head -1"))```
