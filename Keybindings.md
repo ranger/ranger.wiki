@@ -16,4 +16,4 @@ When typing cw, usually the console is opened with the content "rename " for qui
 
 This command moves to the song that is currently played in MPD, the music player daemon.  You have to specify the root directory of MPD in the command.  Here is a version that extracts the root directory from /etc/mpd.conf, but it may be unreliable:
 
-```map go eval from ranger.ext.spawn import spawn; fm.select_file(spawn("grep music_directory /etc/mpd.conf | grep -oP '(?<=\").*(?=\")'").strip() + "/" + spawn("mpc -f %file% | head -1"))```
+```map go eval from ranger.ext.spawn import spawn; fm.select_file(spawn("grep ^music_directory /etc/mpd.conf | grep -oP '(?<=\").*(?=\")'").strip() + "/" + spawn("mpc -f %file% | head -1"))```
