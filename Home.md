@@ -1,4 +1,6 @@
-Welcome to the ranger wiki!
+## Welcome to the ranger wiki!
+
+A good place to start is the [[official user guide|Official User Guide]].  Then there are some places for exchanging ranger customizations:
 
 * [[Custom commands|Commands]]
 * [[Custom key bindings|Keybindings]]
