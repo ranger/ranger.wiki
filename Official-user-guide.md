@@ -142,6 +142,15 @@ use it. Simply saying: if you can convert a file to a jpg, `ranger` is
 able to show a graphical preview for it. Videos, PDFs, all sort of
 files.
 
+Rifle
+=====
+
+`rifle` is a powerful smart file opener bundled with `ranger`. It
+tries to guess with what program it should open a given file based on
+its MIME type, extension, the available programs and a few other
+factors. It is configured with the `rifle.conf` file. It is used by
+`ranger` internally but may be used as a standalone program too.
+
 More tips
 =========
 
@@ -186,3 +195,24 @@ if empty. The `title` field is mandatory for this to work.
 `:meta` stores the metadata in the ".metadata.json" file for each
 directory in which it is used.
 
+Directory flattening
+--------------------
+
+If you're browsing a moderetely nested directory tree, you may find
+`:flat` useful. It allows to browse a directory tree in a linear
+fashion: all the files up to the n-th level are shown together. It's a
+bit hard to explain so just call `:flat 1` and observe what happens.
+The argument is the maximum number of directories to flatten. Pass -1
+for no limit (use with caution!) and 0 to disable `:flat`.
+
+Bulk renaming
+-------------
+
+`ranger` supports bulk file renaming with the `:bulkrename` command.
+Mark the files that you want to rename and call `:bulkrename`. It
+should open a file containing a list of these files in your text
+editor (determined with `rifle`). You may freely change the names in
+that file. When you are done, save the file and close the editor.
+`ranger` will show you a preview of what will happen in a few moments.
+
+`:bulkrename` works great with `:flat`!
