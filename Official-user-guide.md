@@ -186,7 +186,7 @@ moment of writing this guide, there are 3 linemodes:
 -   `permissions`: file permissions are displayed next to the files,
 -   `metatitle`: see below.
 
-The last line mode, `metatitle`, is extremely handy for oganizing all
+The last line mode, `metatitle`, is extremely handy for organizing all
 sorts of documents: books, movies, pictures and more. It displays the
 files based on their metadata. The current format is:
 `[[year - ]title] alignment [authors]`. Bracketed content is ignored
