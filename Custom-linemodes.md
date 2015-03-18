@@ -60,8 +60,7 @@ class MyLinemode(LinemodeBase):
         return file.relative_path + " (" + metadata.comment + ")"
 
     def infostring(self, file, metadata):
-        from os import environ
-        return environ['USER']
+        return file.user
 ```
 
 To actually see it in action, you need to tag some files with the "comment" tag using `:meta` and set an appropriate linemode:
