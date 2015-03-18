@@ -180,7 +180,7 @@ current file to "a very interesting title".
 
 `:meta` is most commonly used in conjunction with `:linemode`. The
 built-in linemodes are bound to "M" followed by some letter. At the
-moment of writing this guide, there are 3 linemodes:
+moment of writing this guide, there are 3 built-in linemodes:
 
 -   `filename`: no metadata, the default mode of ranger,
 -   `permissions`: file permissions are displayed next to the files,
@@ -190,7 +190,9 @@ The last line mode, `metatitle`, is extremely handy for organizing all
 sorts of documents: books, movies, pictures and more. It displays the
 files based on their metadata. The current format is:
 `[[year - ]title] alignment [authors]`. Bracketed content is ignored
-if empty. The `title` field is mandatory for this to work.
+if empty. The `title` field is mandatory for this to work. To define
+a custom linemode, please refer to this page:
+[[Custom linemodes|Custom linemodes]].
 
 `:meta` stores the metadata in the ".metadata.json" file for each
 directory in which it is used.
