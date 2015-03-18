@@ -36,8 +36,7 @@ Now we will define two methods, one for each side of the line. Each takes two ar
     def filetitle(self, file, metadata):
         return file.relative_path + " (" + metadata.comment + ")"
     def infostring(self, file, metadata):
-        from os import environ
-        return environ['USER']
+        return file.user
 ```
 
 It's almost over. What's left is registering the brand new linemode:
