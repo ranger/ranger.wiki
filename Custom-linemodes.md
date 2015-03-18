@@ -43,7 +43,7 @@ Now we will define two methods, one for each side of the line. Each takes two ar
 It's almost over. What's left is registering the brand new linemode:
 
 ```Python
-register_linemode = MyLinemode
+register_linemode(MyLinemode)
 ```
 
 To summarize:
