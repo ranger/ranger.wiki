@@ -1,3 +1,17 @@
+* Hooks
+
+There are a few functions/methods in ranger's code specifically designed to be overwritten, or "monkey patched" by the user:
+
+  * ranger.api.hook_init
+  * ranger.api.hook_ready
+  * ranger.container.directory.accept_file
+
+And there is ranger.api.register_linemode(), a function that enables the user to add custom linemodes.
+
+See =pydoc ranger.api= and doc/examples/plugin_hello_world.py for more information.
+
+* Signals
+
 There are certain objects which emit signals.  You can bind your own functions to those signals with e.g. =<object>.signal_bind("<signal>", <function>)= and they will be run whenever that signal is emitted.  See =pydoc ranger.ext.signals= for details.
 
 This is a list of all signals.  See also =grep "signal_emit" -Inr ranger/*=
