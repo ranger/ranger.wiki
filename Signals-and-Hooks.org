@@ -1,0 +1,20 @@
+There are certain objects which emit signals.  You can bind your own functions to those signals with e.g. =<object>.signal_bind("<signal>", <function>)= and they will be run whenever that signal is emitted.  See =pydoc ranger.ext.signals= for details.
+
+This is a list of all signals.  See also =grep "signal_emit" -Inr ranger/*=
+
+|object|signal|when|
+|------+------|---------|
+|fm|execute.before|before a file is executed|
+|fm|execute.after|after a file is executed|
+|fm|tab.change|moving to a different tab|
+|fm|runner.execute.before|before fm.run()|
+|fm|runner.execute.after|after fm.run()|
+|fm|move|when moving cursor to another file|
+|fm|cd|when changing the directory|
+|fm.settings|setopt|when changing any option|
+|fm.settings|setopt.<settingname>|when changing a specific option|
+|CommandLoader|before|right after starting a command with CommandLoader|
+|CommandLoader|after|after finishing a command with CommandLoader|
+|CommandLoader|pause|on pausing a command execution|
+|CommandLoader|unpause|on resuming a command execution|
+|CommandLoader|destroy|on finishing or stopping a command execution|
