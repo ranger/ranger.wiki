@@ -6,6 +6,11 @@ A good place to start is the [[official user guide|Official User Guide]].  Then 
 * [[Custom key bindings|Keybindings]]
 * [[Custom linemodes|Custom linemodes]]
 
+More guides:
+
+* [[Enabling Video Previews|Video Previews]]
+* [[Signals and Hooks|Signals and Hooks]]
+
 See also:
 
 * [[ArchWiki page|https://wiki.archlinux.org/index.php/Ranger]]
