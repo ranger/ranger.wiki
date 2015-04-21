@@ -62,6 +62,34 @@ class MyLinemode(LinemodeBase):
         return file.user
 ```
 
+And here is how the above linemode would look as a plugin in ranger's config directory:
+```Python
+import ranger.api
+import ranger.core.linemode
+
+class MyLinemode(ranger.core.linemode.LinemodeBase):
+    name = "awesome_linemode"
+
+    uses_metadata = True
+    required_metadata = ["comment"]
+
+    def filetitle(self, file, metadata):
+        return file.relative_path + " (" + metadata.comment + ")"
+
+    def infostring(self, file, metadata):
+        return file.user
+
+old_hook_ready = ranger.api.hook_ready
+
+def hook_ready(fm):
+    ranger.core.linemode.MyLinemode = MyLinemode
+    ranger.api.register_linemode(MyLinemode)
+    return old_hook_ready(fm)
+
+ranger.api.hook_ready = hook_ready
+```
+
+
 To actually see it in action, you need to tag some files with the "comment" tag using `:meta` and set an appropriate linemode:
 
     :meta comment sweet cats
