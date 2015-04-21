@@ -106,6 +106,7 @@ class fzf_select(Command):
     See: https://github.com/junegunn/fzf
     """
     def execute(self):
+        import subprocess
         if self.quantifier:
             # match only directories
             command="find -L . \( -path '*/\.*' -o -fstype 'dev' -o -fstype 'proc' \) -prune \
