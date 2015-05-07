@@ -126,7 +126,7 @@ class fzf_select(Command):
 ```
 
 ### tmsu integration
-```
+```python
 class tmsu_tag(Command):
     """:tmsu_tag
 
