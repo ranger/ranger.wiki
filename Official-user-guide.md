@@ -62,19 +62,16 @@ It's quite common to use `ranger --copy-config=all` to copy the
 default config files to `~/.config/ranger` and modify them there. Be
 aware that `ranger` reads both the global config and the user's one
 (in that order). It allows the user to maintain only a small config
-which sets only the things not set in the default one. If you want to
-disable loading of the global config (i.e. load only the user's
-config), you may set the environmental variable
-`RANGER_LOAD_DEFAULT_RC` to `FALSE` but you should be aware that if
-you update `ranger`, the new options will not get set unless you
-update your config too manually. It is not the case if the default
-config is being loaded too, as it will be updated automatically.
+which sets only the things not set in the default one.
 
-It's usually a good idea to copy the configs (giving you access to the
-excellent in-line documentation), but to remove all options you don't
-plan to change. This has the advantage of tweaking `ranger` to your
-needs while keeping its startup time optimal. You also won't miss out on
-new features that may be added in future versions.
+The best practice is to only add the options/keybindings you actually want to
+change to your rc.conf, rather than to have a complete copy of the default
+rc.conf.  This eliminates the need to update your config manually and gives you
+the benefits from new options/keybindings of future ranger versions.
+If you want to keep the full rc.conf though, you may want to set the
+environment variable `RANGER_LOAD_DEFAULT_RC` to `FALSE` to avoid loading
+*both* the default and your own rc.conf.  In this case you have to update your
+config manually though.
 
 File operations
 ===============
