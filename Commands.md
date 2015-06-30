@@ -136,5 +136,5 @@ class tmsu_tag(Command):
     def execute(self):
         cf = self.fm.thisfile
 
-        self.fm.run("tmsu tag {0} {1}".format(cf.basename, self.rest(1)))
+        self.fm.run("tmsu tag \"{0}\" {1}".format(cf.basename, self.rest(1)))
 ```
