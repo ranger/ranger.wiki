@@ -1,6 +1,10 @@
 Here's a place for your custom commands!
 
-You can place these commands into your ~/.config/ranger/commands.py file.
+You can place these commands into your ~/.config/ranger/commands.py file. Note: You always need to import ranger.api.commands here to get the Command class:
+
+```python
+from ranger.api.commands import *
+```
 
 ### upload files
 
