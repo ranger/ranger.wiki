@@ -1,0 +1,25 @@
+Since 1.6.0, ranger can preview images in full color.  This works by calling a program named `w3mimgdisplay` that's included in the [w3m web browser](http://w3m.sourceforge.net/), which draws images directly into the terminal.
+
+If you use [iTerm2](https://iterm2.com/), a Mac OS X terminal replacement, you can enable a method that takes advantage of the built-in drawing functionality so you won't need w3m.
+
+Steps to enable it:
+
+With w3mimgdisplay
+------------------
+
+* Get a compatible terminal.  Terminals that are known to work are *rxvt-unicode*, *xterm*.
+* install w3m with the image drawing feature.  On Arch Linux, the package is called "w3m", on Debian it's "w3m-img".
+* Add the line `set preview_images true` to your `~/.config/ranger/rc.conf`.
+* Restart ranger and navigate to an image file. \o/
+
+With iTerm2
+-----------
+
+* Add the line `set preview_images true` to your `~/.config/ranger/rc.conf`.
+* Add the line `set preview_images_method iterm2` to your `~/.config/ranger/rc.conf`.
+* Restart ranger and navigate to an image file. \o/
+
+Troubleshooting
+---------------
+
+Sometimes black stripes are drawn over the images when using w3mimgdisplay.  This is due to the unreliable drawing mechanism, and for some people it helps to set the option `draw_borders` to true.
