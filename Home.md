@@ -8,7 +8,7 @@ A good place to start is the [[official user guide|Official User Guide]].  Then 
 
 More guides:
 
-* [[Enabling Video Previews|Video Previews]]
+* [[Enabling Video Previews|Video Previews]] and [[Image Previews]]
 * [[Signals and Hooks|Signals and Hooks]]
 
 See also:
