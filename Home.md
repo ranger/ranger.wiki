@@ -10,7 +10,7 @@ More guides:
 
 * [[Enabling Video Previews|Video Previews]] and [[Image Previews]]
 * [[Signals and Hooks|Signals and Hooks]]
-* [[Enabling git/mercurial/bazaar integration||VCS integration]]
+* [[Enabling git/mercurial/bazaar integration|VCS integration]]
 
 See also:
 
