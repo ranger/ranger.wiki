@@ -15,6 +15,8 @@ With w3mimgdisplay
 With iTerm2
 -----------
 
+**NOTE: You need at least iTerm2 version 2.9 for the image preview feature to work.**
+
 * Add the line `set preview_images true` to your `~/.config/ranger/rc.conf`.
 * Add the line `set preview_images_method iterm2` to your `~/.config/ranger/rc.conf`.
 * Restart ranger and navigate to an image file. \o/
