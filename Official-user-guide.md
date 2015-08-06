@@ -60,7 +60,7 @@ Configuration files
 
 It's quite common to use `ranger --copy-config=all` to copy the
 default config files to `~/.config/ranger` and modify them there. Be
-aware that for `rc.conf` and `commands.py`, `ranger` reads both the global and
+aware that for `rc.conf` and `commands.py`, ranger reads *both* the global *and*
 the user's config (in that order). It allows the user to maintain only a small
 config which sets only the things not set in the default one.  For `scope.sh`
 and `rifle.conf`, ranger reads *either* the users *or* the global config.
