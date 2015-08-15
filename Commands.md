@@ -8,15 +8,39 @@ from ranger.api.commands import *
 
 ### upload files
 
-This command may be used for quickly uploading a file to a server via scp and displaying the URL in ranger afterwards.
+This command may be used for quickly uploading a file to a server via scp.
 
 ```python
-import urllib.parse
 class up(Command):
     def execute(self):
-        fname = self.fm.thisfile.basename
-        self.fm.execute_command(["scp", fname, "host:/the/desired/directory"])
-        self.fm.notify("http://yourdomain/path/%s" % urllib.parse.quote_plus(fname))
+        if self.arg(1):
+            scpcmd = ["scp", "-r"]
+            scpcmd.extend([f.realpath for f in self.fm.thistab.get_selection()])
+            scpcmd.append(self.arg(1))
+            self.fm.execute_command(scpcmd)
+            self.fm.notify("Uploaded!")
+
+
+    def tab(self):
+        import os.path
+        try:
+            import paramiko
+        except ImportError:
+            """paramiko not installed"""
+            return
+
+        try:
+            with open(os.path.expanduser("~/.ssh/config")) as file:
+                paraconf = paramiko.SSHConfig()
+                paraconf.parse(file)
+        except IOError:
+            """cant open ssh config"""
+            return
+
+        hosts = paraconf.get_hostnames()
+        # remove any wildcard host settings since they're not real servers
+        hosts.discard("*")
+        return (self.start(1) + host + ":" for host in hosts)
 ```
 
 ### Visit frequently used directories
