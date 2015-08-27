@@ -7,7 +7,7 @@ Steps to enable it:
 With w3mimgdisplay
 ------------------
 
-* Get a compatible terminal.  Terminals that are known to work are *rxvt-unicode*, *xterm*.
+* Get a compatible terminal.  Terminals that are known to work are *rxvt-unicode*, *xterm* and *st* (at least since st 0.6).
 * install w3m with the image drawing feature.  On Arch Linux, the package is called "w3m", on Debian it's "w3m-img".
 * Add the line `set preview_images true` to your `~/.config/ranger/rc.conf`.
 * Restart ranger and navigate to an image file. \o/
