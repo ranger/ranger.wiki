@@ -97,6 +97,11 @@ prinft %c | xargs rm` command allows you to delete multiple files in
 multiple directories. Remember to clear the buffer once you're done
 using "ud"/"uy".)
 
+If you'd like to copy files from one ranger instance to another, type
+`:save_copy_buffer` in one and `:load_copy_buffer` in the other ranger
+instance.  This method can also be used to export a list of files.  They are
+saved in the file `~/.config/ranger/copy_buffer`.
+
 Tabs
 ====
 
