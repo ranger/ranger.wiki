@@ -10,6 +10,7 @@ With w3mimgdisplay
 * Get a compatible terminal.  Terminals that are known to work are *rxvt-unicode*, *xterm* and *st* (at least since st 0.6).
 * install w3m with the image drawing feature.  On Arch Linux, the package is called "w3m", on Debian it's "w3m-img".
 * Add the line `set preview_images true` to your `~/.config/ranger/rc.conf`.
+* Get the `scope.sh` configuration file by running `ranger --copy-config=scope`
 * Restart ranger and navigate to an image file. \o/
 
 With iTerm2
@@ -25,3 +26,5 @@ Troubleshooting
 ---------------
 
 Sometimes black stripes are drawn over the images when using w3mimgdisplay.  This is due to the unreliable drawing mechanism, and for some people it helps to set the option `draw_borders` to true.
+
+If your image previews broke after upgrading ranger's git after september 2015, you need to update scope.sh for image previewsd to work.  See https://github.com/hut/ranger/wiki/Upgrading#image-previews-stopped-working-after-updating-ranger-git
