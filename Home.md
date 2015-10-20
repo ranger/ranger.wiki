@@ -12,6 +12,10 @@ More guides:
 * [[Signals and Hooks|Signals and Hooks]]
 * [[Enabling git/mercurial/bazaar integration|VCS integration]]
 
+If you upgraded ranger and something stopped working, check:
+
+* [[Upgrading problems|Upgrading]]
+
 See also:
 
 * [[ArchWiki page|https://wiki.archlinux.org/index.php/Ranger]]
