@@ -28,3 +28,16 @@ Troubleshooting
 Sometimes black stripes are drawn over the images when using w3mimgdisplay.  This is due to the unreliable drawing mechanism, and for some people it helps to set the option `draw_borders` to true.
 
 If your image previews broke after upgrading ranger's git after september 2015, you need to update scope.sh for image previewsd to work.  See https://github.com/hut/ranger/wiki/Upgrading#image-previews-stopped-working-after-updating-ranger-git
+
+ASCII previews
+--------------
+
+For the old school ASCII art previews, mainly you need to get a current scope.sh configuration file, e.g. by executing `ranger --copy-config=scope`.  It should work with a default rc.conf, but if you have changed it previously, you should make sure that you have these settings:
+
+```
+set preview_images false
+set use_preview_script true
+set preview_script ~/path/to/your/scope.sh
+```
+
+`set preview_images false` is necessary because otherwise ranger might use full color previews instead.
