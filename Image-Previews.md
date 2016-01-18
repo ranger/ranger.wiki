@@ -32,8 +32,11 @@ If your image previews broke after upgrading ranger's git after september 2015, 
 ASCII previews
 --------------
 
-For the old school ASCII art previews, mainly you need to get a current scope.sh configuration file, e.g. by executing `ranger --copy-config=scope`.  It should work with a default rc.conf, but if you have changed it previously, you should make sure that you have these settings:
+Oldschool ASCII art previews can be enabled like this:
 
+* install libcaca (or whatever package provides the "img2txt" executable)
+* get a current scope.sh config, e.g. with `ranger --copy-config=scope`
+* The following `~/.config/ranger/rc.conf` settings are also essential, though the default rc.conf already includes them, so usually you don't need to change anything.
 ```
 set preview_images false
 set use_preview_script true
