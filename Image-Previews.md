@@ -27,6 +27,8 @@ Troubleshooting
 
 Sometimes black stripes are drawn over the images when using w3mimgdisplay.  This is due to the unreliable drawing mechanism, and for some people it helps to set the option `draw_borders` to true.
 
+Sometimes it helps trying a different terminal emulator.
+
 If your image previews broke after upgrading ranger's git after september 2015, you need to update scope.sh for image previewsd to work.  See https://github.com/hut/ranger/wiki/Upgrading#image-previews-stopped-working-after-updating-ranger-git
 
 ASCII previews
