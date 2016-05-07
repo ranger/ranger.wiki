@@ -166,3 +166,29 @@ class tmsu_tag(Command):
 
         self.fm.run("tmsu tag \"{0}\" {1}".format(cf.basename, self.rest(1)))
 ```
+
+## OSX - Reveal selected files in Finder
+
+The following command is useful if you need to select files and drag-and-drop them. For example, as an attachment to gmail message composer. Simply select the files, and run the command:
+
+```
+class show_files_in_finder(Command):
+    """
+    :show_files_in_finder
+
+    Present selected files in finder
+    """
+    TEMP_DIR = "/tmp/ranger_show_files"
+
+    def execute(self):
+        files = glob.glob(self.TEMP_DIR + '/*')
+        for file in files:
+            os.remove(file)
+        os.rmdir(self.TEMP_DIR)
+
+        os.makedirs(self.TEMP_DIR)
+        for file in self.fm.thistab.get_selection():
+            os.symlink(file.path, os.path.join(self.TEMP_DIR, file.basename))
+
+        self.fm.execute_command('open ' + self.TEMP_DIR)
+```
