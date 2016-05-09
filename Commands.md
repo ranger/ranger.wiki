@@ -178,17 +178,12 @@ class show_files_in_finder(Command):
 
     Present selected files in finder
     """
-    TEMP_DIR = "/tmp/ranger_show_files"
 
     def execute(self):
-        files = glob.glob(self.TEMP_DIR + '/*')
-        for file in files:
-            os.remove(file)
-        os.rmdir(self.TEMP_DIR)
-
-        os.makedirs(self.TEMP_DIR)
-        for file in self.fm.thistab.get_selection():
-            os.symlink(file.path, os.path.join(self.TEMP_DIR, file.basename))
-
-        self.fm.execute_command('open ' + self.TEMP_DIR)
+        files = ",".join(['"{0}" as POSIX file'.format(file.path) for file in self.fm.thistab.get_selection()])
+        reveal_script = "tell application \"Finder\" to reveal {{{0}}}".format(files)
+        activate_script = "tell application \"Finder\" to set frontmost to true"
+        script = "osascript -e '{0}' -e '{1}'".format(reveal_script, activate_script)
+        self.fm.notify(script)
+        subprocess.check_output(["osascript", "-e", reveal_script, "-e", activate_script])
 ```
