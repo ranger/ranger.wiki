@@ -171,7 +171,7 @@ class tmsu_tag(Command):
 
 The following command is useful if you need to select files and drag-and-drop them. For example, as an attachment to gmail message composer. Simply select the files, and run the command:
 
-```
+```python
 class show_files_in_finder(Command):
     """
     :show_files_in_finder
