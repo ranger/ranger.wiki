@@ -25,6 +25,9 @@ This is a list of all signals.  See also =grep "signal_emit" -Inr ranger/*=
 |fm|runner.execute.after|after fm.run()|
 |fm|move|when moving cursor to another file|
 |fm|cd|when changing the directory|
+|fm|loader.before|before adding a Loadable object|
+|fm|loader.after|after finishing a Loadable object, possibly with errors, but without manually canceling it|
+|fm|loader.destroy|after manually canceling a Loadable object (e.g. by typing `Ctrl+C` or `dd` in the task view (`W`))|
 |fm.settings|setopt|when changing any option|
 |fm.settings|setopt.<settingname>|when changing a specific option|
 |CommandLoader|before|right after starting a command with CommandLoader|
