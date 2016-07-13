@@ -9,4 +9,3 @@ If ranger now works for you, it means you need to update your configuration.  It
 # Image previews stopped working after updating ranger-git
 
 In September 2015, there was a backwards-incompatible change of scope.sh which broke image previewing.  To fix this, rename/delete your old `~/.config/ranger/scope.sh`, run `ranger --copy-config=scope` and, if necessary, merge your changes to scope.sh into the new version.
-1. Try running `ranger --clean`. This starts ranger without reading configuration files. If things work now, it means
