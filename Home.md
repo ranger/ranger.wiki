@@ -5,6 +5,7 @@ A good place to start is the [[official user guide|Official User Guide]].  Then 
 * [[Custom commands|Commands]]
 * [[Custom key bindings|Keybindings]]
 * [[Custom linemodes|Custom linemodes]]
+* [[Integration with other programs]]
 
 More guides:
 
