@@ -132,6 +132,8 @@ package, like `w3m-img` in Debian). While it's reliable most of the
 time, please be aware that it is a hack and may behave very strangely at
 times.
 
+Since the commit 9b73aeb `ranger` supports reliable image previews in `urxvt` and `iTerm2` terminal emulators. To enable it, set `preview_images_method` to either `urxvt` or `iTerm2`. Please refer to the documentation for further information. For the `urxvt` method to work on Arch Linux it might be needed to install the `rxvt-unicode-pixbuf` package instead of the regular `rxvt-unicode`.
+
 Custom image previews
 ---------------------
 
