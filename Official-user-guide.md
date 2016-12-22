@@ -6,8 +6,8 @@ This guide will teach you how to efficiently use `ranger`.
 User interface
 ==============
 
-The main window consists of three panels by default (it's called *Miller
-columns* by the way):
+The main window consists of three panels by default (it's called [Miller
+columns](https://en.wikipedia.org/wiki/Miller_columns) by the way):
 
 -   the middle one with the contents of the current directory,
 -   the left one shows the parent directory, with the current directory
@@ -15,7 +15,7 @@ columns* by the way):
 -   the right one serves various previews; I will tell you more about it
     later.
 
-If you're familiar with `vim`, you should feel right at home with
+If you're familiar with [vim](http://www.vim.org), you should feel right at home with
 `ranger's` UI conventions. `ranger` uses the "hjkl" keys for navigation
 and borrows many idioms from `vim`. For example: "yy" (copy line in
 `vim`) copies a file, "pp" pastes it and "dd" prepares a file to be
@@ -29,7 +29,7 @@ directory path may be seen at the top.
 For the `mc` users
 ------------------
 
-If you're familiar with `mc` (*Midnight Commander*) the first thing you
+If you're familiar with `mc` ([Midnight Commander](https://www.midnight-commander.org)) the first thing you
 may notice is the lack of the second panel for the file navigation. It
 may seem like a limitation but in most cases people use only one panel
 at a time. `ranger` allows you to create new tabs (like in a web
