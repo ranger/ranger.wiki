@@ -22,3 +22,11 @@ ranger.api.hook_init = hook_init
 ```
 
 See also [Visit frequently used directories](https://github.com/ranger/ranger/wiki/Commands#visit-frequently-used-directories) for using fasd inside ranger.
+
+# vim / neovim
+
+The following plugin let you use ranger in place of the builtin `netrw`. It's a nice alternative to the popular `NERDTree`: https://github.com/francoiscabrol/ranger.vim
+
+# kakoune
+
+This text editor has commands to quickly open ranger in Tmux panes or X11 windows: https://github.com/mawww/kakoune/blob/master/rc/extra/ranger.kak
