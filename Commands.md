@@ -62,6 +62,8 @@ class fasd(Command):
             self.fm.cd(directory)
 ```
 
+See also [Integration with other programs](https://github.com/ranger/ranger/wiki/Integration-with-other-programs#fasd) for logging opened files to fasd.
+
 ### mkcd (mkdir + cd)
 
 ```python
