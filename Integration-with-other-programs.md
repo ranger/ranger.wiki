@@ -20,3 +20,5 @@ def hook_init(fm):
 
 ranger.api.hook_init = hook_init
 ```
+
+See also [Visit frequently used directories](https://github.com/ranger/ranger/wiki/Commands#visit-frequently-used-directories) for using fasd inside ranger.
