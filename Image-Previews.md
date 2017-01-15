@@ -31,7 +31,7 @@ Sometimes it helps trying a different terminal emulator.
 
 w3mimgdisplay appears not to work with compositing managers like xcompmgr.
 
-If your image previews broke after upgrading ranger's git after september 2015, you need to update scope.sh for image previewsd to work.  See https://github.com/hut/ranger/wiki/Upgrading#image-previews-stopped-working-after-updating-ranger-git
+If your image previews broke after upgrading ranger's git after september 2015, you need to update scope.sh for image previews to work.  See https://github.com/hut/ranger/wiki/Upgrading#image-previews-stopped-working-after-updating-ranger-git
 
 ASCII previews
 --------------
