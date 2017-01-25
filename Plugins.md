@@ -1,3 +1,8 @@
 Here's a place for your custom plugins!
 
 Add the plugins to the directory `~/.config/ranger/plugins/`.
+
+## git annex plugin
+https://github.com/matze/ranger-annex
+## plugin directory diff
+https://github.com/alex8866/eranger/blob/master/ranger/config/plugins/plugin_direcory_diff.py
