@@ -48,7 +48,6 @@ class up(Command):
 This command uses [fasd](https://github.com/clvv/fasd) to jump to a frequently visited directory with a given substring of its path.
 
 ```python
-import subprocess
 class fasd(Command):
     """
     :fasd
@@ -56,6 +55,7 @@ class fasd(Command):
     Jump to directory using fasd
     """
     def execute(self):
+        import subprocess
         arg = self.rest(1)
         if arg:
             directory = subprocess.check_output(["fasd", "-d"]+arg.split(), universal_newlines=True).strip()
