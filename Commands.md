@@ -6,7 +6,7 @@ You can place these commands into your ~/.config/ranger/commands.py file. Note: 
 from ranger.api.commands import *
 ```
 
-### upload files
+## upload files
 
 This command may be used for quickly uploading a file to a server via scp.
 
@@ -43,7 +43,7 @@ class up(Command):
         return (self.start(1) + host + ":" for host in hosts)
 ```
 
-### Visit frequently used directories
+## Visit frequently used directories
 
 This command uses [fasd](https://github.com/clvv/fasd) to jump to a frequently visited directory with a given substring of its path.
 
@@ -64,7 +64,7 @@ class fasd(Command):
 
 See also [Integration with other programs](https://github.com/ranger/ranger/wiki/Integration-with-other-programs#fasd) for logging opened files to fasd.
 
-### mkcd (mkdir + cd)
+## mkcd (mkdir + cd)
 
 ```python
 class mkcd(Command):
@@ -122,7 +122,7 @@ class toggle_flat(Command):
 ```
 
 
-### fzf integration
+## fzf integration
 
 ```python
 class fzf_select(Command):
@@ -155,7 +155,7 @@ class fzf_select(Command):
                 self.fm.select_file(fzf_file)
 ```
 
-### tmsu integration
+## tmsu integration
 ```python
 class tmsu_tag(Command):
     """:tmsu_tag
