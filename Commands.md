@@ -154,7 +154,7 @@ class fzf_select(Command):
             else:
                 self.fm.select_file(fzf_file)
 ```
-Now, simply bind this function to a key, by adding this to your ~/.config/ranger/rc.conf: map <C-f> fzf_select
+Now, simply bind this function to a key: `map <C-f> fzf_select`
 
 ## tmsu integration
 ```python
