@@ -2,10 +2,11 @@
 
 A good place to start is the [[official user guide|Official User Guide]].  Then there are some places for exchanging ranger customizations:
 
-* [[Custom commands|Commands]]
 * [[Custom key bindings|Keybindings]]
 * [[Custom linemodes|Custom linemodes]]
-* [[Integration with other programs]]
+* [[Custom commands and program integrations|Commands]]
+* [[Non-command integrations with other programs|Integration with other programs]]
+* [[Ranger Plugins|Plugins]]
 
 More guides:
 
