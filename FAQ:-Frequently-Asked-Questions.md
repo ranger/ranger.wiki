@@ -1,10 +1,10 @@
 ## Why is my text editor opening a new file "--" instead of the file I want?
 
-Your program of choice (PoC) likely does not support the `--` flag.
+Your editor of choice (EoC) likely does not support the `--` flag.
 
 The `--` flag tells most programs that everything following it is a filename. This is as security feature to prevent accidental application of flags when they are not wanted _(Example: `$EDITOR -- -V` will open a new file named `-V`)_.
 
-If your PoC is opening `--` as a file, you can either change rifle.conf to not use `--`, or you could submit a patch to your PoC to support use of the `--` flag. It is highly recommended to submit a patch to your EoC.
+If your EoC is opening `--` as a file, you can either change rifle.conf to not use `--`, or you could submit a patch to your EoC to support use of the `--` flag. It is highly recommended to submit a patch to your EoC.
 
 **[BEWARE]** Should you choose to edit your rifle.conf, know that you are putting yourself at some level of risk of unforeseen bugs with rifle/ranger!
 
