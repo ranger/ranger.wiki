@@ -2,7 +2,7 @@
 
 Your program of choice (PoC) likely does not support the -- flag.
 
-The -- flag tells most programs that everything following it is a filename. This is as security feature to prevent accidental application of flags when they are not wanted _(Example: "$EDITOR -- -V"will open a new file named -V)_.
+The -- flag tells most programs that everything following it is a filename. This is as security feature to prevent accidental application of flags when they are not wanted _(Example: "$EDITOR -- -V" will open a new file named -V)_.
 
 If your PoC is opening -- as a file, you can either change rifle.conf to not use --, or you could submit a patch to your PoC to support use of the -- flag. It is highly recommended to submit a patch to your EoC.
 
