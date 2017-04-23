@@ -13,7 +13,6 @@ More guides:
 * [[Enabling Video Previews|Video Previews]] and [[Image Previews]]
 * [[Signals and Hooks|Signals and Hooks]]
 * [[Enabling git/mercurial/bazaar integration|VCS integration]]
-* [[Integrating File-Search with fzf]]
 
 If you upgraded ranger and something stopped working, check:
 
