@@ -193,10 +193,6 @@ class show_files_in_finder(Command):
 
 ## the_silver_searcher (Ag) integration
 Use Ag to search files and display results in ranger's pager
-NOTE: You may need to add the following line to your commands.py:
-```python
-import re
-```
 
 ```python
 class ag(Command):
@@ -317,4 +313,9 @@ class ag(Command):
         if flg[0] == '-' and flg[1] in 'flvgprw':
             cmd += ' ' + flg
         return ['{} {}'.format(cmd, p) for p in reversed(ag.patterns)]
+```
+
+NOTE: You may need to add the following line to your commands.py:
+```python
+import re
 ```
