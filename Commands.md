@@ -193,8 +193,12 @@ class show_files_in_finder(Command):
 
 ## the_silver_searcher (Ag) integration
 Use Ag to search files and display results in ranger's pager
-
+NOTE: You may need to add the following line to your commands.py:
+```python
+import re
 ```
+
+```python
 class ag(Command):
     """:ag 'regex'
     Looks for a string in all marked paths or current dir
