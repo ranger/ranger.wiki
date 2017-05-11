@@ -191,6 +191,21 @@ class show_files_in_finder(Command):
         subprocess.check_output(["osascript", "-e", reveal_script, "-e", activate_script])
 ```
 
+or
+
+```python
+class show_files_in_finder(Command):
+    """
+    :show_files_in_finder
+
+    Present selected files in finder
+    """
+
+    def execute(self):
+        self.fm.run('open .', flags='f')
+
+```
+
 ## the_silver_searcher (Ag) integration [Not production ready]
 Use Ag to search files and display results in ranger's pager
 
