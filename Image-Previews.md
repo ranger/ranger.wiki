@@ -32,6 +32,105 @@ With iTerm2
 * Add the line `set preview_images_method iterm2` to your `~/.config/ranger/rc.conf`.
 * Restart ranger and navigate to an image file. \o/
 
+With mpv
+--------
+
+**NOTE: You need at least mpv version 0.25 for the below method to work.**
+
+**NOTE: Requires modification of ranger itself.**
+
+The mpv image preview method allows ranger to control an external client for viewing media. The benefit of this approach is that both images and videos share a single, separate window. Some changes are planned, so this method is not included in ranger yet. If you would like to make the changes youself, here are the steps. The rest of this section assumes `$ranger` is the location of your copy of ranger, not your configuration.
+
+* Add the following lines to the end of `$ranger/etc/img_display.py`:
+```
+import subprocess
+import json
+import atexit
+import socket
+from pathlib import Path
+
+import logging
+from logging import info
+import traceback
+
+class MPVImageDisplayer(ImageDisplayer):
+    """Implementation of ImageDisplayer using mpv, a general media viewer.
+    Opens media in a separate X window.
+
+    mpv 0.25+ needs to be installed for this to work.
+    """
+
+    def _send_command(self, path, sock):
+
+        message = '{"command": ["raw","loadfile",%s]}\n' % json.dumps(path)
+        s = socket.socket(socket.AF_UNIX, socket.SOCK_STREAM)
+        s.connect(str(sock))
+        info('-> ' + message)
+        s.send(message.encode())
+        message = s.recv(1024).decode()
+        info('<- ' + message)
+
+    def _launch_mpv(self, path, sock):
+
+        proc = Popen([
+            * os.environ.get("MPV", "mpv").split(),
+            "--no-terminal",
+            "--force-window",
+            "--input-ipc-server=" + str(sock),
+            "--image-display-duration=inf",
+            "--loop-file=inf",
+            "--no-osc",
+            "--no-input-default-bindings",
+            "--keep-open",
+            "--idle",
+            "--",
+            path,
+        ])
+
+        @atexit.register
+        def cleanup():
+            proc.terminate()
+            sock.unlink()
+
+    def draw(self, path, start_x, start_y, width, height):
+
+        path = os.path.abspath(path)
+        cache = Path(os.environ.get("XDG_CACHE_HOME", "~/.cache")).expanduser()
+        cache = cache / "ranger"
+        cache.mkdir(exist_ok=True)
+        sock = cache / "image-slave.sock"
+
+        try:
+            self._send_command(path, sock)
+        except (ConnectionRefusedError, FileNotFoundError):
+            info('LAUNCHING ' + path)
+            self._launch_mpv(path, sock)
+        except Exception as e:
+            logging.exception(traceback.format_exc())
+            sys.exit(1)
+        info('SUCCESS')
+```
+* Edit `$ranger/core/fm.py` then search for `ImageDisplayer()` and make the following changes:
+```
+elif self.settings.preview_images_method == "urxvt-full":
+    return URXVTImageFSDisplayer()
+elif self.settings.preview_images_method == "mpv":          # add this line
+    return MPVImageDisplayer()                              # add this line
+else:
+    return ImageDisplayer()
+```
+* Ensure the following lines appear in your `~/.config/ranger/rc.conf`:
+```
+set preview_images false
+set use_preview_script true
+set preview_script ~/path/to/your/scope.sh     # or whatever your preview script is
+```
+* Restart ranger and navigate to an image file. \o/
+
+
+If you want mpv to support common image viewing features, see [this gist](https://gist.github.com/haasn/7919afd765e308fa91cbe19a64631d0f) for a sample mpv configuration.
+
+
 Troubleshooting
 ---------------
 
