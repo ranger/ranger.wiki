@@ -121,7 +121,7 @@ else:
 ```
 * Ensure the following lines appear in your `~/.config/ranger/rc.conf`:
 ```
-set preview_images false
+set preview_images true
 set use_preview_script true
 set preview_script ~/path/to/your/scope.sh     # or whatever your preview script is
 ```
