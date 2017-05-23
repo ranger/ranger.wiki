@@ -138,7 +138,7 @@ If the w3m program doesn't show images itself, then ranger won't show them eithe
 
 Sometimes black stripes are drawn over the images when using w3mimgdisplay.  This is due to the unreliable drawing mechanism, and for some people it helps to set the option `draw_borders` to true.
 
-Sometimes it helps trying a different terminal emulator.
+Sometimes it helps trying a different terminal emulator or a different displaying method.
 
 w3mimgdisplay appears not to work with compositing managers like xcompmgr.
 
