@@ -124,6 +124,7 @@ else:
 set preview_images true
 set use_preview_script true
 set preview_script ~/path/to/your/scope.sh     # or whatever your preview script is
+set preview_images_method mpv
 ```
 * Restart ranger and navigate to an image file. \o/
 
