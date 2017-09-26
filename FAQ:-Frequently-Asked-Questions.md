@@ -18,3 +18,15 @@ line 207: `label editor, !mime ^text, !ext xml|json|csv|tex|py|pl|rb|js|sh|php =
 (the lines may vary a bit)
 
 Remove the `--` from those lines, and restart ranger!
+
+## Ranger is slow, how to improve performance?
+
+### Disable previews
+
+You can either put these lines in your `~/.config/ranger/rc.conf` or toggle them during runtime with zi, zP and zp respectively.
+
+```
+set preview_images false
+set preview_directories false
+set preview_files false
+```
