@@ -6,3 +6,5 @@ By default, ranger uses `vim` as the editor and `less` as the pager.  You can ch
 export EDITOR=nano
 export PAGER=more
 ```
+
+In the same way you can change the TERMCMD and SHELL if necessary.
