@@ -76,6 +76,23 @@ config manually though.
 
 File operations
 ===============
+To open a file and let Ranger choose which program to use to open it with (via
+`rifle`), just press Enter. To choose yourself, press `r`, and either choose
+from the list or type the program you want to use. You can also use the command
+`:open_with`.
+
+To add a file handler to Ranger's repetoire, run the command `ranger
+--copy-config=rifle`, then edit the resulting file. For example, to add 
+Kolourpaint as an image editor, you could add:
+
+ 
+    mime ^image, has kolourpaint, X, flag f = kolourpaint -- "$@"
+ 
+
+The order of statements in this file reflects the order programs will be used
+and appear on the `r` list in. 
+
+
 
 To copy a file, highlight it, press "yy" to mark it for copying
 (analogously to copying a line in `vim` with "yy"), then navigate to a
