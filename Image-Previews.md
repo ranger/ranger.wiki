@@ -20,7 +20,7 @@ The image preview methods `urxvt` and `urxvt_full` can be used with the urxvt te
 
 * Run urxvt with pixbuf support (some operating systems ship it without pixbuf support, but for example ArchLinux has an AUR package called `rxvt-unicode-pixbuf` which should work)
 * Add the line `set preview_images true` to your `~/.config/ranger/rc.conf`.
-* Add the line `set preview_images_method urxvt` to your `~/.config/ranger/rc.conf`. You can also choose `urxvt_full` if you would like the image to fill the whole terminal rather than just the preview pane.
+* Add the line `set preview_images_method urxvt` to your `~/.config/ranger/rc.conf`. You can also choose `urxvt-full` if you would like the image to fill the whole terminal rather than just the preview pane.
 * Restart ranger and navigate to an image file. \o/
 
 With iTerm2
