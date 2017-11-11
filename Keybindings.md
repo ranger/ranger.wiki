@@ -11,6 +11,11 @@ Explanation: By starting the binding with a "chain" command, we can supply multi
 
 When typing cw, usually the console is opened with the content "rename " for quick renaming.  But ranger includes a feature for quickly renaming multiple files at once, the so-called "bulkrename" command.  The mapping above will check whether you have any selected files in the current directory and pick the appropriate renaming method.
 
+### Filter-as-you-type "f"
+```map f console scout -ftsea%space```
+
+Mimics the behaviour of find, but filtering files as you type.
+
 ### Go to currently played song in MPD
 ```map go eval from ranger.ext.spawn import spawn; fm.select_file("/media/external/music/" + spawn("mpc -f %file% | head -1"))```
 
