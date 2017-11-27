@@ -27,6 +27,8 @@ See also [Visit frequently used directories](https://github.com/ranger/ranger/wi
 
 The following plugin let you use ranger in place of the builtin `netrw`. It's a nice alternative to the popular `NERDTree`: https://github.com/francoiscabrol/ranger.vim
 
+An alternate plugin for neovim is [neoranger](https://github.com/Lokaltog/neoranger).
+
 # kakoune
 
 This text editor has commands to quickly open ranger in Tmux panes or X11 windows: https://github.com/mawww/kakoune/blob/master/rc/extra/ranger.kak
