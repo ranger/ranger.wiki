@@ -30,3 +30,9 @@ This command moves to the song that is currently played in MPD, the music player
 * ```map ew eval fm.run("tmux new-window 'rifle \"" + fm.thisfile.basename + "\"'")```
 
 The above three commands open the highlighted file with whatever you've told rifle to use to open it- useful if you want to open a file while still using your current ranger instance.
+
+### open detached terminal emulator for current directory
+
+```map <enter> eval fm.run("cd \"" + fm.thisdir.path + "\" && MYTERM")```
+
+Replace **MYTERM** in the above command with the terminal emulator of your choice, eg. *terminator* or *st* or *xterm* etc. This will spawn the specified terminal emulator as new window in the current directory when pressing `ENTER`.
