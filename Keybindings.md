@@ -25,8 +25,8 @@ This command moves to the song that is currently played in MPD, the music player
 
 ### tmux-related commands
 
-* ```map ef eval fm.run("tmux splitw -h 'rifle \"" + fm.thisfile.basename + "\"'")```
-* ```map ev eval fm.run("tmux splitw -v 'rifle \"" + fm.thisfile.basename + "\"'")```
-* ```map ew eval fm.run("tmux new-window 'rifle \"" + fm.thisfile.basename + "\"'")```
+* ```map ef eval import shlex; fm.run("tmux splitw -h rifle " + shlex.quote(fm.thisfile.basename))```
+* ```map ev eval import shlex; fm.run("tmux splitw -v rifle " + shlex.quote(fm.thisfile.basename))```
+* ```map ew eval import shlex; fm.run("tmux new-window rifle " + shlex.quote(fm.thisfile.basename))```
 
 The above three commands open the highlighted file with whatever you've told rifle to use to open it- useful if you want to open a file while still using your current ranger instance.
