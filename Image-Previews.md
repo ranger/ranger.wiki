@@ -119,6 +119,13 @@ elif self.settings.preview_images_method == "mpv":          # add this line
 else:
     return ImageDisplayer()
 ```
+Additionally edit the line containing `from ranger.ext.img_display import` to also import `MPVImageDisplayer`:
+```
+from ranger.ext.img_display import (W3MImageDisplayer, ITerm2ImageDisplayer,
+                                    TerminologyImageDisplayer,
+                                    URXVTImageDisplayer, URXVTImageFSDisplayer, ImageDisplayer,
+                                    MPVImageDisplayer)
+```
 * Ensure the following lines appear in your `~/.config/ranger/rc.conf`:
 ```
 set preview_images true
