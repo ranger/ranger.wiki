@@ -1,4 +1,10 @@
+# Purpose
+
+This page lists programs that people have found useful to integrate/use with ranger without implementing new commands for ranger.
+Custom commands for ranger can be found on [[another page|Commands]].
+
 # bulkrename
+
 ## Bulk
 
 Bulk is a command similar to, and more powerful than `:bulkrename`: https://github.com/alexherbo2/bulk
@@ -7,7 +13,10 @@ Bulk is a command similar to, and more powerful than `:bulkrename`: https://gith
 
 Another alternative to `:bulkrename` is [vidir](https://joeyh.name/blog/entry/unix_tools_vidir/). Bulk sounds like a more general tool but with great power comes great responsibility.
 
-# fasd
+
+# Search & Shell navigation
+
+## fasd
 
 [fasd](https://github.com/clvv/fasd) is an amazing utility that allow to quickly jump to recent files / directories.
 You can log files opened in ranger to fasd by creating ~/.config/ranger/plugins/plugin_fasd_log.py containing :
@@ -26,14 +35,16 @@ def hook_init(fm):
 ranger.api.hook_init = hook_init
 ```
 
-See also [Visit frequently used directories](https://github.com/ranger/ranger/wiki/Commands#visit-frequently-used-directories) for using fasd inside ranger.
+See also [[Visit frequently used directories|Commands#visit-frequently-used-directories]] for using fasd inside ranger.
 
-# vim / neovim
+
+# Editors
+## vim / neovim
 
 The following plugin let you use ranger in place of the builtin `netrw`. It's a nice alternative to the popular `NERDTree`: https://github.com/francoiscabrol/ranger.vim
 
 An alternate plugin for neovim is [neoranger](https://github.com/Lokaltog/neoranger).
 
-# kakoune
+## kakoune
 
 This text editor has commands to quickly open ranger in Tmux panes or X11 windows: https://github.com/mawww/kakoune/blob/master/rc/extra/ranger.kak
