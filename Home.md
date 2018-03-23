@@ -4,7 +4,7 @@ A good place to start is the [[official user guide|Official User Guide]] and [[F
 
 * [[Custom key bindings|Keybindings]]
 * [[Custom linemodes|Custom linemodes]]
-* [[Custom commands and program integrations|Commands]]
+* [[Custom commands and program integrations|Custom Commands]]
 * [[Non-command integrations with other programs|Integration with other programs]]
 * [[Ranger Plugins|Plugins]]
 
