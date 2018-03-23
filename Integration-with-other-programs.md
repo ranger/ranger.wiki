@@ -1,7 +1,7 @@
 # Purpose
 
 This page lists programs that people have found useful to integrate/use with ranger without implementing new commands for ranger.
-Custom commands for ranger can be found on [[another page|Commands]].
+Custom commands for ranger can be found on [[another page|Custom Commands]].
 
 # bulkrename
 
