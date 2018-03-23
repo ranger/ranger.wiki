@@ -1,6 +1,11 @@
-# Bulk
+# bulkrename
+## Bulk
 
 Bulk is a command similar to, and more powerful than `:bulkrename`: https://github.com/alexherbo2/bulk
+
+## vidir
+
+Another alternative to `:bulkrename` is [vidir](https://joeyh.name/blog/entry/unix_tools_vidir/). Bulk sounds like a more general tool but with great power comes great responsibility.
 
 # fasd
 
