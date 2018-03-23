@@ -168,6 +168,86 @@ class fzf_select(Command):
 ```
 Now, simply bind this function to a key: `map <C-f> fzf_select`
 
+### Search with fd
+
+[fd](https://github.com/sharkdp/fd) is a great replacement for the venerable `find`.
+Put the following code in your `~/.config/ranger/commands.py`, if you don't have one you can get one by running `ranger --copy-config=commands`.
+Note that fd returns its results according to your locale's collating order, this is somewhat annoying if your order in ranger differs (which it probably does because `natural`'s the default).
+
+```python
+from collections import deque
+fd_deq = deque()
+class fd_search(Command):
+    """:fd_search [-d<depth>] <query>
+
+    Executes "fd -d<depth> <query>" in the current directory and focuses the
+    first match. <depth> defaults to 1, i.e. only the contents of the current
+    directory.
+    """
+
+    def execute(self):
+        import subprocess
+        from ranger.ext.get_executables import get_executables
+        if not 'fd' in get_executables():
+            self.fm.notify("Couldn't find fd on the PATH.", bad=True)
+            return
+        if self.arg(1):
+            if self.arg(1)[:2] == '-d':
+                depth = self.arg(1)
+                target = self.rest(2)
+            else:
+                depth = '-d1'
+                target = self.rest(1)
+        else:
+            self.fm.notify(":fd_search needs a query.", bad=True)
+            return
+
+        process = subprocess.Popen(['fd', depth, target],
+                    universal_newlines=True, stdout=subprocess.PIPE)
+        (search_results, _err) = process.communicate()
+        global fd_deq
+        fd_deq = deque((self.fm.thisdir.path + os.sep + rel for rel in
+            search_results.split('\n') if rel != ''))
+        if len(fd_deq) > 0:
+            self.fm.select_file(fd_deq[0])
+
+class fd_next(Command):
+    """:fd_next
+
+    Selects the next match from the last :fd_search.
+    """
+
+    def execute(self):
+        if len(fd_deq) > 1:
+            fd_deq.rotate(-1) # rotate left
+            self.fm.select_file(fd_deq[0])
+        elif len(fd_deq) == 1:
+            self.fm.select_file(fd_deq[0])
+
+class fd_prev(Command):
+    """:fd_prev
+
+    Selects the next match from the last :fd_search.
+    """
+
+    def execute(self):
+        if len(fd_deq) > 1:
+            fd_deq.rotate(1) # rotate right
+            self.fm.select_file(fd_deq[0])
+        elif len(fd_deq) == 1:
+            self.fm.select_file(fd_deq[0])
+```
+
+For convenience you can map these in your `~/.config/ranger/rc.conf`, get one with `ranger --copy-config=rc`.
+For example:
+
+```
+map <alt>/ console fd_search -d5%space # Setting the depth to a different default, omit -d if you're fine with -d1
+map <alt>n fd_next
+map <alt>p fd_prev
+```
+
+
 ### the_silver_searcher (Ag) integration [Not production ready]
 Use Ag to search files and display results in ranger's pager
 
