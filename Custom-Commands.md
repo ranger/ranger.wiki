@@ -202,12 +202,21 @@ class fd_search(Command):
             self.fm.notify(":fd_search needs a query.", bad=True)
             return
 
-        process = subprocess.Popen(['fd', depth, target],
+        # For convenience, change which dict is used as result_sep to change
+        # fd's behavior from splitting results by \0, which allows for newlines
+        # in your filenames to splitting results by \n, which allows for \0 in
+        # filenames.
+        null_sep = {'arg': '-0', 'split': '\0'}
+        nl_sep = {'arg': '', 'split': '\n'}
+        result_sep = null_sep
+
+        process = subprocess.Popen(['fd', result_sep['arg'], depth, target],
                     universal_newlines=True, stdout=subprocess.PIPE)
         (search_results, _err) = process.communicate()
         global fd_deq
         fd_deq = deque((self.fm.thisdir.path + os.sep + rel for rel in
-            search_results.split('\n') if rel != ''))
+            sorted(search_results.split(result_sep['split']), key=str.lower)
+            if rel != ''))
         if len(fd_deq) > 0:
             self.fm.select_file(fd_deq[0])
 
