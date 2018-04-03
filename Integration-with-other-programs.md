@@ -48,3 +48,10 @@ An alternate plugin for neovim is [neoranger](https://github.com/Lokaltog/neoran
 ## kakoune
 
 This text editor has commands to quickly open ranger in Tmux panes or X11 windows: https://github.com/mawww/kakoune/blob/master/rc/extra/ranger.kak
+
+# Xnview 
+
+If using Xnview with rifle, and despite forking with flag 'f', it crashes compiz/unity, try this:
+
+mime ^image, has xnview,    X, flag f = setsid xnview "@$" &> /dev/null 2>&1 & disown
+
