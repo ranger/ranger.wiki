@@ -1,1 +1,4 @@
-[Official User Guide](./Official-user-guide)
+- [ranger.github.io](https://ranger.github.io/)
+- [[Official User Guide|Official User Guide]]
+- [[FAQ|FAQ: Frequently Asked Questions]]
+- [[Plugins|Plugins]]
