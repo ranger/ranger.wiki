@@ -13,3 +13,7 @@ When you have many repositories, this command will be very slow and it makes sen
 ```
 setlocal path=/home/hut/repos/ranger vcs_aware true
 ```
+
+Four VCSs are supported: git, hg, bzr, and svn.  You can enable or disable them individually as the shipped rc.conf shows.  When enabled, there are two flag characters seen.  The first flag character reflects the state of the upstream branch corresponding to the currently checked out local branch; an `=` sign indicates they are in sync, a `>` means the local branch is ahead, `<` when the local branch is behind, and a `Y` when they have diverged.  Finally, a `⌂` character is used when the locally checked out branch does not have an "upstream branch" defined.
+
+The second flag characters reflects the status of the local branch, showing the presence of conflicted (`X`), untracked (`+`), deleted (`-`), changed (`*`), untracked (`?`), or ignored (`!`) files.
