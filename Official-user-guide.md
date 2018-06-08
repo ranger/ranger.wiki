@@ -202,10 +202,13 @@ current file to "a very interesting title".
 
 `:meta` is most commonly used in conjunction with `:linemode`. The
 built-in linemodes are bound to "M" followed by some letter. At the
-moment of writing this guide, there are 3 built-in linemodes:
+moment of writing this guide, there are 6 built-in linemodes:
 
 -   `filename`: no metadata, the default mode of ranger,
 -   `permissions`: file permissions are displayed next to the files,
+-   `fileinfo`: show file type information based on shell `file` commmand
+-   `mtime`: show the modified time of files
+-   `sizemtime`: show the size and the modified time
 -   `metatitle`: see below.
 
 The last line mode, `metatitle`, is extremely handy for organizing all
