@@ -81,7 +81,7 @@ To open a file and let Ranger choose which program to use to open it with (via
 from the list or type the program you want to use. You can also use the command
 `:open_with`.
 
-To add a file handler to Ranger's repetoire, run the command `ranger
+To add a file handler to Ranger's repertoire, run the command `ranger
 --copy-config=rifle`, then edit the resulting file. For example, to add 
 Kolourpaint as an image editor, you could add:
 
