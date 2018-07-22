@@ -18,8 +18,7 @@ columns](https://en.wikipedia.org/wiki/Miller_columns) by the way):
 If you're familiar with [vim](http://www.vim.org), you should feel right at home with
 `ranger's` UI conventions. `ranger` uses the "hjkl" keys for navigation
 and borrows many idioms from `vim`. For example: "yy" (copy line in
-`vim`) copies a file, "pp" pastes it and "dd" prepares a file to be
-moved (by being pasted somewhere else later, like with copy). The more
+`vim`) copies a file, "pp" pastes it and "dd" cuts the file. The more
 complex functions may be called from the command line invoked with ":"
 (a colon).
 
