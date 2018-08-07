@@ -98,6 +98,10 @@ To copy a file, highlight it, press "yy" to mark it for copying
 target directory (or switch a tab if you decided to do it the "`mc`
 way") and then press "pp" to paste it (again, almost like in `vim`).
 
+(To copy only the directory, filename, or file path with name as text to
+your clipboard, use "yd", "yn", and "yp" respectively.  Copying actual files
+remains internal to ranger.)
+
 Moving a file differs very little from copying it: just use "dd" instead
 of "yy" at the beginning.
 
