@@ -99,8 +99,11 @@ target directory (or switch a tab if you decided to do it the "`mc`
 way") and then press "pp" to paste it (again, almost like in `vim`).
 
 (To copy only the directory, filename, or file path with name as text to
-your clipboard — requires that [xsel](http://www.vergenet.net/~conrad/software/xsel/) is installed — use "yd", "yn", and
-"yp" respectively.  Copying actual files remains internal to ranger.)
+your clipboard — requires that [xclip](https://github.com/astrand/xclip),
+[xsel](http://www.vergenet.net/~conrad/software/xsel/) or
+[pbcopy](https://www.unix.com/man-page/all/1/pbcopy/) (in case of mac os)
+is installed — use "yd", "yn", and "yp" respectively.
+Copying actual files remains internal to ranger.)
 
 Moving a file differs very little from copying it: just use "dd" instead
 of "yy" at the beginning.
