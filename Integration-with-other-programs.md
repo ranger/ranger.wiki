@@ -35,7 +35,7 @@ def hook_init(fm):
 ranger.api.hook_init = hook_init
 ```
 
-See also [[Visit frequently used directories|Commands#visit-frequently-used-directories]] for using fasd inside ranger.
+See also [[Visit frequently used directories|Custom Commands#visit-frequently-used-directories]] for using fasd inside ranger.
 
 
 # Editors
