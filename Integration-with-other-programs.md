@@ -53,5 +53,5 @@ This text editor has commands to quickly open ranger in Tmux panes or X11 window
 
 If using Xnview with rifle, and despite forking with flag 'f', it crashes compiz/unity, try this:
 
-mime ^image, has xnview,    X, flag f = setsid xnview "@$" &> /dev/null 2>&1 & disown
+mime ^image, has xnview,    X, flag f = setsid xnview "$@" &> /dev/null 2>&1 & disown
 
