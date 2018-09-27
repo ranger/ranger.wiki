@@ -16,6 +16,11 @@ When typing cw, usually the console is opened with the content "rename " for qui
 
 Mimics the behaviour of find, but filtering files as you type.
 
+### Always fork when using "open_with"
+```map r chain draw_possible_programs; console -p10 open_with f```
+
+This adds the flag f to the command invoked with `r`, this is useful if you mostly invoke commands that have a window of their own where you can issue commands with the `r` menu, think graphical applications like a pdf reader.
+
 ### Go to currently played song in MPD
 ```map go eval from ranger.ext.spawn import spawn; fm.select_file("/media/external/music/" + spawn("mpc -f %file% | head -1"))```
 
