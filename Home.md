@@ -22,4 +22,5 @@ If you upgraded ranger and something stopped working, check:
 See also:
 
 * [[ArchWiki page|https://wiki.archlinux.org/index.php/Ranger]]
+  ⚠️ The ArchWiki contains outdated information.
 * [[dotshare.it page with some color schemes|http://dotshare.it/category/fms/ranger/]]
