@@ -8,3 +8,13 @@ export PAGER=more
 ```
 
 In the same way you can change the `TERMCMD` (superseded by config in `rifle.conf`) and `SHELL` if necessary.
+
+# Ranger shell prompt indicator
+
+An indicator can be added to your shell's prompt to show when running in a shell spawned by ranger.
+
+Add the following to your shell rc file, eg. `~/.bashrc`:
+
+```sh
+if [ -n "$RANGER_LEVEL" ]; then export PS1="[ranger]$PS1"; fi
+```
