@@ -9,6 +9,7 @@ Customization:
 - [[Image Previews|Image Previews]]
 - [[Video Previews|Video Previews]]
 - [[Version Control Integration|VCS Integration]]
+- [[Drag and Drop|Drag and Drop]]
 - [Dotshare.it custom colorschemes](http://dotshare.it/category/fms/ranger/)
 
 More customization:
