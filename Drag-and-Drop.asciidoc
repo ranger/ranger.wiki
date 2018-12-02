@@ -1,0 +1,6 @@
+Using https://github.com/mwh/dragon[dragon], you can drag and drop files in ranger.
+
+There are two ways to use dragon in ranger.
+
+* Add `map <C-d> dragon -a -x %p` to `~/.config/ranger/rc.conf`
+* Add `has dragon, X, flag f = dragon -a -x "$@"` to `~/.config/ranger/rifle.conf`
