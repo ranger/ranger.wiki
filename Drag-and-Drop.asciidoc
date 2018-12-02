@@ -2,5 +2,5 @@ Using https://github.com/mwh/dragon[dragon], you can drag and drop files in rang
 
 There are two ways to use dragon in ranger.
 
-* Adding `map <C-d> dragon -a -x %p` to `~/.config/ranger/rc.conf` maps `Ctrl-d` keyboard shortcut to `dragon -a -x %p`. (Refer to `man ranger` for the meaning of `%p`.)
+* Adding `map <C-d> dragon -a -x %p` to `~/.config/ranger/rc.conf` maps `Ctrl-d` keyboard shortcut to `dragon -a -x %p`. (Refer to `man ranger` to learn the meaning of `%p`.)
 * Add `has dragon, X, flag f = dragon -a -x "$@"` to `~/.config/ranger/rifle.conf`
