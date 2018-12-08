@@ -39,7 +39,7 @@ Just press `o` and choose preferred sorting option.
 
 Tabs:
 ----------------------------  
-`gt` (create tab)  
+`gn` (create tab)  
 `TAB` or `ALT-tabNum` (switch tab)   
 `gc`  (close current tab)  
 
