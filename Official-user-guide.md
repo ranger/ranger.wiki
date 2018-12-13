@@ -129,7 +129,7 @@ Tabs
 ====
 
 If you're working in more than one directory at a time -- and you most
-likely do -- you may create tabs for each directory to which you want to
+likely are -- you may create tabs for each directory to which you want to
 have a quick access. The tabs are numbered. To switch to the N-th tab,
 press `Alt-N`, where `N` is the tab number. If such tab does not exist
 yet, it will be created. To close a tab, press "q" (if you close the
