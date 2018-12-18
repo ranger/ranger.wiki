@@ -4,11 +4,12 @@ Add the plugins to the directory `~/.config/ranger/plugins/`.
 
 ## git annex plugin
 https://github.com/matze/ranger-annex
+
 ## plugin directory diff
 https://github.com/alex8866/eranger/blob/master/ranger/config/plugins/plugin_direcory_diff.py
 
 ## Ranger Devicons plugin ( file icon glyphs for ranger)
 https://github.com/alexanderjeurissen/ranger_devicons
 
-## [Autojump](https://github.com/wting/autojump) integration for rangera
+## [Autojump](https://github.com/wting/autojump) integration for ranger
 https://github.com/fdw/ranger-autojump
