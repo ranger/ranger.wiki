@@ -16,6 +16,12 @@ Another alternative to `:bulkrename` is [vidir](https://joeyh.name/blog/entry/un
 
 # Search & Shell navigation
 
+## autojump
+
+[autojump](https://github.com/wting/autojump) automatically tracks which directories are visited and lets you jump to them with a fuzzy search, most visited directories preferred.
+
+There's a plugin to integrate it with ranger: https://github.com/fdw/ranger-autojump. Then, the directories you opened in ranger are tracked in autojump, and you can also jump inside ranger with `:autojump`.
+
 ## fasd
 
 [fasd](https://github.com/clvv/fasd) is an amazing utility that allow to quickly jump to recent files / directories.
@@ -36,7 +42,6 @@ ranger.api.hook_init = hook_init
 ```
 
 See also [[Visit frequently used directories|Custom Commands#visit-frequently-used-directories]] for using fasd inside ranger.
-
 
 # Editors
 ## vim / neovim
