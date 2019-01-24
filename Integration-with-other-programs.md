@@ -60,3 +60,6 @@ If using Xnview with rifle, and despite forking with flag 'f', it crashes compiz
 
 mime ^image, has xnview,    X, flag f = setsid xnview "$@" &> /dev/null 2>&1 & disown
 
+# Changing directories
+
+If you want your shell to remember the directory you've navigated to with ranger, you can run `. ranger` instead of just `ranger`. For the details see [#1414](https://github.com/ranger/ranger/issues/1414). Note that it works only in Bash-compatible shells, i.e. not in Fish.
