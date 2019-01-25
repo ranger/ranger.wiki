@@ -185,9 +185,8 @@ More tips
 File tagging
 ------------
 
-By pressing "at" you may mark a file with an asterisk ("\*"). It is
-persistent and will be there until you remove it manually,
-to remove the tag you can press "ut". It may be
+By pressing "t" you may mark a file with an asterisk ("\*"). It is
+persistent and will be there until you remove it manually. It may be
 used for example for marking the already read e-books, or files that
 need some action.
 
