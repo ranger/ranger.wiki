@@ -191,7 +191,7 @@ handle_image() {
             if [[ -n "$orientation" && "$orientation" != 1 ]]; then
                 # ...auto-rotate the image according to the EXIF data.
                 exiftool -overwrite_original_in_place -Orientation="$orientation" -n "${IMAGE_CACHE_PATH}"
-                mogrify -auto-orient "${IMAGE_CACHE_PATH}"rm rrrrm 
+                mogrify -auto-orient "${IMAGE_CACHE_PATH}"
             fi
             exit 6;;
         # END SNIPPET
