@@ -62,4 +62,4 @@ mime ^image, has xnview,    X, flag f = setsid xnview "$@" &> /dev/null 2>&1 & d
 
 # Changing directories
 
-If you want your shell to remember the directory you've navigated to with ranger, you can run `. ranger` instead of just `ranger`. For the details see [#1414](https://github.com/ranger/ranger/issues/1414). Note that it works only in Bash-compatible shells, i.e. not in Fish.
+If you want your shell to remember the directory you've navigated to with ranger, you can run `. ranger` instead of just `ranger`, or launch ranger via [this function](https://github.com/ranger/ranger/blob/master/examples/bash_automatic_cd.sh). For the details see [#1414](https://github.com/ranger/ranger/issues/1414). Note that it works only in Bash-compatible shells, i.e. not in Fish.
