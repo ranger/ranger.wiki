@@ -13,3 +13,6 @@ https://github.com/alexanderjeurissen/ranger_devicons
 
 ## [Autojump](https://github.com/wting/autojump) integration for ranger
 https://github.com/fdw/ranger-autojump
+
+## feedranger (feed reader using ranger as a UI)
+https://github.com/stefandtw/feedranger
