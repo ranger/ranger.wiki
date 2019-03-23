@@ -50,6 +50,8 @@ The following plugin let you use ranger in place of the builtin `netrw`. It's a 
 
 An alternate plugin for neovim is [neoranger](https://github.com/Lokaltog/neoranger).
 
+If you prefer to use ranger from a separate terminal window, another approach is to use vim's --remote option or [neovim-remote](https://github.com/mhinz/neovim-remote).
+
 ## kakoune
 
 This text editor has commands to quickly open ranger in Tmux panes or X11 windows: https://github.com/mawww/kakoune/blob/master/rc/extra/ranger.kak
