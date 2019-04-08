@@ -18,5 +18,6 @@ More customization:
 - [[Useful Keybindings|Keybindings]]
 - [[Custom linemodes|Custom linemodes]]
 - [[Plugins|Plugins]]
+- [[Similar Software]]
 
 Be sure to check out the "Pages" menu for more advanced usage.
