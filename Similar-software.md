@@ -4,7 +4,7 @@
 
 https://github.com/vifon/deer
 
-# hunter (rust)
+# hunter (Rust)
 
 ![screenshot](https://raw.githubusercontent.com/rabite0/hunter/master/docs/hunter.png)
 
@@ -28,7 +28,7 @@ https://github.com/MidnightCommander/mc
 
 https://github.com/jarun/nnn
 
-# ranger.el (emacs lisp)
+# ranger.el (Emacs Lisp)
 
 ![screenshot](https://raw.githubusercontent.com/ralesi/ranger.el/master/screenshots/ranger-image.png)
 
