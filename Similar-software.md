@@ -10,6 +10,12 @@ https://github.com/rabite0/hunter
 
 https://github.com/gokcehan/lf
 
+# midnight commander (C)
+
+![screenshot](https://upload.wikimedia.org/wikipedia/commons/9/9b/Midnight_Commander_4.7.0.9_on_Ubuntu_11.04.png)
+
+https://github.com/MidnightCommander/mc
+
 # nnn (C)
 
 ![screenshot](https://camo.githubusercontent.com/7b471f00d8072c186c480337c475163e3a82a4d2/68747470733a2f2f692e696d6775722e636f6d2f6f6e70713376502e706e67)
