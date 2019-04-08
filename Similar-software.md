@@ -1,3 +1,9 @@
+# deer (zsh)
+
+![screenshot](https://raw.githubusercontent.com/Vifon/deer/master/screenshots/2017-08-03-215440_640x364_scrot.png)
+
+https://github.com/vifon/deer
+
 # hunter (rust)
 
 ![screenshot](https://raw.githubusercontent.com/rabite0/hunter/master/docs/hunter.png)
@@ -21,6 +27,12 @@ https://github.com/MidnightCommander/mc
 ![screenshot](https://camo.githubusercontent.com/7b471f00d8072c186c480337c475163e3a82a4d2/68747470733a2f2f692e696d6775722e636f6d2f6f6e70713376502e706e67)
 
 https://github.com/jarun/nnn
+
+# ranger.el (emacs lisp)
+
+![screenshot](https://raw.githubusercontent.com/ralesi/ranger.el/master/screenshots/ranger-image.png)
+
+https://github.com/ralesi/ranger.el
 
 # rover (C)
 
