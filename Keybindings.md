@@ -35,3 +35,22 @@ This command moves to the song that is currently played in MPD, the music player
 * ```map ew eval import shlex; fm.run("tmux new-window rifle " + shlex.quote(fm.thisfile.basename))```
 
 The above three commands open the highlighted file with whatever you've told rifle to use to open it - useful if you want to open a file while still using your current ranger instance. Note that you need python 3 for `shlex.quote`.
+
+**Update**: The keybindings above are not recommended cause it's python 3 exclusive. There're generic ways to achieve the same effect.
+
+1. Use keybindings in tmux to open windows or panes from current directory directly.
+
+```
+# inherit current path in new window, pane/split
+bind c new-window -c "#{pane_current_path}"
+bind '"' split-window -v -c "#{pane_current_path}"
+bind % split-window -h -c "#{pane_current_path}"
+```
+
+2. **Or** use the `shell` command in `ranger`.
+
+```
+map ev shell tmux split-window -h -c %d
+map es shell tmux split-window -v -c %d
+map ew shell tmux new-window -c %d
+```
