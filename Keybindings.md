@@ -36,7 +36,7 @@ This command moves to the song that is currently played in MPD, the music player
 
 The above three commands open the highlighted file with whatever you've told rifle to use to open it - useful if you want to open a file while still using your current ranger instance. Note that you need python 3 for `shlex.quote`.
 
-**Update**: The keybindings above are not recommended cause it's python 3 exclusive. There're generic ways to achieve the same effect.
+#### Other ways to achieve this.
 
 1. Use keybindings in tmux to open windows or panes from current directory directly.
 
