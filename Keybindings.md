@@ -30,9 +30,9 @@ This command moves to the song that is currently played in MPD, the music player
 
 ### Integrate with tmux splits and windows
 
-* ```map ef eval import shlex; fm.run("tmux splitw -h rifle " + shlex.quote(fm.thisfile.basename))```
-* ```map ev eval import shlex; fm.run("tmux splitw -v rifle " + shlex.quote(fm.thisfile.basename))```
-* ```map ew eval import shlex; fm.run("tmux new-window rifle " + shlex.quote(fm.thisfile.basename))```
+* ```map ef eval try: from shlex import quote; except ImportError: from pipes import quote; fm.run("tmux splitw -h rifle " + quote(fm.thisfile.basename))```
+* ```map ev eval try: from shlex import quote; except ImportError: from pipes import quote; fm.run("tmux splitw -v rifle " + quote(fm.thisfile.basename))```
+* ```map ew eval try: from shlex import quote; except ImportError: from pipes import quote; fm.run("tmux new-window rifle " + quote(fm.thisfile.basename))```
 
 The above three commands open the highlighted file with whatever you've told rifle to use to open it - useful if you want to open a file while still using your current ranger instance. Note that you need python 3 for `shlex.quote`.
 
