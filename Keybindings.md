@@ -38,7 +38,17 @@ This command moves to the song that is currently played in MPD, the music player
 
 The above three commands open the highlighted file with whatever you've told `rifle` to use to open it - useful if you want to open a file while still using your current ranger instance.
 
-#### Open splits, windows from current directory
+An alternative way,
+
+```
+# ranger will handle quoting for macro %f automatically
+# analogous to vim's :Vexplore, :Sexplore/Hexplore
+map ev shell tmux split-window -h rifle %f
+map es shell tmux split-window -v rifle %f
+map ew shell tmux new-window rifle %f
+```
+
+#### Create splits, windows from current directory
 
 Use keybindings defined in `.tmux.conf` to create windows or panes from current directory.
 
@@ -52,6 +62,7 @@ bind % split-window -h -c "#{pane_current_path}"
 **Or** use the `shell` command in `ranger`.
 
 ```
+# analogous to vim's :Vexplore, :Sexplore/Hexplore
 map ev shell tmux split-window -h -c %d
 map es shell tmux split-window -v -c %d
 map ew shell tmux new-window -c %d
