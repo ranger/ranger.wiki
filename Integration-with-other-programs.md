@@ -65,3 +65,25 @@ mime ^image, has xnview,    X, flag f = setsid xnview "$@" &> /dev/null 2>&1 & d
 # Changing directories
 
 If you want your shell to remember the directory you've navigated to with ranger, you can run `. ranger` instead of just `ranger`, or launch ranger via [this function](https://github.com/ranger/ranger/blob/master/examples/bash_automatic_cd.sh). For the details see [#1414](https://github.com/ranger/ranger/issues/1414). Note that it works only in Bash-compatible shells, i.e. not in Fish.
+
+Besides, if you want to change the dir *on demand* after you exit ranger, by the following wrapper function.
+
+```bash
+function ranger {
+    local IFS=$'\t\n'
+    local tempfile="$(mktemp -t tmp.XXXXXX)"
+    local ranger_cmd=(
+        command
+        ranger
+        --cmd="map Q chain shell echo %d > "$tempfile"; quitall"
+    )
+    
+    ${ranger_cmd[@]} "$@"
+    if [[ -f "$tempfile" ]] && [[ "$(cat -- "$tempfile")" != "$(echo -n `pwd`)" ]]; then
+        cd -- "$(cat "$tempfile")" || return
+    fi
+    command rm -f -- "$tempfile" 2>/dev/null
+}
+```
+
+Your shell changes the directory only when you quit ranger with keybinding capital `Q`.
