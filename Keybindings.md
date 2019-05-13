@@ -30,15 +30,17 @@ This command moves to the song that is currently played in MPD, the music player
 
 ### Integrate with tmux splits and windows
 
+#### Open highlighted files in splits, windows
+
 * ```map ef eval exec('try: from shlex import quote\nexcept ImportError: from pipes import quote\nfm.run("tmux splitw -h rifle " + quote(fm.thisfile.basename))')```
 * ```map ev eval exec('try: from shlex import quote\nexcept ImportError: from pipes import quote\nfm.run("tmux splitw -v rifle " + quote(fm.thisfile.basename))')```
 * ```map ew eval exec('try: from shlex import quote\nexcept ImportError: from pipes import quote\nfm.run("tmux new-window rifle " + quote(fm.thisfile.basename))')```
 
-The above three commands open the highlighted file with whatever you've told rifle to use to open it - useful if you want to open a file while still using your current ranger instance.
+The above three commands open the highlighted file with whatever you've told `rifle` to use to open it - useful if you want to open a file while still using your current ranger instance.
 
-#### Other ways to achieve this.
+#### Open splits, windows from current directory
 
-1. Use keybindings in tmux to open windows or panes from current directory directly.
+Use keybindings defined in `.tmux.conf` to create windows or panes from current directory.
 
 ```
 # inherit current path in new window, pane/split
@@ -47,7 +49,7 @@ bind '"' split-window -v -c "#{pane_current_path}"
 bind % split-window -h -c "#{pane_current_path}"
 ```
 
-2. **Or** use the `shell` command in `ranger`.
+**Or** use the `shell` command in `ranger`.
 
 ```
 map ev shell tmux split-window -h -c %d
