@@ -25,7 +25,7 @@ Script `r.shell`:
     eval "$@"
     ' "$0" "$@"
 
-Of course, you need to change way to launch ranger, as I don't recommend exporting SHELL globally:
+Of course, you need to change the way to launch ranger, as I don't recommend exporting SHELL globally:
 
     alias r.ranger='SHELL=/usr/local/bin/r.shell ranger'
     $ r.ranger
