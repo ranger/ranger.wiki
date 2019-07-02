@@ -19,3 +19,6 @@ https://github.com/stefandtw/feedranger
 
 ## fzf-marks (fuzzy bookmark with fzf)
 https://github.com/laggardkernel/ranger-fzf-marks
+
+## ranger-cmus (integration with [cmus](https://cmus.github.io/) audio player)
+https://github.com/maximtrp/ranger-cmus
