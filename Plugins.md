@@ -16,3 +16,6 @@ https://github.com/fdw/ranger-autojump
 
 ## feedranger (feed reader using ranger as a UI)
 https://github.com/stefandtw/feedranger
+
+## fzf-marks (fuzzy bookmark with fzf)
+https://github.com/laggardkernel/ranger-fzf-marks
