@@ -1,6 +1,6 @@
 Here is a place for useful custom key bindings. Share what you got!
 
-If you're not sure where to start, you can find the default keybindings in [`rc.conf`](../../blob/master/ranger/config/rc.conf#L333) and use those for inspiration.
+If you're not sure where to start, you can find the default keybindings in [`rc.conf`](../blob/master/ranger/config/rc.conf#L333) and use those for inspiration.
 
 ### Quick editing rc.conf
 
