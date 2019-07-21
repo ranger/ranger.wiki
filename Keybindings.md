@@ -1,5 +1,7 @@
 Here is a place for useful custom key bindings. Share what you got!
 
+If you're not sure where to start, you can find the default keybindings in [`rc.conf`](../../blob/master/ranger/config/rc.conf#L333) and use those for inspiration.
+
 ### Quick editing rc.conf
 
 ```map X chain shell vim -p ~/.config/ranger/rc.conf %rangerdir/config/rc.conf; source ~/.config/ranger/rc.conf```
