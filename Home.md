@@ -1,6 +1,6 @@
 #### Welcome to the ranger wiki!
 
-A good place to start is the [[official user guide|Official User Guide]] and [[FAQ|FAQ: Frequently Asked Questions]] pages.  Then there are some places for exchanging ranger customizations:
+A good place to start is the [[Official User Guide|Official User Guide]] and [[FAQ|FAQ: Frequently Asked Questions]] pages.  Then there are some places for exchanging ranger customizations:
 
 * [[Custom key bindings|Keybindings]]
 * [[Custom linemodes|Custom linemodes]]
