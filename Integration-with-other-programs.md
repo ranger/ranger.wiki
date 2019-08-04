@@ -5,9 +5,9 @@ Custom commands for ranger can be found on [[another page|Custom Commands]].
 
 # bulkrename
 
-## Bulk
+## Massren
 
-Bulk is a command similar to, and more powerful than `:bulkrename`: https://github.com/alexherbo2/bulk
+Massren is a command similar to, and more powerful than `:bulkrename`: https://github.com/laurent22/massren
 
 ## vidir
 
