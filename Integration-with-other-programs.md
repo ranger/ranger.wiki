@@ -13,6 +13,10 @@ Bulk is a command similar to, and more powerful than `:bulkrename`: https://gith
 
 Another alternative to `:bulkrename` is [vidir](https://joeyh.name/blog/entry/unix_tools_vidir/). Bulk sounds like a more general tool but with great power comes great responsibility.
 
+## massren
+
+Another option [massren](https://github.com/laurent22/massren).
+
 
 # Search & Shell navigation
 
