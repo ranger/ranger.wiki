@@ -16,10 +16,10 @@ columns](https://en.wikipedia.org/wiki/Miller_columns) by the way):
     later.
 
 If you're familiar with [vim](http://www.vim.org), you should feel right at home with
-`ranger's` UI conventions. `ranger` uses the "hjkl" keys for navigation
-and borrows many idioms from `vim`. For example: "yy" (copy line in
-`vim`) copies a file, "pp" pastes it and "dd" cuts the file. The more
-complex functions may be called from the command line invoked with ":"
+`ranger's` UI conventions. `ranger` uses the `hjkl` keys for navigation
+and borrows many idioms from `vim`. For example: `yy` (copy line in
+`vim`) copies a file, `pp` pastes it and `dd` cuts the file. The more
+complex functions may be called from the command line invoked with `:`
 (a colon).
 
 The current file's attributes may be seen at the bottom and the current
@@ -39,8 +39,8 @@ you open just two tabs, `ranger's` tabs effectively behave just like
 Movement
 ========
 
-The basic movement keys are inspired by `vim`: "jk" moves up and down,
-"l" enters the selected directory or opens a file and "h" returns to the
+The basic movement keys are inspired by `vim`: `jk` moves up and down,
+`l` enters the selected directory or opens a file and `h` returns to the
 parent directory. Many other navigation keys known from `vim` work too,
 feel free to try them.
 
@@ -93,8 +93,8 @@ and appear on the `r` list in.
 
 
 
-To copy a file, highlight it, press "yy" to mark it for copying
-(analogously to copying a line in `vim` with "yy"), then navigate to a
+To copy a file, highlight it, press `yy` to mark it for copying
+(analogously to copying a line in `vim` with `yy`), then navigate to a
 target directory (or switch a tab if you decided to do it the "`mc`
 way") and then press "pp" to paste it (again, almost like in `vim`).
 
@@ -102,23 +102,23 @@ way") and then press "pp" to paste it (again, almost like in `vim`).
 your clipboard — requires that [xclip](https://github.com/astrand/xclip),
 [xsel](http://www.vergenet.net/~conrad/software/xsel/) or
 [pbcopy](https://www.unix.com/man-page/all/1/pbcopy/) (in case of mac os)
-is installed — use "yd", "yn", and "yp" respectively.
+is installed — use `yd`, `yn`, and `yp` respectively.
 Copying actual files remains internal to ranger.)
 
-Moving a file differs very little from copying it: just use "dd" instead
-of "yy" at the beginning.
+Moving a file differs very little from copying it: just use `dd` instead
+of `yy` at the beginning.
 
 To copy/move multiple files, just mark them with `Space` then use
-"dd/yy". If you want to operate on multiple files stored in different
-directories, you may use "ya/da" to add them to the list of files to be
+`dd`/`yy`. If you want to operate on multiple files stored in different
+directories, you may use `ya`/`da` to add them to the list of files to be
 copied/moved before pasting them.
 
 (Note that the copy/cut buffers can be used for other operations as
-well, by using the "%c" macro in your commands. For example, adding
-files to the cut/copy buffer using "ya"/"da" then using the `:shell -w
+well, by using the `%c` macro in your commands. For example, adding
+files to the cut/copy buffer using `ya`/`da` then using the `:shell -w
 printf %c | xargs rm` command allows you to delete multiple files in
 multiple directories. Remember to clear the buffer once you're done
-using "ud"/"uy".)
+using `ud`/`uy`.)
 
 If you'd like to copy files from one ranger instance to another, type
 `:save_copy_buffer` in one and `:load_copy_buffer` in the other ranger
@@ -132,7 +132,7 @@ If you're working in more than one directory at a time -- and you most
 likely are -- you may create tabs for each directory to which you want to
 have a quick access. The tabs are numbered. To switch to the N-th tab,
 press `Alt-N`, where `N` is the tab number. If such tab does not exist
-yet, it will be created. To close a tab, press "q" (if you close the
+yet, it will be created. To close a tab, press `q` (if you close the
 last tab, the entire `ranger` process will close).
 
 Previews
@@ -164,7 +164,7 @@ In the recent versions of `ranger`, the mechanism of the image previews
 was extended and generalized. When calling `scope.sh`, `ranger` sets the
 `$cached` environmental variable containing a unique path to a file
 where the image preview may be generated if needed. `scope.sh` may then
-save an image to that path and exit with the exitcode "6" (documented
+save an image to that path and exit with the exitcode `6` (documented
 inside `scope.sh`, may be a subject to some changes) to tell `ranger` to
 use it. Simply saying: if you can convert a file to a jpg, `ranger` is
 able to show a graphical preview for it. Videos, PDFs, all sort of
@@ -185,13 +185,13 @@ More tips
 File tagging
 ------------
 
-By pressing "t" you may mark a file with an asterisk ("\*"). It is
+By pressing `t` you may mark a file with an asterisk (`*`). It is
 persistent and will be there until you remove it manually. It may be
 used for example for marking the already read e-books, or files that
 need some action.
 
 You can actually mark files with almost any other character besides the
-asterisk. Pressing a quotation mark (' " ') followed by any other
+asterisk. Pressing a quotation mark (`"`) followed by any other
 character marks the file with that character.
 
 The tags may also be used to automatically enable some options in
