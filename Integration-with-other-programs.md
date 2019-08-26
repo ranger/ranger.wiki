@@ -93,3 +93,20 @@ function ranger {
 ```
 
 Your shell changes the directory only when you quit ranger with keybinding capital `Q`.
+
+Here's a fish-compatible function of ranger-cd:
+
+```fish
+function ranger-cd
+	set tempfile (mktemp -t tmp.XXXXXX)
+	ranger --choosedir=$tempfile $argv
+	if test -f $tempfile
+		set ranger_pwd (cat $tempfile)
+		if test -n $ranger_pwd -a -d $ranger_pwd
+			cd $ranger_pwd
+		end
+
+		rm -f -- $tempfile
+	end
+end
+```
