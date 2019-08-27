@@ -103,7 +103,7 @@ function ranger-cd
 	if test -f $tempfile
 		set ranger_pwd (cat $tempfile)
 		if test -n $ranger_pwd -a -d $ranger_pwd
-			cd $ranger_pwd
+			builtin cd -- $ranger_pwd
 		end
 
 		rm -f -- $tempfile
