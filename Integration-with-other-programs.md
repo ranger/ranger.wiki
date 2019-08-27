@@ -97,6 +97,8 @@ Your shell changes the directory only when you quit ranger with keybinding capit
 Here's a fish-compatible function of ranger-cd:
 
 ```fish
+# ~/.config/fish/functions/ranger.cd.fish
+
 function ranger-cd
 	set tempfile (mktemp -t tmp.XXXXXX)
 	ranger --choosedir=$tempfile $argv
