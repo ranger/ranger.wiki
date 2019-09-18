@@ -42,7 +42,7 @@ With mpv
 The mpv image preview method allows ranger to control an external client for viewing media. The benefit of this approach is that both images and videos share a single, separate window. Some changes are planned, so this method is not included in ranger yet. If you would like to make the changes youself, here are the steps. The rest of this section assumes `$ranger` is the location of your copy of ranger, not your configuration.
 
 * Add the following lines to the end of `$ranger/ext/img_display.py`:
-```
+```py
 import subprocess
 import json
 import atexit
@@ -110,8 +110,9 @@ class MPVImageDisplayer(ImageDisplayer):
             sys.exit(1)
         info('SUCCESS')
 ```
+
 * Edit `$ranger/core/fm.py` then search for `ImageDisplayer()` and make the following changes:
-```
+```py
 elif self.settings.preview_images_method == "urxvt-full":
     return URXVTImageFSDisplayer()
 elif self.settings.preview_images_method == "mpv":          # add this line
@@ -119,13 +120,15 @@ elif self.settings.preview_images_method == "mpv":          # add this line
 else:
     return ImageDisplayer()
 ```
+
 Additionally edit the line containing `from ranger.ext.img_display import` to also import `MPVImageDisplayer`:
-```
+```py
 from ranger.ext.img_display import (W3MImageDisplayer, ITerm2ImageDisplayer,
                                     TerminologyImageDisplayer,
                                     URXVTImageDisplayer, URXVTImageFSDisplayer, ImageDisplayer,
                                     MPVImageDisplayer)
 ```
+
 * Ensure the following lines appear in your `~/.config/ranger/rc.conf`:
 ```
 set preview_images true
@@ -133,8 +136,8 @@ set preview_images_method mpv
 set use_preview_script true
 set preview_script ~/path/to/your/scope.sh     # or whatever your preview script is
 ```
-* Restart ranger and navigate to an image file. \o/
 
+* Restart ranger and navigate to an image file. \o/
 
 If you want mpv to support common image viewing features, see [this gist](https://gist.github.com/haasn/7919afd765e308fa91cbe19a64631d0f) for a sample mpv configuration.
 
