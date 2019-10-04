@@ -123,7 +123,7 @@ class fasd(Command):
 
     Jump to directory using fasd
     """
-    def execute(self) -> None:
+    def execute(self):
         args = self.rest(1).split()
         if args:
             directories = self._get_directories(*args)
@@ -132,16 +132,16 @@ class fasd(Command):
             else:
                 self.fm.notify("No results from fasd", bad=True)
 
-    @staticmethod
-    def _get_directories(*args) -> List[str]:
-        import subprocess
-        output = subprocess.check_output(["fasd", "-dl", *args], universal_newlines=True)
-        return output.strip().split("\n")
-
-    def tab(self, tabnum: int) -> Generator[str, None, None]:
+    def tab(self, tabnum: int):
         start, current = self.start(1), self.rest(1)
         for path in self._get_directories(*current.split()):
             yield start + path
+
+    @staticmethod
+    def _get_directories(*args):
+        import subprocess
+        output = subprocess.check_output(["fasd", "-dl", *args], universal_newlines=True)
+        return output.strip().split("\n")
 ```
 
 See also [Integration with other programs](https://github.com/ranger/ranger/wiki/Integration-with-other-programs#fasd) for logging opened files to fasd.
