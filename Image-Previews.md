@@ -32,6 +32,15 @@ With iTerm2
 * Add the line `set preview_images_method iterm2` to your `~/.config/ranger/rc.conf`.
 * Restart ranger and navigate to an image file. \o/
 
+With kitty
+-----------
+
+**NOTE: Tested with kitty 0.14.6**
+
+* Add the line `set preview_images true` to your `~/.config/ranger/rc.conf`.
+* Add the line `set preview_images_method kitty` to your `~/.config/ranger/rc.conf`.
+* Restart ranger and navigate to an image file. \o/
+
 With mpv
 --------
 
