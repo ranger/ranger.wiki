@@ -114,6 +114,7 @@ class up(Command):
 
 ### Visit frequently used directories
 
+#### fasd
 This command uses [fasd](https://github.com/clvv/fasd) to jump to a frequently visited directory with a given substring of its path.
 
 ```python
@@ -145,6 +146,9 @@ class fasd(Command):
 ```
 
 See also [Integration with other programs](https://github.com/ranger/ranger/wiki/Integration-with-other-programs#fasd) for logging opened files to fasd.
+
+####
+There's also a [plugin](https://github.com/fdw/ranger-autojump) to integrate [autojump](https://github.com/wting/autojump). (See also [Ranger plugins](https://github.com/ranger/ranger/wiki/Plugins#autojump-integration-for-ranger))
 
 ### fzf integration
 
