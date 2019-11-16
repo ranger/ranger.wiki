@@ -147,7 +147,7 @@ class fasd(Command):
 
 See also [Integration with other programs](https://github.com/ranger/ranger/wiki/Integration-with-other-programs#fasd) for logging opened files to fasd.
 
-####
+#### autojump
 There's also a [plugin](https://github.com/fdw/ranger-autojump) to integrate [autojump](https://github.com/wting/autojump). (See also [Ranger plugins](https://github.com/ranger/ranger/wiki/Plugins#autojump-integration-for-ranger))
 
 ### fzf integration
