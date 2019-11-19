@@ -101,6 +101,7 @@ Here's a fish-compatible function of ranger-cd:
 
 function ranger-cd
 	set tempfile (mktemp -t tmp.XXXXXX)
+        set -U dirprev $PWD
 	ranger --choosedir=$tempfile $argv
 	if test -f $tempfile
 		set ranger_pwd (cat $tempfile)
