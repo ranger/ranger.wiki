@@ -87,7 +87,7 @@ class up(Command):
             self.fm.notify("Uploaded!")
 
 
-    def tab(self):
+    def tab(self, tabnum: int):
         import os.path
         try:
             import paramiko
