@@ -103,10 +103,15 @@ class up(Command):
             """cant open ssh config"""
             return
 
-        hosts = paraconf.get_hostnames()
+        hosts = sorted(list(paraconf.get_hostnames()))
         # remove any wildcard host settings since they're not real servers
-        hosts.discard("*")
-        return (self.start(1) + host + ":" for host in hosts)
+        hosts.remove("*")
+        query = self.arg(1) or ''
+        matching_hosts = []
+        for host in hosts:
+            if host.startswith(query):
+                matching_hosts.append(host)
+        return (self.start(1) + host + ":" for host in matching_hosts)
 ```
 
 
