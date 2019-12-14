@@ -7,7 +7,7 @@ Custom commands for ranger can be found on [[another page|Custom Commands]].
 
 ## Bulk
 
-Bulk is a command similar to, and more powerful than `:bulkrename`: https://github.com/alexherbo2/bulk
+Bulk is a command similar to, and more powerful than `:bulkrename`
 
 ## vidir
 
