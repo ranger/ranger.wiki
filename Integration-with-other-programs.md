@@ -22,7 +22,7 @@ Another alternative to `:bulkrename` is [vidir](https://joeyh.name/blog/entry/un
 
 Another option [massren](https://github.com/laurent22/massren).
 
-## Bulk ⚠️ Bulk has been discontinued in favor of Batch
+## Bulk ⚠️ discontinued in favor of Batch
 
 Bulk is a command similar to, and more powerful than `:bulkrename`.
 [This is a demo](https://asciinema.org/a/91392) of how it used to work.
