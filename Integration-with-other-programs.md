@@ -5,17 +5,27 @@ Custom commands for ranger can be found on [[another page|Custom Commands]].
 
 # bulkrename
 
-## Bulk
+## Batch
 
-Bulk is a command similar to, and more powerful than `:bulkrename`
+[Batch](https://github.com/alexherbo2/batch) is a command-line program for batch processing.
+It has similar functionality to `:bulkrename`. [There's a demo available here.](https://youtu.be/QN4mrZXYHPo)
+
+## Dired
+
+Emacs' [Dired has bulk renaming functionality too](https://www.gnu.org/software/emacs/manual/html_node/emacs/Transforming-File-Names.html#Transforming-File-Names). (Of course it does : ))
 
 ## vidir
 
-Another alternative to `:bulkrename` is [vidir](https://joeyh.name/blog/entry/unix_tools_vidir/). Bulk sounds like a more general tool but with great power comes great responsibility.
+Another alternative to `:bulkrename` is [vidir](https://joeyh.name/blog/entry/unix_tools_vidir/). Bulk/Batch sounds like a more general tool but with great power comes great responsibility.
 
 ## massren
 
 Another option [massren](https://github.com/laurent22/massren).
+
+## Bulk ⚠️ Bulk has been discontinued in favor of Batch
+
+Bulk is a command similar to, and more powerful than `:bulkrename`.
+[This is a demo](https://asciinema.org/a/91392) of how it used to work.
 
 
 # Search & Shell navigation
