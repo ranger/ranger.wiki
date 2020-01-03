@@ -2,6 +2,9 @@ Here's a place for your custom plugins!
 
 Add the plugins to the directory `~/.config/ranger/plugins/`.
 
+## SoX integration plugin for managing, manipulating and converting audio files
+https://github.com/madskjeldgaard/ranger-sox
+
 ## git annex plugin
 https://github.com/matze/ranger-annex
 
