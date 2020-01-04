@@ -2,6 +2,9 @@ Here's a place for your custom plugins!
 
 Add the plugins to the directory `~/.config/ranger/plugins/`.
 
+## lame plugin for mp3 conversion
+https://github.com/madskjeldgaard/ranger-lame
+
 ## SoX integration plugin for managing, manipulating and converting audio files
 https://github.com/madskjeldgaard/ranger-sox
 
