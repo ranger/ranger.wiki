@@ -7,7 +7,7 @@ Steps to enable it:
 With w3mimgdisplay
 ------------------
 
-* Get a compatible terminal.  Terminals that are known to work are *rxvt-unicode*, *xterm* and *st* (at least since st 0.6).
+* Get a compatible terminal.  Terminals that are known to work are *rxvt-unicode*, *xterm* and *st* (at least since st 0.6, besides if it doesn't work under st, you maybe use [ueberzug](https://github.com/seebye/ueberzug.git)).
 * install w3m with the image drawing feature.  On Arch Linux, the package is called "w3m", on Debian and Fedora it's "w3m-img".
 * Add the line `set preview_images true` to your `~/.config/ranger/rc.conf`.
 * In the most recent versions, you no longer need to get the `scope.sh` configuration file by running `ranger --copy-config=scope`, however if you do you can edit it to get graphical previews of `pdf`s and `svg`s for example.
