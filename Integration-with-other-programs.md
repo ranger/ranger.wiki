@@ -66,7 +66,7 @@ The following plugin let you use ranger in place of the builtin `netrw`. It's a 
 
 An alternate plugin for neovim is [neoranger](https://github.com/Lokaltog/neoranger).
 
-[rnvimr](https://github.com/kevinhwang91/rnvimr) make ranger to communicate with neovim in floating window via RPC.
+[rnvimr](https://github.com/kevinhwang91/rnvimr) makes ranger running in a floating window to communicate with neovim via RPC.
 
 If you prefer to use ranger from a separate terminal window, another approach is to use vim's `--remote` option or [neovim-remote](https://github.com/mhinz/neovim-remote).
 
