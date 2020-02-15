@@ -29,3 +29,7 @@ Of course, you need to change the way to launch ranger, as I don't recommend exp
 
     alias r.ranger='SHELL=/usr/local/bin/r.shell ranger'
     $ r.ranger
+
+Another way of doing this is spawning a shell and sourcing the aliases file. Here is an example in `rc.conf`:
+
+    map A shell bash -c $'shopt -s expand_aliases; source ~/.profile\n my_alias'
