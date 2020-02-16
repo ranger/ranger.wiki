@@ -147,7 +147,9 @@ class fasd(Command):
     def _get_directories(*args):
         import subprocess
         output = subprocess.check_output(["fasd", "-dl", *args], universal_newlines=True)
-        return output.strip().split("\n")
+        dirs = output.strip().split("\n")
+        dirs.sort(reverse=True)  # Listed in ascending frecency
+        return dirs
 ```
 
 See also [Integration with other programs](https://github.com/ranger/ranger/wiki/Integration-with-other-programs#fasd) for logging opened files to fasd.
