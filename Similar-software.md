@@ -45,3 +45,9 @@ https://github.com/lecram/rover
 ![screenshot](https://raw.githubusercontent.com/vifm/vifm/master/data/graphics/screenshot.png)
 
 https://github.com/vifm/vifm
+
+# cfiles (C)
+
+![screenshot](https://raw.githubusercontent.com/mananapr/cfiles/master/cf.png)
+
+https://github.com/mananapr/cfiles
