@@ -19,3 +19,5 @@ Add the plugins to the directory `~/.config/ranger/plugins/`.
 8. __fzf-marks (fuzzy bookmark with fzf)__: https://github.com/laggardkernel/ranger-fzf-marks
 
 9. __ranger-cmus (integration with [cmus](https://cmus.github.io/) audio player)__: https://github.com/maximtrp/ranger-cmus
+
+10. __ranger-archives (support for creating and extracting archives)__: https://github.com/maximtrp/ranger-archives 
