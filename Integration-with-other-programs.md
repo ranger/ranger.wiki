@@ -70,6 +70,8 @@ An alternate plugin for neovim is [neoranger](https://github.com/Lokaltog/neoran
 
 If you prefer to use ranger from a separate terminal window, another approach is to use vim's `--remote` option or [neovim-remote](https://github.com/mhinz/neovim-remote).
 
+[vim-floaterm](https://github.com/voldikss/vim-floaterm#use-as-a-ranger-plugin) also has a ranger wrapper which allows to open ranger and pick files from within the floating/normal window. 
+
 ## kakoune
 
 This text editor has commands to quickly open ranger in Tmux panes or X11 windows: https://github.com/mawww/kakoune/blob/master/rc/extra/ranger.kak
