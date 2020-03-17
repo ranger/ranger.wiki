@@ -182,6 +182,16 @@ factors. It is configured with the `rifle.conf` file. It is used by
 More tips
 =========
 
+Getting Help
+------------
+
+You can get help while using Ranger by pressing `?`, followed by:
+
+-   `m`: opens the man page for ranger
+-   `k`: opens a list of keybindings
+-   `c`: opens a list of available commands and descriptions 
+-   `s`: opens a list of settings and their current values
+
 File tagging
 ------------
 
