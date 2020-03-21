@@ -122,7 +122,7 @@ function ranger
 			builtin cd -- $ranger_pwd
 		end
 
-		rm -f -- $tempfile
+		command rm -f -- $tempfile
 	end
 end
 ```
