@@ -121,7 +121,9 @@ function ranger
 		if test -n $ranger_pwd -a -d $ranger_pwd
 			builtin cd -- $ranger_pwd
 		end
+	end
 
+	if test -f $tempfile
 		command rm -f -- $tempfile
 	end
 end
