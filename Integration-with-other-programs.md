@@ -123,8 +123,6 @@ function ranger
 		end
 	end
 
-	if test -f $tempfile
-		command rm -f -- $tempfile
-	end
+	command rm -f -- $tempfile
 end
 ```
