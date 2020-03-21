@@ -111,11 +111,11 @@ Your shell changes the directory only when you quit ranger with keybinding capit
 Here's a fish-compatible function of ranger-cd:
 
 ```fish
-# ~/.config/fish/functions/ranger.cd.fish
+# ~/.config/fish/functions/ranger.fish
 
-function ranger-cd
+function ranger
 	set tempfile (mktemp -t tmp.XXXXXX)
-	ranger --choosedir=$tempfile $argv
+	command ranger --choosedir=$tempfile $argv
 	if test -f $tempfile
 		set ranger_pwd (cat $tempfile)
 		if test -n $ranger_pwd -a -d $ranger_pwd
