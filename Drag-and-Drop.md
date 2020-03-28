@@ -1,4 +1,4 @@
-Using https://github.com/mwh/dragon[dragon], you can drag and drop files in ranger.
+Using [dragon](https://github.com/mwh/dragon), you can drag and drop files in ranger.
 
 There are two ways to use dragon in ranger.
 
