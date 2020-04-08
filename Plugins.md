@@ -21,3 +21,5 @@ Add the plugins to the directory `~/.config/ranger/plugins/`.
 9. __ranger-cmus (integration with [cmus](https://cmus.github.io/) audio player)__: https://github.com/maximtrp/ranger-cmus
 
 10. __ranger-archives (support for creating and extracting archives)__: https://github.com/maximtrp/ranger-archives 
+
+11. __ranger z integration to jump around__: https://github.com/ask1234560/ranger-zjumper
