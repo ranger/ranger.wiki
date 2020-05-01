@@ -1,1 +1,1 @@
-universal hotkeys [ranger multiple keyboard](https://github.com/mrgoodvin/ranger_keybord)
+Universal hotkeys [ranger multiple keyboard](https://github.com/mrgoodvin/ranger_keybord)
