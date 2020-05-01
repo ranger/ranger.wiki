@@ -1,2 +1,0 @@
-Universal hotkeys [ranger multiple keyboard](https://github.com/mrgoodvin/ranger_keybord)
-Translated hotkeys in Latin from other kayboard layout. To do your configuration file as universal settings of hotkeys.
