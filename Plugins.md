@@ -23,3 +23,5 @@ Add the plugins to the directory `~/.config/ranger/plugins/`.
 10. __ranger-archives (support for creating and extracting archives)__: https://github.com/maximtrp/ranger-archives 
 
 11. __ranger z integration to jump around__: https://github.com/ask1234560/ranger-zjumper
+
+12. __ranger multiple keyboard__: https://github.com/mrgoodvin/ranger_keybord
