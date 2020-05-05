@@ -25,3 +25,5 @@ Add the plugins to the directory `~/.config/ranger/plugins/`.
 11. __ranger z integration to jump around__: https://github.com/ask1234560/ranger-zjumper
 
 12. __ranger multiple keyboard (support hotkeys for more keyboard layouts)__: https://github.com/mrgoodvin/ranger_keybord
+
+13. __ranger-devicons2 (icons and types (like ls -F) in file list)__: https://github.com/cdump/ranger-devicons2
