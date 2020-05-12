@@ -248,6 +248,15 @@ bit hard to explain so just call `:flat 1` and observe what happens.
 The argument is the maximum number of directories to flatten. Pass -1
 for no limit (use with caution!) and 0 to disable `:flat`.
 
+Renaming
+--------
+To rename a file just highlight it and press `cw` like you would change 
+a word with vim, in the bottom of the screen the `:rename` command will appear
+waiting for the new file name, type it and press enter. You can also use the %s
+when renaming, for example, if you would like to only change the file extension,
+you can do `:rename %s.txt`
+
+
 Bulk renaming
 -------------
 
