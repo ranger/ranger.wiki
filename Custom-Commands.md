@@ -87,7 +87,7 @@ class up(Command):
             self.fm.notify("Uploaded!")
 
 
-    def tab(self, tabnum: int):
+    def tab(self, tabnum):
         import os.path
         try:
             import paramiko
@@ -138,7 +138,7 @@ class fasd(Command):
             else:
                 self.fm.notify("No results from fasd", bad=True)
 
-    def tab(self, tabnum: int):
+    def tab(self, tabnum):
         start, current = self.start(1), self.rest(1)
         for path in self._get_directories(*current.split()):
             yield start + path
