@@ -254,7 +254,9 @@ To rename a file just highlight it and press `cw` like you would change
 a word with vim, in the bottom of the screen the `:rename` command will appear
 waiting for the new file name, type it and press enter. You can also use the %s
 when renaming, for example, if you would like to only change the file extension,
-you can do `:rename %s.txt`
+you can do `:rename %s.txt`. There's also the `I` and `A` keybindings which
+open the console with a rename with the cursor at the start, respectively end,
+of the file name.
 
 
 Bulk renaming
