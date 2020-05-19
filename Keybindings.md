@@ -69,3 +69,32 @@ map ev shell tmux split-window -h -c %d
 map es shell tmux split-window -v -c %d
 map ew shell tmux new-window -c %d
 ```
+
+### Toggle visibility of files
+
+This `dotify.sh` script will rename files, toggling their visibility (e.g. `file` -> `.file` and vice-versa):
+
+```sh
+#!/usr/bin/sh
+
+for path in "$@"; do
+    file_name="$(basename "$path")"
+    dir_name="$(dirname "$path")"
+    case "$file_name" in .*)
+        mv -v -- "$path" "$dir_name/${file_name#.}"
+        ;;
+    *)
+        mv -v -- "$path" "$dir_name/.$file_name"
+        ;;
+    esac
+done
+
+printf "Press ENTER to continue"
+read -r
+```
+
+After saving and chmodding (`chmod +x dotify.sh`) the script, you can define a key binding in ranger to execute it on selected files:
+
+```
+map <alt>h shell /path/to/dotify.sh %s
+```
