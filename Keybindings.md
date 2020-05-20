@@ -28,9 +28,9 @@ Use `DD` to send one or several files to the usual trash folder. Restore the las
 Mimics the behaviour of find, but filtering files as you type.
 
 ### Recursive search
-```map F  chain flat 5 ; console scout -ft%space```
+```map F  chain flat 5 ; console scout -ftsea%space```
 
-Allows to search recursively by first unfolding each folder and subfolder then filtering as you type (similar to the command above). Keepking flat leval to `5` can help avoiding freezing with large folder, in which case you're probably better of using `locate` for example. For infinite level searching use `flat -1`. Add the `-sl` arguments to the scout command to use approximate matching and smart case.
+Allows to search recursively by first unfolding each folder and subfolder then filtering as you type (similar to the command above). Keepking flat leval to `5` can help avoiding freezing with large folder, in which case you're probably better of using `locate` for example. For infinite level searching use `flat -1`. Add the `-l` arguments to the scout command to use approximate matching.
 
 ### Always fork when using "open_with"
 ```map r chain draw_possible_programs; console -p10 open_with f```
