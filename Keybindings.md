@@ -13,6 +13,15 @@ Explanation: By starting the binding with a "chain" command, we can supply multi
 
 When typing cw, usually the console is opened with the content "rename " for quick renaming.  But ranger includes a feature for quickly renaming multiple files at once, the so-called "bulkrename" command.  The mapping above will check whether you have any selected files in the current directory and pick the appropriate renaming method.
 
+### Send selected file(s) to trash
+```
+map DD shell mv -i %s ~/.local/share/Trash/files/ && echo "trashed %s        from_dir $(pwd)" >> /.config/ranger/trash_history 
+map uD shell fileToRestore=$(cat ~/.config/ranger/trash_history | grep "^trashed" | tail -n 1 | cut -c10- | awk -F"from_dir " '{print $1}' | rev | cut -c10- | rev) && mv -i ~/.local/share/Trash/files/$fileToRestore $fileToRestore && echo "         untrashed $(pwd)/$fileToRestore" >> ~/.config/ranger/trash_history && unset $fileToRestore
+map Dh shell less ~/.config/ranger/trash_history
+```
+
+Use `DD` to send one or several files to the usual trash folder. Restore the last file sent to the trash using `uD`. File restoration puts the new file in the current folder, not where you trashed it. Access Trash history with `Dh`. You can trash several files at once but you can't restore them using `uD`, to do so you would have to use `Dh` to help you restore them manually.
+
 ### Filter-as-you-type "f"
 ```map f console scout -ftsea%space```
 
