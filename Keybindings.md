@@ -18,6 +18,11 @@ When typing cw, usually the console is opened with the content "rename " for qui
 
 Mimics the behaviour of find, but filtering files as you type.
 
+### Recursive search
+```map F  chain flat -5 ; console scout -lrsft%space```
+
+Allows to search recursively by first unfolding each folder and subfolder then filtering as you type (similar to the command above). Keepking flat leval to `5` can help avoiding freezing with large folder, in which case you're probably better of using `locate` for example.
+
 ### Always fork when using "open_with"
 ```map r chain draw_possible_programs; console -p10 open_with f```
 
