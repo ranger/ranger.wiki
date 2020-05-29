@@ -1,4 +1,4 @@
-#### Welcome to the ranger wiki!
+#### Welcome to the ranger community wiki!
 
 A good place to start is the [[Official User Guide|Official User Guide]] and [[FAQ|FAQ: Frequently Asked Questions]] pages.  Then there are some places for exchanging ranger customizations:
 
