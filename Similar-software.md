@@ -36,7 +36,7 @@ https://github.com/ralesi/ranger.el
 
 # rover (C)
 
-![screenshot](https://camo.githubusercontent.com/971e81c2d93474f7bb8cc6689fadb2020a786979/687474703a2f2f692e696d6775722e636f6d2f44615455656e752e706e67)
+![screenshot](https://raw.githubusercontent.com/lecram/rover/screenshots/screenshot.png)
 
 https://github.com/lecram/rover
 
