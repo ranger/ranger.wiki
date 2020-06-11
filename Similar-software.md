@@ -1,3 +1,9 @@
+# cfiles (C)
+
+![screenshot](https://raw.githubusercontent.com/mananapr/cfiles/master/cf.png)
+
+https://github.com/mananapr/cfiles
+
 # deer (zsh)
 
 ![screenshot](https://raw.githubusercontent.com/Vifon/deer/master/screenshots/2017-08-03-215440_640x364_scrot.png)
@@ -45,9 +51,3 @@ https://github.com/lecram/rover
 ![screenshot](https://raw.githubusercontent.com/vifm/vifm/master/data/graphics/screenshot.png)
 
 https://github.com/vifm/vifm
-
-# cfiles (C)
-
-![screenshot](https://raw.githubusercontent.com/mananapr/cfiles/master/cf.png)
-
-https://github.com/mananapr/cfiles
