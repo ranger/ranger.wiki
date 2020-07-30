@@ -10,6 +10,12 @@ https://github.com/mananapr/cfiles
 
 https://github.com/vifon/deer
 
+# fff (bash)
+
+[![screenshot](https://asciinema.org/a/qvNlrFrGB3xKZXb6GkremjZNp.svg)](https://asciinema.org/a/qvNlrFrGB3xKZXb6GkremjZNp)
+
+https://github.com/dylanaraps/fff
+
 # hunter (Rust)
 
 ![screenshot](https://raw.githubusercontent.com/rabite0/hunter/master/docs/hunter.png)
