@@ -126,3 +126,4 @@ function ranger
 	command rm -f -- $tempfile
 end
 ```
+Note: The `builtin cd --` does not store history into the fish variable `$dirprev`. If you wish to store directory history (so that you can `cd -` for example), you can use the wrapper function `cd` shipped with fish instead of the builtin. See the documentation on the fish `cd` wrapper [here](https://fishshell.com/docs/current/cmds/cd.html).
