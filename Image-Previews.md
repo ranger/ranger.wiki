@@ -13,6 +13,18 @@ With w3mimgdisplay
 * In the most recent versions, you no longer need to get the `scope.sh` configuration file by running `ranger --copy-config=scope`, however if you do you can edit it to get graphical previews of `pdf`s and `svg`s for example.
 * Restart ranger and navigate to an image file. \o/
 
+With ueberzug
+------------------
+
+* install [ueberzug](https://github.com/seebye/ueberzug). A package is available for Arch Linux, maybe others as well.
+* Add the following lines to your `~/.config/ranger/rc.conf`.
+```
+set preview_images true
+set preview_images_method ueberzug
+```
+* You can speed the image preview process up even more by replacing pillow with [pillow-simd](https://github.com/uploadcare/pillow-simd)
+* Restart ranger and navigate to an image file. \o/
+
 With urxvt
 ----------
 
