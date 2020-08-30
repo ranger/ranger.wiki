@@ -16,7 +16,7 @@ With w3mimgdisplay
 With ueberzug
 ------------------
 
-* This will work with most terminals and even with tmux!
+* This will work with most terminals and even with tmux but requires X11.
 * Install [ueberzug](https://github.com/seebye/ueberzug). A package is available for Arch Linux, maybe others as well.
 * Add the following lines to your `~/.config/ranger/rc.conf`.
 ```
