@@ -7,6 +7,7 @@ Enable going to vi mode with `ESC` (from insert):
 ```
 copycmap <C-r>       <ESC>
 ```
+You can close the console (abort the command) by pressing `ESC` in command mode.
 
 For some commands you may want to start in vi mode. Use either `-v` (currently only on `rename_append`) or the `viconsole` flag:
 ```
