@@ -157,6 +157,9 @@ See also [Integration with other programs](https://github.com/ranger/ranger/wiki
 #### autojump
 There's also a [plugin](https://github.com/fdw/ranger-autojump) to integrate [autojump](https://github.com/wting/autojump). (See also [Ranger plugins](https://github.com/ranger/ranger/wiki/Plugins#autojump-integration-for-ranger))
 
+#### z
+[Plugin](https://github.com/ask1234560/ranger-zjumper) to integrate [z](https://github.com/rupa/z). (See also [Ranger plugins](https://github.com/ranger/ranger/wiki/Plugins))
+
 ### fzf integration
 
 ```python
