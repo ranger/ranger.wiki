@@ -54,7 +54,7 @@ https://github.com/lecram/rover
 
 # RTFM (Ruby)
 
-[![screencast](https://github.com/isene/RTFM)](https://isene.com/x/rtfm-screencast.mp4)
+[![screencast](https://github.com/isene/RTFM/img/screenshot-logo.png)](https://isene.com/x/rtfm-screencast.mp4)
 
 https://github.com/isene/RTFM
 
