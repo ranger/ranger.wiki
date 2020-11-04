@@ -52,6 +52,12 @@ https://github.com/ralesi/ranger.el
 
 https://github.com/lecram/rover
 
+# RTFM (Ruby)
+
+[![screencast](/img/screenshot-logo.png)](https://isene.com/x/rtfm-screencast.mp4)
+
+https://github.com/isene/RTFM
+
 # vifm (C)
 
 ![screenshot](https://raw.githubusercontent.com/vifm/vifm/master/data/graphics/screenshot.png)
