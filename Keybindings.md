@@ -20,6 +20,13 @@ map uD shell fileToRestore=$(cat ~/.config/ranger/trash_history | grep "^trashed
 map Dh shell less ~/.config/ranger/trash_history
 ```
 
+### Send selected file(s) to trash for macOS
+```
+map DD shell mv %s ~/.Trash && echo "trashed %s from_dir $(pwd)" >> ~/.config/ranger/trash_history
+map uD shell fileToRestore=$(cat ~/.config/ranger/trash_history | grep "^trashed" | tail -n 1 | cut -c10- | awk -F "from_dir " '{print $1}' | rev | cut -c3- | rev) && mv -i ~/.Trash/$fileToRestore $fileToRestore && echo "untrashed $(pwd)/$fileToRestore" >> ~/.config/ranger/trash_history && unset $fileToRestore
+map Dh shell less ~/.config/ranger/trash_history
+```
+
 Use `DD` to send one or several files to the usual trash folder. Restore the last file sent to the trash using `uD`. File restoration puts the new file in the current folder, not where you trashed it. Access Trash history with `Dh`. You can trash several files at once but you can't restore them using `uD`, to do so you would have to use `Dh` to help you restore them manually.
 
 ### Filter-as-you-type "f"
