@@ -46,6 +46,12 @@ https://github.com/jarun/nnn
 
 https://github.com/ralesi/ranger.el
 
+# rnr (Python)
+
+![screenshot](https://raw.githubusercontent.com/bugnano/rnr/master/doc/ranger-like.png)
+
+https://github.com/bugnano/rnr
+
 # rover (C)
 
 ![screenshot](https://raw.githubusercontent.com/lecram/rover/screenshots/screenshot.png)
