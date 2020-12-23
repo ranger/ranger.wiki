@@ -126,4 +126,21 @@ function ranger
 	command rm -f -- $tempfile
 end
 ```
+
+A fish-compatible version of the on-demand-cd wrapper function:
+```fish
+function ranger
+	set tempfile (mktemp -t tmp.XXXXXX)
+	set command_argument "map Q chain shell echo %d > $tempfile; quitall"
+	command ranger --cmd="$command_argument" $argv
+	if test -s $tempfile
+		set ranger_pwd (cat $tempfile)
+		if test -n $ranger_pwd -a -d $ranger_pwd
+			builtin cd -- $ranger_pwd
+		end
+	end
+
+	command rm -f -- $tempfile
+end
+```
 Note: The `builtin cd --` does not store history into the fish variable `$dirprev`. If you wish to store directory history (so that you can `cd -` for example), you can use the wrapper function `cd` shipped with fish instead of the builtin. See the documentation on the fish `cd` wrapper [here](https://fishshell.com/docs/current/cmds/cd.html).
