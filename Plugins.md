@@ -29,3 +29,5 @@ Add the plugins to the directory `~/.config/ranger/plugins/`.
 13. __ranger-devicons2 (icons and types (like ls -F) in file list)__: https://github.com/cdump/ranger-devicons2
 
 14. __ranger-gitplug ("git" command integration)__: https://github.com/yonghie/ranger-gitplug
+
+15. __ranger-gpg (encrypt files and directories with gpg)__: https://gitlab.com/Ragnyll/ranger-gpg
