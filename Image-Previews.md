@@ -19,10 +19,10 @@ With ueberzug
 * This will work with most terminals and even with tmux but requires X11.
 * Install [ueberzug](https://github.com/seebye/ueberzug). A package is available for Arch Linux, maybe others as well.
 * Add the following lines to your `~/.config/ranger/rc.conf`.
-```
-set preview_images true
-set preview_images_method ueberzug
-```
+  ```
+  set preview_images true
+  set preview_images_method ueberzug
+  ```
 * You can speed the image preview process up even more by replacing pillow with [pillow-simd](https://github.com/uploadcare/pillow-simd)
 * Restart ranger and navigate to an image file. \o/
 
@@ -32,8 +32,12 @@ With urxvt
 The image preview methods `urxvt` and `urxvt_full` can be used with the urxvt terminal and are typically more reliable. They use a special escape sequence to change the background of the terminal in order to render the image.
 
 * Run urxvt with pixbuf support (some operating systems ship it without pixbuf support, but for example ArchLinux has an AUR package called `rxvt-unicode-pixbuf` which should work)
-* Add the line `set preview_images true` to your `~/.config/ranger/rc.conf`.
-* Add the line `set preview_images_method urxvt` to your `~/.config/ranger/rc.conf`. You can also choose `urxvt-full` if you would like the image to fill the whole terminal rather than just the preview pane.
+* Add the following lines to your `~/.config/ranger/rc.conf`:
+  ```
+  set preview_images true
+  set preview_images_method urxvt
+  ```
+  You can also choose `urxvt-full` if you would like the image to fill the whole terminal rather than just the preview pane.
 * Restart ranger and navigate to an image file. \o/
 
 With iTerm2
@@ -41,8 +45,11 @@ With iTerm2
 
 **NOTE: You need at least iTerm2 version 2.9 for the image preview feature to work.**
 
-* Add the line `set preview_images true` to your `~/.config/ranger/rc.conf`.
-* Add the line `set preview_images_method iterm2` to your `~/.config/ranger/rc.conf`.
+* Add the following lines to your `~/.config/ranger/rc.conf`:
+  ```
+  set preview_images true
+  set preview_images_method iterm2
+  ```
 * Restart ranger and navigate to an image file. \o/
 
 With kitty
@@ -50,8 +57,11 @@ With kitty
 
 **NOTE: Tested with kitty 0.14.6**
 
-* Add the line `set preview_images true` to your `~/.config/ranger/rc.conf`.
-* Add the line `set preview_images_method kitty` to your `~/.config/ranger/rc.conf`.
+* Add the following lines to your `~/.config/ranger/rc.conf`:
+  ```
+  set preview_images true
+  set preview_images_method kitty
+  ```
 * Restart ranger and navigate to an image file. \o/
 
 With mpv
