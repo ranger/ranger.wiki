@@ -3,7 +3,7 @@ Since 1.7.0, ranger supports video previews. More generally, you can define rule
 Video previews are disabled by default. To turn them on:
 
 1. Make sure that displaying previews for images works, according to [Image Previews](https://github.com/ranger/ranger/wiki/Image-Previews)
-2. Install `ffmpegthumbnailer`. It's used to generate a thumbnail of a video.
+2. Install [`ffmpegthumbnailer`](https://github.com/dirkvdb/ffmpegthumbnailer). It's used to generate a thumbnail of a video.
 3. Get a recent `scope.sh` config file, e.g. by typing `ranger --copy-config=scope`.
 4. Uncomment the video rule in `scope.sh`, inside the `handle_image` function (search for `ffmpegthumbnailer` if you can't find it).
 5. Get an `rc.conf` (`ranger --copy-config=rc`) and change the line with `set preview_script` to point to your custom `scope.sh`.
