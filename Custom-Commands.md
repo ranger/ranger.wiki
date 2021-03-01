@@ -167,7 +167,7 @@ class fzf_select(Command):
     """
     :fzf_select
     Find a file using fzf.
-    With a prefix argument select to only directories.
+    With a prefix argument to select only directories.
 
     See: https://github.com/junegunn/fzf
     """
@@ -216,13 +216,13 @@ class fzf_select(Command):
                                       universal_newlines=True, stdout=subprocess.PIPE)
         stdout, _ = fzf.communicate()
         if fzf.returncode == 0:
-            fzf_file = os.path.abspath(stdout.rstrip('\n'))
-            if os.path.isdir(fzf_file):
-                self.fm.cd(fzf_file)
+            selected = os.path.abspath(stdout.rstrip('\n'))
+            if os.path.isdir(selected):
+                self.fm.cd(selected)
             else:
-                self.fm.select_file(fzf_file)
+                self.fm.select_file(selected)
 ```
-Now, simply bind this function to a key: `map <C-f> fzf_select`
+Now, simply bind this function to a key: `map <A-f> fzf_select`
 
 ### Search with fd
 
