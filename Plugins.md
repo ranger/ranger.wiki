@@ -31,5 +31,3 @@ Add the plugins to the directory `~/.config/ranger/plugins/`.
 14. __ranger-gitplug ("git" command integration)__: https://github.com/yonghie/ranger-gitplug
 
 15. __ranger-gpg (encrypt files and directories with gpg)__: https://gitlab.com/Ragnyll/ranger-gpg
-
-16. __ranger_udisk_menu (mount and unmount partitions using ncurses menu)__: https://github.com/SL-RU/ranger_udisk_menu
