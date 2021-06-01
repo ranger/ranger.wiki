@@ -30,12 +30,6 @@ Bulk is a command similar to, and more powerful than `:bulkrename`.
 
 # Search & Shell navigation
 
-## zoxide
-
-[zoxide](https://github.com/ajeetdsouza/zoxide) is a smarter `cd` command. It allows you to `cd` anywhere on your filesystem with just a few keystrokes.
-
-It works across all shells, and supports ranger via the [ranger-zoxide](https://github.com/jchook/ranger-zoxide) plugin.
-
 ## autojump
 
 [autojump](https://github.com/wting/autojump) automatically tracks which directories are visited and lets you jump to them with a fuzzy search, most visited directories preferred.
@@ -64,6 +58,12 @@ ranger.api.hook_init = hook_init
 ```
 
 See also [[Visit frequently used directories|Custom Commands#visit-frequently-used-directories]] for using fasd inside ranger.
+
+## zoxide
+
+[zoxide](https://github.com/ajeetdsouza/zoxide) is a smarter `cd` command. It allows you to `cd` anywhere on your filesystem with just a few keystrokes.
+
+It works across all shells, and supports ranger via the [ranger-zoxide](https://github.com/jchook/ranger-zoxide) plugin.
 
 # Editors
 ## vim / neovim
