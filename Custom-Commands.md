@@ -119,6 +119,12 @@ class up(Command):
 
 ### Visit frequently used directories
 
+#### zoxide
+
+The [ranger-zoxide](https://github.com/jchook/ranger-zoxide) plugin adds a `:z` command to Ranger, allowing you to `cd` anywhere within ranger using just a few keystrokes.
+
+This is made possible by [zoxide](https://github.com/ajeetdsouza/zoxide), a smarter `cd` command that supports all major shells.
+
 #### fasd
 This command uses [fasd](https://github.com/clvv/fasd) to jump to a frequently visited directory with a given substring of its path.
 
