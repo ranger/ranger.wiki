@@ -135,6 +135,14 @@ press `Alt-N`, where `N` is the tab number. If such tab does not exist
 yet, it will be created. To close a tab, press `q` (if you close the
 last tab, the entire `ranger` process will close).
 
+Bookmarks
+=========
+Bookmark is just a character that is used for getting quick access to a folder. You can bookmark current folder using `m<key>` and get a quick access to it from any other place using `'<key>`. Use `''` to move back. Ranger saves your bookmarks by default
+
+Selecting files
+=================
+To perform some commands on multiple files, it's needed to select them first. You can select current file by pressing `space` button. To invert selection, use `v` button. To select/diselect files, matching regular expression, use `:mark REGEX` and `:unmark REGEX` respectively. To diselect all selected files, use `:unmark`  
+
 Previews
 ========
 
@@ -208,6 +216,10 @@ The tags may also be used to automatically enable some options in
 certain directories. Refer to the documentation of the `:setintag`
 command.
 
+Selecting/diselecting tagged files
+------------------------------------
+Ranger can select/diselect files, depending on their TAG. To do this, use `:mark_tag TAG` and `:unmark_tag TAG` respectively.
+
 Metadata
 --------
 
@@ -257,7 +269,6 @@ when renaming, for example, if you would like to only change the file extension,
 you can do `:rename %s.txt`. There's also the `I` and `A` keybindings which
 open the console with a rename with the cursor at the start, respectively end,
 of the file name.
-
 
 Bulk renaming
 -------------
