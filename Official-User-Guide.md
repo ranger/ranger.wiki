@@ -36,13 +36,37 @@ browser) and switch between them with either `Alt-number` or `Tab`. If
 you open just two tabs, `ranger's` tabs effectively behave just like
 `mc's` panels. And you can even open more if such need arises.
 
-Movement
-========
+Basic keys
+===========
+For basic movement you can use `arrow keys` or keys inspired by `vim`:  
+`jk` moves up and down  
+`l` enters the selected directory or opens a file  
+`h` returns to the parent directory  
+  
+More useful keys:  
+`i` inspect file or exit from inspecting file. Inspect file means to show preview of current file in whole screen, available for scrolling  
+`q` quit. You can use this key to close active tab, quit from inspecting, quit from ranger  
 
-The basic movement keys are inspired by `vim`: `jk` moves up and down,
-`l` enters the selected directory or opens a file and `h` returns to the
-parent directory. Many other navigation keys known from `vim` work too,
-feel free to try them.
+
+Ranger command line and command hint
+====================================
+`:`(colon) opens ranger command line - a place for typing ranger commands by hands. But a lot of commands can be performed using command hint, without typing them by hands. 
+
+Command hint can be invoked, used keys bellow:  
+`g`  for navigation and tabs  
+`r`  for :open_with command  
+`y`  for yank(copy)  
+`d`  for cut/delete  
+`p`  for paste  
+`o`  for sort  
+`.`  for filter_stack  
+`z`  for changing settings  
+`u`  for "undo"  
+`M`  for linemode  
+`+`, `-`, `=` for setting access rights to file  
+
+Command hint consists of keys in left column and corresponding commands in right column. When you press a key, corresponding command is invoked.
+
 
 Configuration files
 ===================
@@ -269,6 +293,15 @@ when renaming, for example, if you would like to only change the file extension,
 you can do `:rename %s.txt`. There's also the `I` and `A` keybindings which
 open the console with a rename with the cursor at the start, respectively end,
 of the file name.
+
+Filtering (`f` key) and sorting (`o` key) files
+------------------------------------------------
+If there are too much files in current directory, you can use filtering to show only files matching your regular expression:  
+`:filter REGEX`   show only files, matching REGEX  
+`:filter`         reset filter  
+  
+You can also sort files, by pressing `o` and choose your preferred way of sorting from hint 
+
 
 Bulk renaming
 -------------
