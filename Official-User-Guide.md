@@ -36,23 +36,25 @@ browser) and switch between them with either `Alt-number` or `Tab`. If
 you open just two tabs, `ranger's` tabs effectively behave just like
 `mc's` panels. And you can even open more if such need arises.
 
-Basic keys
-===========
-For basic movement you can use `arrow keys` or keys inspired by `vim`:  
-`jk` moves up and down  
+Basic Navigation
+================
+
+For basic movement you can use the `arrow keys` or keys inspired by `vim`:  
+`j`/`k` move up and down  
 `l` enters the selected directory or opens a file  
 `h` returns to the parent directory  
   
 More useful keys:  
-`i` inspect file or exit from inspecting file. Inspect file means to show preview of current file in whole screen, available for scrolling  
-`q` quit. You can use this key to close active tab, quit from inspecting, quit from ranger  
+`i` inspect file or exit from inspecting file. Inspecting a file means to show a preview of the current file fullscreen, available for scrolling.
+`q` quit. You can use this key to close active tab, quit from inspecting or quit from ranger if this is the last tab. 
 
 
-Ranger command line and command hint
-====================================
-`:`(colon) opens ranger command line - a place for typing ranger commands by hands. But a lot of commands can be performed using command hint, without typing them by hands. 
+Ranger console and command hints
+================================
 
-Command hint can be invoked, used keys bellow:  
+`:`(colon) opens ranger's console - where you can manually run commands. But a lot of commands can be performed using key bindings, making use of the hints to find the correct mapping. 
+
+Command hints show up whenever a mapping has multiple continuations:  
 `g`  for navigation and tabs  
 `r`  for :open_with command  
 `y`  for yank(copy)  
@@ -63,9 +65,9 @@ Command hint can be invoked, used keys bellow:
 `z`  for changing settings  
 `u`  for "undo"  
 `M`  for linemode  
-`+`, `-`, `=` for setting access rights to file  
+`+`, `-`, `=` for setting access rights to files
 
-Command hint consists of keys in left column and corresponding commands in right column. When you press a key, corresponding command is invoked.
+Command hints consist of keys in the left column and corresponding commands in right column. When you press a key the corresponding command is invoked or further hints are revealed.
 
 
 Configuration files
@@ -161,11 +163,11 @@ last tab, the entire `ranger` process will close).
 
 Bookmarks
 =========
-Bookmark is just a character that is used for getting quick access to a folder. You can bookmark current folder using `m<key>` and get a quick access to it from any other place using `'<key>`. Use `''` to move back. Ranger saves your bookmarks by default
+A bookmark is just a character that is used for getting quick access to a folder. You can bookmark the current folder using `m<key>` and quickly access it from any other place using `'<key>`. Use `''` to move back. Ranger saves your bookmarks by default
 
 Selecting files
 =================
-To perform some commands on multiple files, it's needed to select them first. You can select current file by pressing `space` button. To invert selection, use `v` button. To select/diselect files, matching regular expression, use `:mark REGEX` and `:unmark REGEX` respectively. To diselect all selected files, use `:unmark`  
+To perform some commands on multiple files, it's needed to select them first. You can select the current file by pressing `space`. `v` inverts the selection and `V` enters a visual mode where you can select a range of files using movement or search. To select/unselect files matching regular expressions, use `:mark REGEX` and `:unmark REGEX` respectively. To unselect all selected files, use `:unmark` or `uv`.
 
 Previews
 ========
@@ -240,9 +242,10 @@ The tags may also be used to automatically enable some options in
 certain directories. Refer to the documentation of the `:setintag`
 command.
 
-Selecting/diselecting tagged files
+Selecting/unselecting tagged files
 ------------------------------------
-Ranger can select/diselect files, depending on their TAG. To do this, use `:mark_tag TAG` and `:unmark_tag TAG` respectively.
+
+Ranger can select/unselect files, depending on their TAG. To do this, use `:mark_tag TAG` and `:unmark_tag TAG` respectively.
 
 Metadata
 --------
@@ -296,11 +299,14 @@ of the file name.
 
 Filtering (`f` key) and sorting (`o` key) files
 ------------------------------------------------
-If there are too much files in current directory, you can use filtering to show only files matching your regular expression:  
-`:filter REGEX`   show only files, matching REGEX  
-`:filter`         reset filter  
+
+If there are too many files in the current directory, you can use filtering to show only files matching your regular expression:
+`:filter REGEX`   show only files, matching REGEX
+`:filter`         reset filter
+
+There's also the `:filter_stack` functionality, key `.`. You can add filters to a stack, including binary operators. By default all the filters apply one by one and a file has to pass each of them. Using the OR combinator, `.|`, you can combine filters in an OR relation so files pass the filter if they satisfy either one. For example, `.l.ttext<CR>.|`, would only show symlinks or files with a MIME type containing "text". Use `..` at any time to view your current `filter_stack`.
   
-You can also sort files, by pressing `o` and choose your preferred way of sorting from hint 
+You can also sort files, by pressing `o` and choosing your preferred way of sorting from the hints.
 
 
 Bulk renaming
