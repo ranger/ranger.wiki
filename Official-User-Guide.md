@@ -4,7 +4,7 @@ Contents
 * [User interface](#User-interface-)
 * [Basic navigation](#Basic-navigation-)
 * [Ranger console and command hints](#Ranger-console-and-command-hints-)
-* [Configuration files and Rifle](#Configuration-files-and-Rifle-)
+* [Configuration files](#Configuration-files-)
 * [Changing settings on the fly](#Changing-settings-on-the-fly-)
 * [Previews](#Previews-)
 * [File operations](#File-operations-)
@@ -68,7 +68,7 @@ Command hints show up whenever a mapping has multiple continuations:
 Command hints consist of keys in the left column and corresponding commands in right column. When you press a key the corresponding command is invoked or further hints are revealed.
 
 
-Configuration files and Rifle [^](#Contents)
+Configuration files [^](#Contents)
 =============================
 
 `ranger` uses 4 main configuration files:
@@ -97,14 +97,6 @@ environment variable `RANGER_LOAD_DEFAULT_RC` to `FALSE` to avoid loading
 *both* the default and your own rc.conf.  In this case you have to update your
 config manually though.
 
-Rifle
------
-
-`rifle` is a powerful smart file opener bundled with `ranger`. It
-tries to guess with what program it should open a given file based on
-its MIME type, extension, the available programs and a few other
-factors. It is configured with the `rifle.conf` file. It is used by
-`ranger` internally but may be used as a standalone program too.
 
 Changing settings on the fly [^](#Contents)
 =============================
@@ -296,12 +288,12 @@ command.
 
 Running external commands [^](#Contents)
 ==========================
-To run external command, ranger uses `:shell`(`s` key) and `:open_with`(`r` key) commands, followed by name of external command, followed by necessary parameters of external command.
+When you open a file, ranger automatically selects proper program to open the file, using [Rifle](#Rifle) and rifle.conf. If you want manually select program to open current file, you can use `:open_with` (`r` key) command, followed by your preferred program's name. If you want just run some shell command, you can use ranger's `:shell`(`s` key) command for this. Just type your command in ranger's console after `:shell`. You can use flags here to run program in some special way(with root rights, in background, etc) 
 
 Flags
 ------
 
-You can also use flags to make an external command run in some custom way. 
+Flags is used to make an external command run in some custom way. 
 
 use flag `w` if you need to see output of external command, like this `:shell -w free`  
 Flag `w` works only for `:shell` command  
@@ -310,6 +302,16 @@ use flag `f` to fork GUI program, , like this `:shell -f firefox`
 use flag `r` to run program with root rights. You can use more than one flag at the same time, like this `:shell -rw apt update`
 
 To get more info about flags, go here [Ranger Man #FLAGS](https://ranger.github.io/ranger.1.html#FLAGS)
+
+
+Rifle
+-----
+
+`rifle` is a powerful smart file opener bundled with `ranger`. It
+tries to guess with what program it should open a given file based on
+its MIME type, extension, the available programs and a few other
+factors. It is configured with the `rifle.conf` file. It is used by
+`ranger` internally but may be used as a standalone program too.
 
 More tips [^](#Contents)
 =========
