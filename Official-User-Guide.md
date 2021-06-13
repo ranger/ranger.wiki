@@ -309,8 +309,8 @@ If you'd like to copy files from one ranger instance to another, type
 instance.  This method can also be used to export a list of files.  They are
 saved in the file `~/.config/ranger/copy_buffer`.
 
-Rifle
------
+### Rifle
+
 
 `rifle` is a powerful smart file opener bundled with `ranger`. It
 tries to guess with what program it should open a given file based on
