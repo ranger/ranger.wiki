@@ -7,10 +7,11 @@ Contents
 * [Configuration files](#Configuration-files-)
 * [Changing settings on the fly](#Changing-settings-on-the-fly-)
 * [Previews](#Previews-)
-* [File operations](#File-operations-)
 * [Tabs, Bookmarks, Travelling](#Tabs-Bookmarks-Travelling-)
 * [Selection, Macros, Tags](#Selection-Macros-Tags-)
-* [Running external commands](#Running-external-commands-)
+* [Filtering, Sorting, Directory Flattening](#Filtering-Sorting-Directory-Flattening-)
+* [File operations](#File-operations-)
+* [Using Shell and Flags](#Using-Shell-and-Flags-)
 * [More tips](#More-tips-)
 
 Introduction
@@ -149,59 +150,6 @@ Simply saying: if you can convert a file to a jpg, `ranger` is
 able to show a graphical preview for it. Videos, PDFs, all sort of
 files.
 
-
-File operations [^](#Contents)
-===============
-To open a file and let Ranger choose which program to use to open it with (via
-`rifle`), just press Enter. To choose yourself, press `r`, and either choose
-from the list or type the program you want to use. You can also use the command
-`:open_with`.
-
-To add a file handler to Ranger's repertoire, run the command `ranger
---copy-config=rifle`, then edit the resulting file. For example, to add 
-Kolourpaint as an image editor, you could add:
-
- 
-    mime ^image, has kolourpaint, X, flag f = kolourpaint -- "$@"
- 
-
-The order of statements in this file reflects the order programs will be used
-and appear on the `r` list in. 
-
-
-
-To copy a file, highlight it, press `yy` to mark it for copying
-(analogously to copying a line in `vim` with `yy`), then navigate to a
-target directory (or switch a tab if you decided to do it the "`mc`
-way") and then press "pp" to paste it (again, almost like in `vim`).
-
-(To copy only the directory, filename, or file path with name as text to
-your clipboard — requires that [xclip](https://github.com/astrand/xclip),
-[xsel](http://www.vergenet.net/~conrad/software/xsel/) or
-[pbcopy](https://www.unix.com/man-page/all/1/pbcopy/) (in case of mac os)
-is installed — use `yd`, `yn`, and `yp` respectively.
-Copying actual files remains internal to ranger.)
-
-Moving a file differs very little from copying it: just use `dd` instead
-of `yy` at the beginning.
-
-To copy/move multiple files, just mark them with `Space` then use
-`dd`/`yy`. If you want to operate on multiple files stored in different
-directories, you may use `ya`/`da` to add them to the list of files to be
-copied/moved before pasting them.
-
-(Note that the copy/cut buffers can be used for other operations as
-well, by using the `%c` macro in your commands. For example, adding
-files to the cut/copy buffer using `ya`/`da` then using the `:shell -w
-printf %c | xargs rm` command allows you to delete multiple files in
-multiple directories. Remember to clear the buffer once you're done
-using `ud`/`uy`.)
-
-If you'd like to copy files from one ranger instance to another, type
-`:save_copy_buffer` in one and `:load_copy_buffer` in the other ranger
-instance.  This method can also be used to export a list of files.  They are
-saved in the file `~/.config/ranger/copy_buffer`.
-
 Tabs, Bookmarks, Travelling [^](#Contents)
 ===========================
 Tabs and/or Bookmarks are used for getting quick access to some directories.
@@ -270,7 +218,7 @@ If you run just `:delete` it will delete all files of your selection, because co
 
 So, you need to highlight the file you need to delete, and type on ranger console following command `:delete %f`
 
-Tags [^](#Contents)
+Tags
 -----
 
 Tags are single characters which are displayed left of a filename.
@@ -286,23 +234,80 @@ The tags may also be used to automatically enable some options in
 certain directories. Refer to the documentation of the `:setintag`
 command.
 
-Running external commands [^](#Contents)
-==========================
-When you open a file, ranger automatically selects proper program to open the file, using [Rifle](#Rifle) and rifle.conf. If you want manually select program to open current file, you can use `:open_with` (`r` key) command, followed by your preferred program's name. If you want just run some shell command, you can use ranger's `:shell`(`s` key) command for this. Just type your command in ranger's console after `:shell`. You can use flags here to run program in some special way(with root rights, in background, etc) 
+Filtering, Sorting, Directory Flattening [^](#Contents)
+========================================
 
-Flags
-------
+If there are too many files in the current directory, you can use filtering (`f` key) to show only files matching your regular expression.
+Run `:filter REGEX` to show only files, matching REGEX and `:filter` to reset filter
 
-Flags is used to make an external command run in some custom way. 
+There's also the `:filter_stack` functionality, key `.`. You can add filters to a stack, including binary operators. By default all the filters apply one by one and a file has to pass each of them. Using the OR combinator, `.|`, you can combine filters in an OR relation so files pass the filter if they satisfy either one. For example, `.l.ttext<CR>.|`, would only show symlinks or files with a MIME type containing "text". Use `..` at any time to view your current `filter_stack`.
+  
+You can also sort files, by pressing `o` and choosing your preferred way of sorting from the hints.
 
-use flag `w` if you need to see output of external command, like this `:shell -w free`  
-Flag `w` works only for `:shell` command  
-use flag `t` to fork console program (run in a new terminal window), like this `:shell -t nano`  
-use flag `f` to fork GUI program, , like this `:shell -f firefox`  
-use flag `r` to run program with root rights. You can use more than one flag at the same time, like this `:shell -rw apt update`
+Directory flattening
+--------------------
 
-To get more info about flags, go here [Ranger Man #FLAGS](https://ranger.github.io/ranger.1.html#FLAGS)
+If you're browsing a moderetely nested directory tree, you may find
+`:flat` useful. It allows to browse a directory tree in a linear
+fashion: all the files up to the n-th level are shown together. It's a
+bit hard to explain so just call `:flat 1` and observe what happens.
+The argument is the maximum number of directories to flatten. Pass -1
+for no limit (use with caution!) and 0 to disable `:flat`.
 
+
+File operations [^](#Contents)
+==============================  
+Opening, moving, copy-pasting
+-------
+To open a file and let Ranger choose which program to use to open it with (via
+[`rifle`](#Rifle)), just press Enter. To choose yourself, press `r`, and either choose
+from the list or type the program you want to use. You can also use the command
+`:open_with`.
+
+To add a file handler to Ranger's repertoire, run the command `ranger
+--copy-config=rifle`, then edit the resulting file. For example, to add 
+Kolourpaint as an image editor, you could add:
+
+ 
+    mime ^image, has kolourpaint, X, flag f = kolourpaint -- "$@"
+ 
+
+The order of statements in this file reflects the order programs will be used
+and appear on the `r` list in. 
+
+
+
+To copy a file, highlight it, press `yy` to mark it for copying
+(analogously to copying a line in `vim` with `yy`), then navigate to a
+target directory (or switch a tab if you decided to do it the "`mc`
+way") and then press "pp" to paste it (again, almost like in `vim`).
+
+(To copy only the directory, filename, or file path with name as text to
+your clipboard — requires that [xclip](https://github.com/astrand/xclip),
+[xsel](http://www.vergenet.net/~conrad/software/xsel/) or
+[pbcopy](https://www.unix.com/man-page/all/1/pbcopy/) (in case of mac os)
+is installed — use `yd`, `yn`, and `yp` respectively.
+Copying actual files remains internal to ranger.)
+
+Moving a file differs very little from copying it: just use `dd` instead
+of `yy` at the beginning.
+
+To copy/move multiple files, just mark them with `Space` then use
+`dd`/`yy`. If you want to operate on multiple files stored in different
+directories, you may use `ya`/`da` to add them to the list of files to be
+copied/moved before pasting them.
+
+(Note that the copy/cut buffers can be used for other operations as
+well, by using the `%c` macro in your commands. For example, adding
+files to the cut/copy buffer using `ya`/`da` then using the `:shell -w
+printf %c | xargs rm` command allows you to delete multiple files in
+multiple directories. Remember to clear the buffer once you're done
+using `ud`/`uy`.)
+
+If you'd like to copy files from one ranger instance to another, type
+`:save_copy_buffer` in one and `:load_copy_buffer` in the other ranger
+instance.  This method can also be used to export a list of files.  They are
+saved in the file `~/.config/ranger/copy_buffer`.
 
 Rifle
 -----
@@ -312,6 +317,50 @@ tries to guess with what program it should open a given file based on
 its MIME type, extension, the available programs and a few other
 factors. It is configured with the `rifle.conf` file. It is used by
 `ranger` internally but may be used as a standalone program too.
+
+Renaming
+--------
+To rename a file just highlight it and press `cw` like you would change 
+a word with vim, in the bottom of the screen the `:rename` command will appear
+waiting for the new file name, type it and press enter. You can also use the %s
+when renaming, for example, if you would like to only change the file extension,
+you can do `:rename %s.txt`. There's also the `I` and `A` keybindings which
+open the console with a rename with the cursor at the start, respectively end,
+of the file name.
+
+Bulk renaming 
+-------------
+
+`ranger` supports bulk file renaming with the `:bulkrename` command.
+Mark the files that you want to rename and call `:bulkrename`. It
+should open a file containing a list of these files in your text
+editor (determined with `rifle`). You may freely change the names in
+that file. When you are done, save the file and close the editor.
+`ranger` will show you a preview of what will happen in a few moments.
+
+`:bulkrename` works great with `:flat`!
+
+Deleting and creating
+---------------------
+You can delete files from selection using `:delete` command. To create file 
+or directory, use `:touch FILENAME` and `:mkdir DIRNAME` respectively
+
+Using shell and Flags [^](#Contents)
+=====================================
+Ranger allows you to use shell. Just type your shell command in ranger's console after `:shell` and press `Enter` to run it. You can use flags there to run program/command in some special way(with root rights, in background, etc) 
+
+Flags
+------
+
+Flags is used to make an external command run in some custom way. 
+
+use flag `w` if you need to see output of external command, like this `:shell -w free`  
+use flag `t` to fork console program (run in a new terminal window), like this `:shell -t nano`  
+use flag `f` to fork GUI program, , like this `:shell -f firefox`  
+use flag `r` to run program with root rights. You can use more than one flag at the same time, like this `:shell -rw apt update`
+
+To get more info about flags, go here [Ranger Man #FLAGS](https://ranger.github.io/ranger.1.html#FLAGS)
+
 
 More tips [^](#Contents)
 =========
@@ -356,48 +405,4 @@ a custom linemode, please refer to this page:
 
 `:meta` stores the metadata in the ".metadata.json" file for each
 directory in which it is used.
-
-Directory flattening
---------------------
-
-If you're browsing a moderetely nested directory tree, you may find
-`:flat` useful. It allows to browse a directory tree in a linear
-fashion: all the files up to the n-th level are shown together. It's a
-bit hard to explain so just call `:flat 1` and observe what happens.
-The argument is the maximum number of directories to flatten. Pass -1
-for no limit (use with caution!) and 0 to disable `:flat`.
-
-Renaming
---------
-To rename a file just highlight it and press `cw` like you would change 
-a word with vim, in the bottom of the screen the `:rename` command will appear
-waiting for the new file name, type it and press enter. You can also use the %s
-when renaming, for example, if you would like to only change the file extension,
-you can do `:rename %s.txt`. There's also the `I` and `A` keybindings which
-open the console with a rename with the cursor at the start, respectively end,
-of the file name.
-
-Filtering (`f` key) and sorting (`o` key) files
-------------------------------------------------
-
-If there are too many files in the current directory, you can use filtering to show only files matching your regular expression:
-`:filter REGEX`   show only files, matching REGEX
-`:filter`         reset filter
-
-There's also the `:filter_stack` functionality, key `.`. You can add filters to a stack, including binary operators. By default all the filters apply one by one and a file has to pass each of them. Using the OR combinator, `.|`, you can combine filters in an OR relation so files pass the filter if they satisfy either one. For example, `.l.ttext<CR>.|`, would only show symlinks or files with a MIME type containing "text". Use `..` at any time to view your current `filter_stack`.
-  
-You can also sort files, by pressing `o` and choosing your preferred way of sorting from the hints.
-
-
-Bulk renaming 
--------------
-
-`ranger` supports bulk file renaming with the `:bulkrename` command.
-Mark the files that you want to rename and call `:bulkrename`. It
-should open a file containing a list of these files in your text
-editor (determined with `rifle`). You may freely change the names in
-that file. When you are done, save the file and close the editor.
-`ranger` will show you a preview of what will happen in a few moments.
-
-`:bulkrename` works great with `:flat`!
  
