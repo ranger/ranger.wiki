@@ -1,9 +1,25 @@
+Contents 
+========
+* [Introduction](#Introduction)
+* [User interface](#User-interface-)
+* [Basic navigation](#Basic-navigation-)
+* [Ranger console and command hints](#Ranger-console-and-command-hints-)
+* [Configuration files and Rifle](#Configuration-files-and-Rifle-)
+* [Changing settings on the fly](#Changing-settings-on-the-fly-)
+* [Previews](#Previews-)
+* [File operations](#File-operations-)
+* [Tabs, Bookmarks, Travelling](#Tabs-Bookmarks-Travelling-)
+* [Selection, Macros, Tags](#Selection-Macros-Tags-)
+* [Running external commands](#Running-external-commands-)
+* [More tips](#More-tips-)
+
 Introduction
 ============
 
-This guide will teach you how to efficiently use `ranger`.
+This guide will teach you how to efficiently use `ranger`. 
+You can use [^](#Contents)-link near headings, to jump back to Contents.
 
-User interface
+User interface [^](#Contents)
 ==============
 
 The main window consists of three panels by default (it's called [Miller
@@ -15,28 +31,10 @@ columns](https://en.wikipedia.org/wiki/Miller_columns) by the way):
 -   the right one serves various previews; I will tell you more about it
     later.
 
-If you're familiar with [vim](http://www.vim.org), you should feel right at home with
-`ranger's` UI conventions. `ranger` uses the `hjkl` keys for navigation
-and borrows many idioms from `vim`. For example: `yy` (copy line in
-`vim`) copies a file, `pp` pastes it and `dd` cuts the file. The more
-complex functions may be called from the command line invoked with `:`
-(a colon).
-
 The current file's attributes may be seen at the bottom and the current
 directory path may be seen at the top.
 
-For the `mc` users
-------------------
-
-If you're familiar with `mc` ([Midnight Commander](https://www.midnight-commander.org)) the first thing you
-may notice is the lack of the second panel for the file navigation. It
-may seem like a limitation but in most cases people use only one panel
-at a time. `ranger` allows you to create new tabs (like in a web
-browser) and switch between them with either `Alt-number` or `Tab`. If
-you open just two tabs, `ranger's` tabs effectively behave just like
-`mc's` panels. And you can even open more if such need arises.
-
-Basic Navigation
+Basic Navigation [^](#Contents)
 ================
 
 For basic movement you can use the `arrow keys` or keys inspired by `vim`:  
@@ -49,7 +47,7 @@ More useful keys:
 `q` quit. You can use this key to close active tab, quit from inspecting or quit from ranger if this is the last tab. 
 
 
-Ranger console and command hints
+Ranger console and command hints [^](#Contents)
 ================================
 
 `:`(colon) opens ranger's console - where you can manually run commands. But a lot of commands can be performed using key bindings, making use of the hints to find the correct mapping. 
@@ -70,8 +68,8 @@ Command hints show up whenever a mapping has multiple continuations:
 Command hints consist of keys in the left column and corresponding commands in right column. When you press a key the corresponding command is invoked or further hints are revealed.
 
 
-Configuration files
-===================
+Configuration files and Rifle [^](#Contents)
+=============================
 
 `ranger` uses 4 main configuration files:
 
@@ -99,7 +97,68 @@ environment variable `RANGER_LOAD_DEFAULT_RC` to `FALSE` to avoid loading
 *both* the default and your own rc.conf.  In this case you have to update your
 config manually though.
 
-File operations
+Rifle
+-----
+
+`rifle` is a powerful smart file opener bundled with `ranger`. It
+tries to guess with what program it should open a given file based on
+its MIME type, extension, the available programs and a few other
+factors. It is configured with the `rifle.conf` file. It is used by
+`ranger` internally but may be used as a standalone program too.
+
+Changing settings on the fly [^](#Contents)
+=============================
+You can change some ranger settings without editing config files.
+These changes are valid for the current ranger session only.
+To do this, press `z` button and use command hint. For example,
+`zh` toggles showing/hiding hidden files.
+
+Previews [^](#Contents)
+========
+
+I've mentioned the previews in the right column of `ranger`. I believe
+they deserve a separate section in this guide.
+
+All file previews are supplied by the `scope.sh` config file. It is a
+regular shell script and it's behavior is documented in detail inside of
+it.
+
+Image previews
+--------------
+
+A very special case of the previews are the image previews. Yes,
+`ranger` can display images in your terminal. It uses an utility
+supplied with the `w3m` web browser (sometimes packaged in a separate
+package, like `w3m-img` in Debian). While it's reliable most of the
+time, please be aware that it is a hack and may behave very strangely at
+times.
+
+Now `ranger` supports reliable image previews in `urxvt`, `iTerm2`, 
+`terminology` terminal emulators. To enable it, open your `rc.conf` file 
+and set `preview_images_method` to `urxvt`, `iterm2` or `terminology`, depending
+on your terminal. For the `urxvt` method to work on Arch Linux it might be 
+needed to install the `rxvt-unicode-pixbuf` package instead of the regular 
+`rxvt-unicode`.
+
+To toogle image previewing, use `zi`
+
+Custom image previews
+---------------------
+
+In the recent versions of `ranger`, the mechanism of the image previews
+was extended and generalized. When calling `scope.sh`, `ranger` sets the
+`$cached` environmental variable containing a unique path to a file
+where the image preview may be generated if needed. `scope.sh` may then
+save an image to that path and exit with the exitcode `6` (documented
+inside `scope.sh`, may be a subject to some changes) to tell `ranger` to
+use it. 
+  
+Simply saying: if you can convert a file to a jpg, `ranger` is
+able to show a graphical preview for it. Videos, PDFs, all sort of
+files.
+
+
+File operations [^](#Contents)
 ===============
 To open a file and let Ranger choose which program to use to open it with (via
 `rifle`), just press Enter. To choose yourself, press `r`, and either choose
@@ -151,69 +210,108 @@ If you'd like to copy files from one ranger instance to another, type
 instance.  This method can also be used to export a list of files.  They are
 saved in the file `~/.config/ranger/copy_buffer`.
 
-Tabs
-====
+Tabs, Bookmarks, Travelling [^](#Contents)
+===========================
+Tabs and/or Bookmarks are used for getting quick access to some directories.
+You can also go throughout directories, using `:travel` command. It's also fast.
+Ranger does also have command hint, responsible for navigating. Press `g` to invoke it.
 
-If you're working in more than one directory at a time -- and you most
-likely are -- you may create tabs for each directory to which you want to
+Tabs
+----
+
+you may create tabs for each directory to which you want to
 have a quick access. The tabs are numbered. To switch to the N-th tab,
 press `Alt-N`, where `N` is the tab number. If such tab does not exist
-yet, it will be created. To close a tab, press `q` (if you close the
+yet, it will be created. You can also switch between tabs, using `Tab`
+and `shift-Tab` keys. To close a tab, press `q` (if you close the
 last tab, the entire `ranger` process will close).
 
 Bookmarks
-=========
-A bookmark is just a character that is used for getting quick access to a folder. You can bookmark the current folder using `m<key>` and quickly access it from any other place using `'<key>`. Use `''` to move back. Ranger saves your bookmarks by default
+---------
 
-Selecting files
-=================
-To perform some commands on multiple files, it's needed to select them first. You can select the current file by pressing `space`. `v` inverts the selection and `V` enters a visual mode where you can select a range of files using movement or search. To select/unselect files matching regular expressions, use `:mark REGEX` and `:unmark REGEX` respectively. To unselect all selected files, use `:unmark` or `uv`.
+A bookmark is just a character that is used for getting quick access to a directory.
+You can bookmark the current folder using `m<key>` and quickly access it from any 
+other place using `'<key>`. Use `''` to move back. Ranger saves your bookmarks by default
 
-Previews
-========
+Travelling
+-----------
 
-I've mentioned the previews in the right column of `ranger`. I believe
-they deserve a separate section in this guide.
+What if you need fast access to a directory, that is not in your bookmarks? In that case, you 
+can use `:travel` command. Just type `:travel ` in your ranger console and then type first letters 
+of directory or file. `:travel` finds the directory and automatically go there, waiting for the name 
+of next directory from you. So, you can go throughout multiple nested directories by just partly typing 
+their names.
 
-All file previews are supplied by the `scope.sh` config file. It is a
-regular shell script and it's behavior is documented in detail inside of
-it.
+Selection, Macros, Tags [^](#Contents)
+========================
+Selection and Macros are used in ranger to specify file(s), on which command will be performed.
+Commands by default works with files in selection, but you can specify other file for command, using macros.
+You can also set a tag to a file(s) and then add files in selection, depending on their tag.
+Sometimes it may be very useful.
 
-Image previews
---------------
+Selection
+---------
+Ranger commands by default works with selection. The selection is all
+marked files if there are any, otherwise the current file  
+  
+You can mark current file by pressing `space`, `v` inverts the selection and `V` enters a visual mode where you can mark a range
+of files using movement or search  
+To mark/unmark files matching regular expressions, use `:mark REGEX` and `:unmark REGEX` respectively  
+To mark/unmark files, depending on their TAG, use `:mark_tag TAG` and `:unmark_tag TAG` respectively  
+To unmark all marked files, use `:unmark` or `uv`  
+  
+A yellow __Mrk__ symbol at the bottom right indicates that there are marked files in this directory  
 
-A very special case of the previews are the image previews. Yes,
-`ranger` can display images in your terminal. It uses an utility
-supplied with the `w3m` web browser (sometimes packaged in a separate
-package, like `w3m-img` in Debian). While it's reliable most of the
-time, please be aware that it is a hack and may behave very strangely at
-times.
+Macros
+------
+If you type command on ranger console, you can use one of the macros bellow to abbreviate things  
 
-Since the commit `9b73aeb` (merged around 10 October 2016) `ranger` supports reliable image previews in `urxvt` and `iTerm2` terminal emulators. To enable it, set `preview_images_method` to either `urxvt` or `iterm2`. Please refer to the documentation for further information. For the `urxvt` method to work on Arch Linux it might be needed to install the `rxvt-unicode-pixbuf` package instead of the regular `rxvt-unicode`.
+`%f`   the highlighted file  
+`%d`   the path of the current directory  
+`%s`   the selected files in the current directory  
+`%t`   all tagged files in the current directory  
+`%c`   the full paths of the currently copied/cut files  
+`%p`   the full paths of selected files  
+  
+Suppose, you have some files selected, but wanted to run `:delete` command only on one file.
+If you run just `:delete` it will delete all files of your selection, because commands work by default with selections. 
 
-Custom image previews
----------------------
+So, you need to highlight the file you need to delete, and type on ranger console following command `:delete %f`
 
-In the recent versions of `ranger`, the mechanism of the image previews
-was extended and generalized. When calling `scope.sh`, `ranger` sets the
-`$cached` environmental variable containing a unique path to a file
-where the image preview may be generated if needed. `scope.sh` may then
-save an image to that path and exit with the exitcode `6` (documented
-inside `scope.sh`, may be a subject to some changes) to tell `ranger` to
-use it. Simply saying: if you can convert a file to a jpg, `ranger` is
-able to show a graphical preview for it. Videos, PDFs, all sort of
-files.
+Tags [^](#Contents)
+-----
 
-Rifle
-=====
+Tags are single characters which are displayed left of a filename.
+By pressing `t` you can set default tag (which is asterisk `*`) to
+a file or remove a tag from the file. To remove tags from selection,
+use `ut`. You are not limited by only default tag. Pressing a quotation 
+mark `"` followed by any other character sets this character as a tag
+for the file. Tags are persistent and will be there until you remove 
+them manually. It may be used for example for marking the already read 
+e-books, or files that need some action.
+  
+The tags may also be used to automatically enable some options in
+certain directories. Refer to the documentation of the `:setintag`
+command.
 
-`rifle` is a powerful smart file opener bundled with `ranger`. It
-tries to guess with what program it should open a given file based on
-its MIME type, extension, the available programs and a few other
-factors. It is configured with the `rifle.conf` file. It is used by
-`ranger` internally but may be used as a standalone program too.
+Running external commands [^](#Contents)
+==========================
+To run external command, ranger uses `:shell`(`s` key) and `:open_with`(`r` key) commands, followed by name of external command, followed by necessary parameters of external command.
 
-More tips
+Flags
+------
+
+You can also use flags to make an external command run in some custom way. 
+
+use flag `w` if you need to see output of external command, like this `:shell -w free`  
+Flag `w` works only for `:shell` command  
+use flag `t` to fork console program (run in a new terminal window), like this `:shell -t nano`  
+use flag `f` to fork GUI program, , like this `:shell -f firefox`  
+use flag `r` to run program with root rights. You can use more than one flag at the same time, like this `:shell -rw apt update`
+
+To get more info about flags, go here [Ranger Man #FLAGS](https://ranger.github.io/ranger.1.html#FLAGS)
+
+More tips [^](#Contents)
 =========
 
 Getting Help
@@ -226,26 +324,6 @@ You can get help while using Ranger by pressing `?`, followed by:
 -   `c`: opens a list of available commands and descriptions 
 -   `s`: opens a list of settings and their current values
 
-File tagging
-------------
-
-By pressing `t` you may mark a file with an asterisk (`*`). It is
-persistent and will be there until you remove it manually. It may be
-used for example for marking the already read e-books, or files that
-need some action.
-
-You can actually mark files with almost any other character besides the
-asterisk. Pressing a quotation mark (`"`) followed by any other
-character marks the file with that character.
-
-The tags may also be used to automatically enable some options in
-certain directories. Refer to the documentation of the `:setintag`
-command.
-
-Selecting/unselecting tagged files
-------------------------------------
-
-Ranger can select/unselect files, depending on their TAG. To do this, use `:mark_tag TAG` and `:unmark_tag TAG` respectively.
 
 Metadata
 --------
@@ -309,7 +387,7 @@ There's also the `:filter_stack` functionality, key `.`. You can add filters to 
 You can also sort files, by pressing `o` and choosing your preferred way of sorting from the hints.
 
 
-Bulk renaming
+Bulk renaming 
 -------------
 
 `ranger` supports bulk file renaming with the `:bulkrename` command.
@@ -320,3 +398,4 @@ that file. When you are done, save the file and close the editor.
 `ranger` will show you a preview of what will happen in a few moments.
 
 `:bulkrename` works great with `:flat`!
+ 
