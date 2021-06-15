@@ -3,9 +3,8 @@ Contents
 * [Introduction](#Introduction)
 * [User interface](#User-interface-)
 * [Basic navigation](#Basic-navigation-)
-* [Ranger console and command hints](#Ranger-console-and-command-hints-)
-* [Configuration files](#Configuration-files-)
-* [Changing settings on the fly](#Changing-settings-on-the-fly-)
+* [Key bindings and hints](#key-bindings-and-hints-)
+* [Configuration](#configuration-)
 * [Previews](#Previews-)
 * [Tabs, Bookmarks, Travelling](#Tabs-Bookmarks-Travelling-)
 * [Selection, Macros, Tags](#Selection-Macros-Tags-)
@@ -18,7 +17,7 @@ Introduction
 ============
 
 This guide will teach you how to efficiently use `ranger`. 
-You can use [^](#Contents)-link near headings, to jump back to Contents.
+You can use [^](#Contents)-link near top level headings, to jump back to Contents.
 
 User interface [^](#Contents)
 ==============
@@ -34,6 +33,8 @@ columns](https://en.wikipedia.org/wiki/Miller_columns) by the way):
 
 The current file's attributes may be seen at the bottom and the current
 directory path may be seen at the top.
+  
+`:`(colon) opens ranger's console - where you can manually run commands.
 
 Basic Navigation [^](#Contents)
 ================
@@ -47,11 +48,10 @@ More useful keys:
 `i` inspect file or exit from inspecting file. Inspecting a file means to show a preview of the current file fullscreen, available for scrolling.
 `q` quit. You can use this key to close active tab, quit from inspecting or quit from ranger if this is the last tab. 
 
-
-Ranger console and command hints [^](#Contents)
+Key bindings and hints [^](#Contents)
 ================================
 
-`:`(colon) opens ranger's console - where you can manually run commands. But a lot of commands can be performed using key bindings, making use of the hints to find the correct mapping. 
+A lot of commands can be performed using key bindings, making use of the hints to find the correct mapping. 
 
 Command hints show up whenever a mapping has multiple continuations:  
 `g`  for navigation and tabs  
@@ -69,7 +69,7 @@ Command hints show up whenever a mapping has multiple continuations:
 Command hints consist of keys in the left column and corresponding commands in right column. When you press a key the corresponding command is invoked or further hints are revealed.
 
 
-Configuration files [^](#Contents)
+Configuration [^](#Contents)
 =============================
 
 `ranger` uses 4 main configuration files:
@@ -99,8 +99,8 @@ environment variable `RANGER_LOAD_DEFAULT_RC` to `FALSE` to avoid loading
 config manually though.
 
 
-Changing settings on the fly [^](#Contents)
-=============================
+Changing settings on the fly
+----------------------------
 You can change some ranger settings without editing config files.
 These changes are valid for the current ranger session only.
 To do this, press `z` button and use command hint. For example,
