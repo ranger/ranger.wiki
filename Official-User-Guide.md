@@ -31,10 +31,29 @@ columns](https://en.wikipedia.org/wiki/Miller_columns) by the way):
 -   the right one serves various previews; I will tell you more about it
     later.
 
+If you're familiar with [vim](http://www.vim.org), you should feel right at home with
+`ranger's` UI conventions. `ranger` uses the `hjkl` keys for navigation
+and borrows many idioms from `vim`. For example: `yy` (copy line in
+`vim`) copies a file, `pp` pastes it and `dd` cuts the file. The more
+complex functions may be called from the command line invoked with `:`
+(a colon).
+
 The current file's attributes may be seen at the bottom and the current
 directory path may be seen at the top.
   
 `:`(colon) opens ranger's console - where you can manually run commands.
+
+For the `mc` users
+------------------
+
+If you're familiar with `mc` ([Midnight Commander](https://www.midnight-commander.org))
+the first thing you may notice is the lack of the second panel for the
+file navigation. It may seem like a limitation but in most cases people
+use only one panel at a time.
+`ranger` allows you to create new tabs (like in a web browser) and
+switch between them with either `Alt-number` or `Tab`. If you open just
+two tabs, `ranger's` tabs effectively behave just like `mc's` panels.
+And you can even open more if such need arises.
 
 Basic Navigation [^](#Contents)
 ================
