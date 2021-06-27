@@ -532,6 +532,28 @@ class show_files_in_finder(Command):
 
 ```
 
+### Skim Integration
+```python
+class sk_select(Command):
+    def execute(self):
+        import subprocess
+        from ranger.ext.get_executables import get_executables
+        
+        if 'sk' not in get_executables():
+            self.fm.notify('Could not find skim', bad=True)
+            return
+
+        sk = self.fm.execute_command('sk ',universal_newlines=True, stdout=subprocess.PIPE)
+        stdout, _ = sk.communicate()
+        if sk.returncode == 0:
+            selected = os.path.abspath(stdout.strip())
+            if os.path.isdir(selected):
+                self.fm.cd(selected)
+            else:
+                self.fm.select_file(selected)
+```
+Invoke it as ```:sk_select``` from ranger or bind it to a key as ``` map <C-f> sk_select ``` in rc.conf
+
 
 ## Tags
 
