@@ -22,8 +22,7 @@ Puedes utilizar el enlace [^](#Contenido) junto a los encabezados, para regresar
 Interfaz de usuario [^](#Contenido)
 ===================
 
-La ventana principal muestra de manera predeterminada tres paneles (por cierto, se les llama [columnas Miller
-columns](https://en.wikipedia.org/wiki/Miller_columns)):
+La ventana principal muestra de manera predeterminada tres paneles (por cierto, se les llama [columnas Miller](https://en.wikipedia.org/wiki/Miller_columns)):
 
 -   la central con el contenido del directorio actual,
 -   el de la izquierda muestra el directorio principal, con el directorio actual resaltado,
