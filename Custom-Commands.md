@@ -180,6 +180,7 @@ class fzf_select(Command):
 
     def execute(self):
         import subprocess
+        import os
         from ranger.ext.get_executables import get_executables
 
         if 'fzf' not in get_executables():
