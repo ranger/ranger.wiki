@@ -274,7 +274,9 @@ There's also the `:filter_stack` functionality, key `.`. You can add filters to 
   
 You can also sort files, by pressing `o` and choosing your preferred way of sorting from the hints. 
 
-__TIP:__ if you want to sort folders by size, you need to get size of their content. You can do it by selecting all files/folders (`v` key) and pressing keys`dc`. And then just press `os` to sort files/folders by size.
+__TIP 1:__ if you want to sort folders by size, you need to get size of their content. You can do it by selecting all files/folders (`v` key) and pressing keys`dc`. And then just press `os` to sort files/folders by size.  
+
+__TIP 2:__ You can also see a list of folders, sorted by their size (from biggest to smallest) using `dU`. This keybinding invokes the shell command `du`, sorts its result and shows it you.
 
 Directory flattening
 --------------------
