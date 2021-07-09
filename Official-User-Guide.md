@@ -272,7 +272,9 @@ Run `:filter REGEX` to show only files matching REGEX and `:filter` to reset fil
 
 There's also the `:filter_stack` functionality, key `.`. You can add filters to a stack, including binary operators. By default all the filters apply one by one and a file has to pass each of them. Using the OR combinator, `.|`, you can combine filters in an OR relation so files pass the filter if they satisfy either one. For example, `.l.ttext<CR>.|`, would only show symlinks or files with a MIME type containing "text". Use `..` at any time to view your current `filter_stack`.
   
-You can also sort files, by pressing `o` and choosing your preferred way of sorting from the hints.
+You can also sort files, by pressing `o` and choosing your preferred way of sorting from the hints. 
+
+__TIP:__ if you want to sort folders by size, you need to get size of their content. You can do it by selecting all files/folders (`v` key) and pressing keys`dc`. And then just press `os` to sort files/folders by size.
 
 Directory flattening
 --------------------
