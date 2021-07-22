@@ -2,7 +2,7 @@ You can use the following to open ranger from GUI apps (e.g. Firefox Downloads, 
 
 First create `open-tui` (and set `chmod +x` on it):
 
-```
+```sh
 #!/bin/bash
 tool=$1
 loc="$2"
@@ -13,6 +13,7 @@ if [[ ! -e $loc ]]; then
 fi
 
 i3-msg exec 'urxvt -e '$tool' "'$loc'"'
+#st -e $tool $loc  # If you used st with dwm
 ```
 
 You need to modify i3-msg if you are using Gnome or something else rather than i3wm.
