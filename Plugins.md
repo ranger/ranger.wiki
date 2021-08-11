@@ -2,34 +2,19 @@ Here's a place for your custom plugins!
 
 Add the plugins to the directory `~/.config/ranger/plugins/`.
 
-1. __lame plugin for mp3 conversion__: https://github.com/madskjeldgaard/ranger-lame
-
-2. __SoX integration plugin for managing, manipulating and converting audio files__: https://github.com/madskjeldgaard/ranger-sox
-
-3. __git annex plugin__: https://github.com/matze/ranger-annex
-
-4. __plugin directory diff__: https://github.com/alex8866/eranger/blob/master/ranger/config/plugins/plugin_direcory_diff.py
-
-5. __Ranger Devicons plugin (file icon glyphs for ranger)__: https://github.com/alexanderjeurissen/ranger_devicons
-
-6. __[Autojump](https://github.com/wting/autojump) integration for ranger__: https://github.com/fdw/ranger-autojump
-
-7. __feedranger (feed reader using ranger as a UI)__: https://github.com/stefandtw/feedranger
-
-8. __fzf-marks (fuzzy bookmark with fzf)__: https://github.com/laggardkernel/ranger-fzf-marks
-
-9. __ranger-cmus (integration with [cmus](https://cmus.github.io/) audio player)__: https://github.com/maximtrp/ranger-cmus
-
-10. __ranger-archives (support for creating and extracting archives)__: https://github.com/maximtrp/ranger-archives 
-
-11. __ranger z integration to jump around__: https://github.com/ask1234560/ranger-zjumper
-
-12. __ranger multiple keyboard (support hotkeys for more keyboard layouts)__: https://github.com/mrgoodvin/ranger_keybord
-
-13. __ranger-devicons2 (icons and types (like ls -F) in file list)__: https://github.com/cdump/ranger-devicons2
-
-14. __ranger-gitplug ("git" command integration)__: https://github.com/yonghie/ranger-gitplug
-
-15. __ranger-gpg (encrypt files and directories with gpg)__: https://gitlab.com/Ragnyll/ranger-gpg
-
-16. __zoxide integration, for a smarter cd command__: https://github.com/jchook/ranger-zoxide
+- [feedranger](https://github.com/stefandtw/feedranger), feed reader using ranger as a UI
+- [plugin directory diff](https://github.com/alex8866/eranger/blob/master/ranger/config/plugins/plugin_direcory_diff.py)
+- [ranger-annex](https://github.com/matze/ranger-annex), integrate [git-annex](https://git-annex.branchable.com/) calls into ranger
+- [ranger-archives](https://github.com/maximtrp/ranger-archives), support for creating and extracting archives
+- [ranger-autojump](https://github.com/fdw/ranger-autojump), [autojump](https://github.com/wting/autojump) integration for ranger
+- [ranger-cmus](https://github.com/maximtrp/ranger-cmus), integration with [cmus](https://cmus.github.io/) audio player
+- [ranger-devicons2](https://github.com/cdump/ranger-devicons2), icons and types (like `ls -F`) in file list
+- [ranger-fzf-marks](https://github.com/laggardkernel/ranger-fzf-marks), bookmark with fuzzy finder fzf
+- [ranger-gitplug](https://github.com/yonghie/ranger-gitplug), `git` command integration
+- [ranger-gpg](https://gitlab.com/Ragnyll/ranger-gpg), encrypt files and directories with `gpg`
+- [ranger-lame](https://github.com/madskjeldgaard/ranger-lame), for mp3 conversion
+- [ranger-sox](https://github.com/madskjeldgaard/ranger-sox), SoX integration for managing, manipulating and converting audio files
+- [ranger-zjumper](https://github.com/ask1234560/ranger-zjumper), z integration to jump around
+- [ranger-zoxide](https://github.com/jchook/ranger-zoxide), zoxide integration for a smarter `cd` command
+- [ranger_devicons](https://github.com/alexanderjeurissen/ranger_devicons), devicons plugin (file icon glyphs for ranger)
+- [ranger_keybord](https://github.com/mrgoodvin/ranger_keybord), support hotkeys for more keyboard layouts
