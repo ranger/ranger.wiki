@@ -3,7 +3,7 @@ Here's a place for your custom plugins!
 Add the plugins to the directory `~/.config/ranger/plugins/`.
 
 - [feedranger](https://github.com/stefandtw/feedranger), feed reader using ranger as a UI
-- [plugin directory diff](https://github.com/alex8866/eranger/blob/master/ranger/config/plugins/plugin_direcory_diff.py)
+- [plugin_directory_diff](https://github.com/alex8866/eranger/blob/master/ranger/config/plugins/plugin_direcory_diff.py)
 - [ranger-annex](https://github.com/matze/ranger-annex), integrate [git-annex](https://git-annex.branchable.com/) calls into ranger
 - [ranger-archives](https://github.com/maximtrp/ranger-archives), support for creating and extracting archives
 - [ranger-autojump](https://github.com/fdw/ranger-autojump), [autojump](https://github.com/wting/autojump) integration for ranger
@@ -13,6 +13,7 @@ Add the plugins to the directory `~/.config/ranger/plugins/`.
 - [ranger-gitplug](https://github.com/yonghie/ranger-gitplug), `git` command integration
 - [ranger-gpg](https://gitlab.com/Ragnyll/ranger-gpg), encrypt files and directories with `gpg`
 - [ranger-lame](https://github.com/madskjeldgaard/ranger-lame), for mp3 conversion
+- [ranger-oscyank](https://github.com/laggardkernel/ranger-oscyank), extend internal `yank` command with ANSI OSC 52 sequence support
 - [ranger-sox](https://github.com/madskjeldgaard/ranger-sox), SoX integration for managing, manipulating and converting audio files
 - [ranger-zjumper](https://github.com/ask1234560/ranger-zjumper), z integration to jump around
 - [ranger-zoxide](https://github.com/jchook/ranger-zoxide), zoxide integration for a smarter `cd` command
