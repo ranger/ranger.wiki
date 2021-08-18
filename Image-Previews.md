@@ -55,6 +55,8 @@ With iTerm2
 With kitty
 -----------
 
+The image preview method `kitty` can be used with the kitty terminal.
+
 **NOTE: Tested with kitty 0.14.6**
 
 * Add the following lines to your `~/.config/ranger/rc.conf`:
