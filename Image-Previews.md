@@ -16,8 +16,8 @@ With w3mimgdisplay
 With ueberzug
 ------------------
 
-* This will work with most terminals and even with tmux but requires X11.
-* Install [ueberzug](https://github.com/seebye/ueberzug). A package is available for Arch Linux, maybe others as well.
+* This will work with most terminals and even with tmux but requires X11. Doesn't work well with tabs.
+* Install [ueberzug](https://github.com/seebye/ueberzug). It can be installed with pip. A package is available for Arch Linux, maybe others as well.
 * Add the following lines to your `~/.config/ranger/rc.conf`.
   ```
   set preview_images true
