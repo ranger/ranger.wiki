@@ -17,7 +17,9 @@ With ueberzug
 ------------------
 
 * This will work with most terminals and even with tmux but requires X11. Doesn't work well with tabs.
-* Install [ueberzug](https://github.com/seebye/ueberzug). It can be installed with pip. A package is available for Arch Linux, maybe others as well.
+* Install [ueberzug](https://github.com/seebye/ueberzug). It can be installed with pip, in Debian the dependencies are:
+`libx11-dev libxtst-dev python3-docopt python3-xlib python3-pil`
+A package is available for Arch Linux, maybe others as well.
 * Add the following lines to your `~/.config/ranger/rc.conf`.
   ```
   set preview_images true
