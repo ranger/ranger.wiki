@@ -154,7 +154,7 @@ class fasd(Command):
 
 #### fasd_dir
 
-Pull a list of fasd history, present and narrow the directories with fzf,  change directory on selection.  Extending the use of the class/command fasd above.
+Pull a list of fasd history, present and narrow the directories with fzf,  change directory on selection.  
 
 ```python
 class fasd_dir(Command):
