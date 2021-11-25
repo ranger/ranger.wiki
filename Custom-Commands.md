@@ -575,7 +575,7 @@ class sk_select(Command):
 ```
 Invoke it as ```:sk_select``` from ranger or bind it to a key as ``` map <C-f> sk_select ``` in rc.conf
 
-### broot integration
+### [broot](https://github.com/Canop/broot) integration
 
 ```python
 import subprocess
