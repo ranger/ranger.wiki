@@ -680,6 +680,8 @@ class dir_history_navigate(Command):
         navigate_path(fm, selected)
 ```
 
+How to invoke: `:dir_history_navigate<enter>` or even `:dir<tab><enter>`.
+
 ## Tags
 
 ### tmsu integration
