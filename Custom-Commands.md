@@ -575,6 +575,55 @@ class sk_select(Command):
 ```
 Invoke it as ```:sk_select``` from ranger or bind it to a key as ``` map <C-f> sk_select ``` in rc.conf
 
+### broot integration
+
+```python
+import subprocess
+import os
+
+from ranger.api.commands import Command
+from ranger.ext.get_executables import get_executables
+
+def show_error_in_console(msg, fm):
+    fm.notify(msg, bad=True)
+
+def navigate_path(fm, selected):
+    if not selected:
+        return
+
+    selected = os.path.abspath(selected)
+    if os.path.isdir(selected):
+        fm.cd(selected)
+    elif os.path.isfile(selected):
+        fm.select_file(selected)
+    else:
+        show_error_in_console(f"Neither directory nor file: {selected}", fm)
+        return
+
+def run_and_cd(cmd, fm):
+    proc = fm.execute_command(cmd, text=True, stdout=subprocess.PIPE)
+    stdout, _ = proc.communicate()
+    if proc.returncode != 0:
+        show_error_in_console(f"Bad process exit code: {proc.returncode}", fm)
+        return
+
+    navigate_path(fm, stdout.strip())
+
+class broot_select(Command):
+    def execute(self):
+        if "broot" not in get_executables():
+            show_error_in_console("Could not find broot", self.fm)
+            return
+
+        run_and_cd("broot", self.fm)
+
+```
+
+Invoke it as :broot_select from ranger or bind it to a key as `map <a-s> broot_select` in rc.conf.
+After selecting a result file in broot use these keys to get back and navigate it in ranger:
+```
+<space>pp<enter>
+``` 
 
 ## Tags
 
