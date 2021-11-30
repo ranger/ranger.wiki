@@ -114,7 +114,7 @@ class up(Command):
         return (self.start(1) + host + ":" for host in matching_hosts)
 ```
 
-## navigate remote hosts via `sshfs`
+## Navigate remote hosts via `sshfs`
 
 Use `sshfs_mount` to mount a host filesystem and `sshfs_umount` to unmount. The design is stolen from `nnn` file manager.
 
