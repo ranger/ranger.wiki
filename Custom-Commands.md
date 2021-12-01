@@ -123,6 +123,22 @@ Use `sshfs_mount` to mount a host filesystem and `sshfs_umount` to unmount. The 
 import subprocess
 import os
 
+def show_error_in_console(msg, fm):
+    fm.notify(msg, bad=True)
+
+def navigate_path(fm, selected):
+    if not selected:
+        return
+
+    selected = os.path.abspath(selected)
+    if os.path.isdir(selected):
+        fm.cd(selected)
+    elif os.path.isfile(selected):
+        fm.select_file(selected)
+    else:
+        show_error_in_console(f"Neither directory nor file: {selected}", fm)
+        return
+
 def execute(cmd, input=None):
     stdin = None
     if input:
