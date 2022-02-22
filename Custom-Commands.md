@@ -348,6 +348,10 @@ There's also a [plugin](https://github.com/fdw/ranger-autojump) to integrate [au
 #### z
 [Plugin](https://github.com/ask1234560/ranger-zjumper) to integrate [z](https://github.com/rupa/z). (See also [Ranger plugins](https://github.com/ranger/ranger/wiki/Plugins))
 
+#### z.lua
+
+See [plugin page](https://github.com/skywind3000/z.lua/wiki/FAQ#how-to-integrate-zlua-to-ranger-)
+
 #### zoxide
 
 The [ranger-zoxide](https://github.com/jchook/ranger-zoxide) plugin adds a `:z` command to Ranger, allowing you to `cd` anywhere within ranger using just a few keystrokes.
