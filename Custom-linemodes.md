@@ -1,6 +1,6 @@
 It is fairly easy to implement a custom linemode (see [this section][1] of the ranger guide for an explanation what is a linemode).
 
-[1]: https://github.com/hut/ranger/wiki/Official-user-guide#metadata
+[1]: https://github.com/ranger/ranger/wiki/Official-User-Guide#metadata
 
 Let's try to implement a linemode displaying a filename with a comment (added via `:meta`) on the left side and the file owner on the right. So it would look like this:
 
