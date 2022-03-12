@@ -13,6 +13,7 @@ Add the plugins to the directory `~/.config/ranger/plugins/`.
 - [ranger-gitplug](https://github.com/yonghie/ranger-gitplug), `git` command integration
 - [ranger-gpg](https://gitlab.com/Ragnyll/ranger-gpg), encrypt files and directories with `gpg`
 - [ranger-lame](https://github.com/madskjeldgaard/ranger-lame), for mp3 conversion
+- [ranger-mocp](https://github.com/Magicrafter13/ranger-mocp), [MoC](https://moc.daper.net/) audio player integration
 - [ranger-oscyank](https://github.com/laggardkernel/ranger-oscyank), extend internal `yank` command with ANSI OSC 52 sequence support
 - [ranger-sox](https://github.com/madskjeldgaard/ranger-sox), SoX integration for managing, manipulating and converting audio files
 - [ranger-zjumper](https://github.com/ask1234560/ranger-zjumper), z integration to jump around
