@@ -82,7 +82,7 @@ If you prefer to use ranger from a separate terminal window, another approach is
 
 This text editor has commands to quickly open ranger in Tmux panes or X11 windows: https://github.com/mawww/kakoune/blob/master/rc/extra/ranger.kak (broken link)
 
-# Xnview 
+# [Xnview](https://www.xnview.com/en/) 
 
 If using Xnview with rifle, and despite forking with flag 'f', it crashes compiz/unity, try this:
 
