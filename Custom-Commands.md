@@ -725,7 +725,7 @@ class show_files_in_finder(Command):
 
 ```
 
-### Skim Integration
+### [Skim](https://github.com/lotabout/skim) Integration
 ```python
 class sk_select(Command):
     def execute(self):
