@@ -6,7 +6,7 @@ If you're not sure where to start, you can find the default keybindings in [`rc.
 
 ```map X chain shell vim -p ~/.config/ranger/rc.conf %rangerdir/config/rc.conf; source ~/.config/ranger/rc.conf```
 
-Explanation: By starting the binding with a "chain" command, we can supply multiple commands separated by ";".  The first command opens vim with the custom rc.conf and the default rc.conf as a reference in two separate tabs.  When you close vim, the second command will source the default config, so that your changes take effect in the current ranger instance.
+Explanation: By starting the binding with a "chain" command, we can supply multiple commands separated by ";".  The first command opens vim with the custom rc.conf and the default rc.conf as a reference in two separate tabs.  When you close vim, the second command will source the custom config, so that your changes take effect in the current ranger instance.
 
 ### Smart "cw"
 ```map cw eval fm.execute_console("bulkrename") if fm.thisdir.marked_items else fm.open_console("rename ")```
