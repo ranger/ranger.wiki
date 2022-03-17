@@ -856,7 +856,7 @@ How to invoke: `:dir_history_navigate<enter>` or even `:dir<tab><enter>`.
 
 ## Tags
 
-### tmsu integration
+### [tmsu](https://tmsu.org/) integration
 ```python
 class tmsu_tag(Command):
     """:tmsu_tag
