@@ -39,9 +39,9 @@ There's a plugin to integrate it with ranger: https://github.com/fdw/ranger-auto
 ## fasd
 
 [fasd](https://github.com/clvv/fasd) is an amazing utility that allow to quickly jump to recent files / directories.
-You can log files opened in ranger to fasd by creating ~/.config/ranger/plugins/plugin_fasd_log.py containing :
+You can log files opened in ranger to fasd by creating `~/.config/ranger/plugins/plugin_fasd_log.py` containing :
 
-```
+```python3
 import ranger.api
 try: from shlex import quote
 except ImportError: from pipes import quote
