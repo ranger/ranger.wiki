@@ -119,3 +119,9 @@ After saving and chmodding (`chmod +x dotify.sh`) the script, you can define a k
 ```
 map <alt>h shell /path/to/dotify.sh %s
 ```
+
+### Unmount and power-off devices
+
+```map xp shell for selection in %p; do path=$(findmnt -o SOURCE -n $selection); udisksctl unmount -b "$path" && udisksctl power-off -b "$path"; done```
+
+Use this shortcut on a mount point (the folder where you mounted your device) or a selection of mount points (as it send the selection to a loop) to unmount and power-off the underlying device(s).
