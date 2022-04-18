@@ -54,5 +54,6 @@ And map the command in rc.conf, with the %p argument (map KEY dragon %p)
 
 Obviously, replace "kitty" with your terminal. Its class name, here dragon-term, is optional (it serves me to declare a bspwm rule) and can be whatever name you want, as well - of course - the name of the script here "dragon-daemon", or the name of the command here "dragon" and even the name of the thread, here "th". 
 If you have bspwm, or something similar, you probably can create a rule to spawn the kitty transitory window hidden, so the command will only spawn, nicely and tidy, the dragon window, without any visual artifact neither in ranger and on your desktop. I put these rules personally in bspwmrc:
+
 bspc rule -a dragon-term sticky=on hidden=on focus=off
 bspc rule -a dragon-drop focus=off
