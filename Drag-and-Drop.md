@@ -37,7 +37,7 @@ class dragon(Command):
         self.fm.execute_command(arguments)
 ```
 
-Then create the dragon-daemon script in /usr/bin : 
+Then create the dragon-daemon script in /usr/bin/dragon-daemon : 
 ```bash
 #!/bin/bash
 
