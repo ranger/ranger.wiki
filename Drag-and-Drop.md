@@ -17,3 +17,42 @@ Into your `~/.config/ranger/rc.conf` file:
 Into your `~/.config/ranger/rifle.conf`:
 
     has dragon, X, flag f = dragon -a -x "$@"
+
+### 3rd possibility
+
+To run dragon-drop in the background of ranger process, without interrupting ranger navigation for more than a fraction of second, you have to use the multi-threading python feature. Just create a custom command in commands.py : 
+
+```python
+from threading import Thread
+
+class dragon(Command):
+
+    def execute(self):
+        th = Thread(target=self.dragondaemon, daemon=True)
+        th.start()
+        th.join()
+
+    def dragondaemon(self):
+        arguments = 'kitty --class dragon-term -e dragon-daemon {}'.format(" ".join(self.args[1:]))
+        self.fm.execute_command(arguments)
+```
+
+Then create the dragon-daemon script in /usr/bin : 
+```bash
+#!/bin/bash
+
+_dragon_daemon(){
+   setsid dragon-drop -a -x "$@" 2>/dev/null
+}
+
+_dragon_daemon "$@" &
+sleep 0.1
+kill $PPID
+```
+
+And map the command in rc.conf, with the %p argument (map KEY dragon %p)
+
+Obviously, replace "kitty" with your terminal. Its class name, here dragon-term, is optional (it serves me to declare a bspwm rule) and can be whatever name you want, as well - of course - the name of the script here "dragon-daemon", or the name of the command here "dragon" and even the name of the thread, here "th". 
+If you have bspwm, or something similar, you probably can create a rule to spawn the kitty transitory window hidden, so the command will only spawn, nicely and tidy, the dragon window, without any visual artifact neither in ranger and on your desktop. I put these rules personally in bspwmrc:
+bspc rule -a dragon-term sticky=on hidden=on focus=off
+bspc rule -a dragon-drop focus=off
