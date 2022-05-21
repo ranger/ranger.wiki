@@ -92,9 +92,40 @@ mime ^image, has xnview,    X, flag f = setsid xnview "$@" &> /dev/null 2>&1 & d
 
 # Changing directories
 
-If you want your shell to remember the directory you've navigated to with ranger, you can run `. ranger` instead of just `ranger`, or launch ranger via [this function](https://github.com/ranger/ranger/blob/master/examples/shell_automatic_cd.sh). For the details see [#1414](https://github.com/ranger/ranger/issues/1414). Note that it works only in Bash-compatible shells, i.e. not in Fish.
+## Make your shell change to ranger’s directory on quit
 
-Besides, if you want to change the dir *on demand* after you exit ranger, by the following wrapper function.
+### Bash-compatible shells
+
+If you want your shell to remember the directory you've navigated to with ranger, you can run `. ranger` instead of just `ranger`, or launch ranger via [examples/shell_automatic_cd.sh’s `ranger_cd` function](https://github.com/ranger/ranger/blob/master/examples/shell_automatic_cd.sh). For the details see [#1414](https://github.com/ranger/ranger/issues/1414). Note that it works only in Bash-compatible shells, i.e. not in fish.
+
+### Fish shell
+
+Here's a [fish]-compatible function of ranger-cd:
+
+[fish]: https://fishshell.com/
+
+```fish
+# ~/.config/fish/functions/ranger.fish
+
+function ranger
+	set tempfile (mktemp -t tmp.XXXXXX)
+	command ranger --choosedir=$tempfile $argv
+	if test -s $tempfile
+		set ranger_pwd (cat $tempfile)
+		if test -n $ranger_pwd -a -d $ranger_pwd
+			builtin cd -- $ranger_pwd
+		end
+	end
+
+	command rm -f -- $tempfile
+end
+```
+
+## Allow deciding whether your shell should change to ranger’s directory on quit
+
+If you want to change the dir *on demand* when you exit ranger, use the following wrapper function. With this, your shell changes the directory only when you quit ranger with keybinding capital `Q`.
+
+### Bash-compatible shells
 
 ```bash
 function ranger {
@@ -114,28 +145,10 @@ function ranger {
 }
 ```
 
-Your shell changes the directory only when you quit ranger with keybinding capital `Q`.
+### Fish shell
 
-Here's a fish-compatible function of ranger-cd:
+A fish-compatible version of this on-demand-cd wrapper function:
 
-```fish
-# ~/.config/fish/functions/ranger.fish
-
-function ranger
-	set tempfile (mktemp -t tmp.XXXXXX)
-	command ranger --choosedir=$tempfile $argv
-	if test -s $tempfile
-		set ranger_pwd (cat $tempfile)
-		if test -n $ranger_pwd -a -d $ranger_pwd
-			builtin cd -- $ranger_pwd
-		end
-	end
-
-	command rm -f -- $tempfile
-end
-```
-
-A fish-compatible version of the on-demand-cd wrapper function:
 ```fish
 function ranger
 	set tempfile (mktemp -t tmp.XXXXXX)
@@ -151,4 +164,5 @@ function ranger
 	command rm -f -- $tempfile
 end
 ```
+
 Note: The `builtin cd --` does not store history into the fish variable `$dirprev`. If you wish to store directory history (so that you can `cd -` for example), you can use the wrapper function `cd` shipped with fish instead of the builtin. See the documentation on the fish `cd` wrapper [here](https://fishshell.com/docs/current/cmds/cd.html).
