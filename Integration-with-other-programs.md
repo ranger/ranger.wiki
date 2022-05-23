@@ -7,8 +7,8 @@ Custom commands for ranger can be found on [[another page|Custom Commands]].
 
 ## Batch
 
-[Batch](https://github.com/alexherbo2/batch) is a command-line program for batch processing.
-It has similar functionality to `:bulkrename`. [There's a demo available here.](https://youtu.be/QN4mrZXYHPo)
+[Batch](https://github.com/taupiqueur/batch) is a command-line program for batch processing.
+It has similar functionality to `:bulkrename`.
 
 ## Dired
 
@@ -22,7 +22,7 @@ Another alternative to `:bulkrename` is [vidir](https://joeyh.name/blog/entry/un
 
 Another option [massren](https://github.com/laurent22/massren).
 
-## Bulk ⚠️ discontinued in favor of Batch
+## Bulk ⚠️ discontinued in favor of [Batch](#batch)
 
 Bulk is a command similar to, and more powerful than `:bulkrename`.
 [This is a demo](https://asciinema.org/a/91392) of how it used to work.
