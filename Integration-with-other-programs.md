@@ -80,7 +80,8 @@ If you prefer to use ranger from a separate terminal window, another approach is
 
 ## kakoune
 
-This text editor has commands to quickly open ranger in Tmux panes or X11 windows: https://github.com/mawww/kakoune/blob/master/rc/extra/ranger.kak (broken link)
+This text editor has commands to quickly open ranger in Tmux panes or X11 windows.
+For more information see: https://github.com/mawww/kakoune/wiki/Integrating-Other-CLI-apps#ranger
 
 # [Xnview](https://www.xnview.com/en/) 
 
