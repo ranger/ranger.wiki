@@ -755,25 +755,6 @@ NOTE: You may need to add the following line to your commands.py:
 import re
 ```
 
-### Search directory and subdirectories by content using broot
-broot displays a handy summary of seach hits and lets you preview and edit the files
-##### Install:
-```python
-cargo install broot
-```
-[More information on broot installation](https://dystroy.org/broot/install/)
-##### Launch search within ranger:
-```python
-:shell broot -c c/<search term>
-```
-##### Use results within broot:
-```
-Ctrl + right arrow: preview file
-spacebar + e + <enter>: edit file
-esc: clear search
-ctrl-c: quit broot
-```
-
 ### OSX - Reveal selected files in Finder
 
 The following command is useful if you need to select files and drag-and-drop them. For example, as an attachment to gmail message composer. Simply select the files, and run the command:
