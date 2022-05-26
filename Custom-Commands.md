@@ -864,6 +864,14 @@ After selecting a result file in broot use these keys to get back and navigate i
 <space>pp<enter>
 ``` 
 
+broot search files by content
+```
+c/<search term>: search dir and subdirs
+<ctrl><right arrow>: preview file
+<space>e<enter>: edit file
+<esc>: clear search
+```
+
 ### Navigating directories from ranger history
 
 Going deep inside, wanna return to some directory you navigated before?
