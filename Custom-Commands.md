@@ -867,6 +867,7 @@ After selecting a result file in broot use these keys to get back and navigate i
 broot search files by content
 ```
 c/<search term>: search dir and subdirs
+cr/<search term>: regex search dir and subdirs
 <ctrl><right arrow>: preview file
 <space>e<enter>: edit file
 <esc>: clear search
