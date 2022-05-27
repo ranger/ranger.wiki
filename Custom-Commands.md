@@ -994,3 +994,6 @@ class YankContent(Command):
     def tab(self, tabnum):
         return self._tab_directory_content()
 ```
+
+## Ranger On WSL
+🚀[ranger-wsl](https://github.com/linusic/ranger-wsl): configuration,scripts and custom commands of Ranger in the WSL environment
