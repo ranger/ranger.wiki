@@ -8,7 +8,7 @@ This python script adds metadata info to the top of the preview window.
 4. Restart ranger
 
 ### Test:
-1. To test: add some metadata to a file with the ranger command
+1. Add some metadata to a file with the ranger command
 `meta title this is my great file`
 2. Refresh the preview with `R` or `:reload_cwd`
 ```python
