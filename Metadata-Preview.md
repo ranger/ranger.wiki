@@ -46,8 +46,8 @@ if exists(mdfile):
         print("****************\n\n", flush=True)
 
 # 2. Call scope.sh to print file preview
-args = "' '".join(sys.argv[1:])
-call_scope_cmd = f"~/.config/ranger/scope.sh '{args}'"
+args = '" "'.join(sys.argv[1:])
+call_scope_cmd = f"~/.config/ranger/scope.sh \"{args}\""
 subprocess.run(f"{call_scope_cmd}", shell=True)
 
 ```
