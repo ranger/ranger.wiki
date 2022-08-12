@@ -73,11 +73,9 @@ With mpv
 
 **NOTE: You need at least mpv version 0.25 for the below method to work.**
 
-**NOTE: Requires modification of ranger itself.**
+The mpv image preview method allows ranger to control an external client for viewing media. The benefit of this approach is that both images and videos share a single, separate window.
 
-The mpv image preview method allows ranger to control an external client for viewing media. The benefit of this approach is that both images and videos share a single, separate window. Some changes are planned, so this method is not included in ranger yet. If you would like to make the changes youself, here are the steps. The rest of this section assumes `$ranger` is the location of your copy of ranger, not your configuration.
-
-* Add the following lines to the end of `$ranger/ext/img_display.py`:
+* Add the following lines to your `~/.config/ranger/commands.py`:
 ```py
 import subprocess
 import json
@@ -86,9 +84,12 @@ import socket
 from pathlib import Path
 
 import logging
-from logging import info
+logger = logging.getLogger(__name__)
 import traceback
 
+from ranger.ext.img_display import ImageDisplayer, register_image_displayer
+
+@register_image_displayer("mpv")
 class MPVImageDisplayer(ImageDisplayer):
     """Implementation of ImageDisplayer using mpv, a general media viewer.
     Opens media in a separate X window.
@@ -101,10 +102,10 @@ class MPVImageDisplayer(ImageDisplayer):
         message = '{"command": ["raw","loadfile",%s]}\n' % json.dumps(path)
         s = socket.socket(socket.AF_UNIX, socket.SOCK_STREAM)
         s.connect(str(sock))
-        info('-> ' + message)
+        logger.info('-> ' + message)
         s.send(message.encode())
         message = s.recv(1024).decode()
-        info('<- ' + message)
+        logger.info('<- ' + message)
 
     def _launch_mpv(self, path, sock):
 
@@ -134,35 +135,17 @@ class MPVImageDisplayer(ImageDisplayer):
         cache = Path(os.environ.get("XDG_CACHE_HOME", "~/.cache")).expanduser()
         cache = cache / "ranger"
         cache.mkdir(exist_ok=True)
-        sock = cache / "image-slave.sock"
+        sock = cache / "mpv.sock"
 
         try:
             self._send_command(path, sock)
         except (ConnectionRefusedError, FileNotFoundError):
-            info('LAUNCHING ' + path)
+            logger.info('LAUNCHING ' + path)
             self._launch_mpv(path, sock)
         except Exception as e:
-            logging.exception(traceback.format_exc())
+            logger.exception(traceback.format_exc())
             sys.exit(1)
-        info('SUCCESS')
-```
-
-* Edit `$ranger/core/fm.py` then search for `ImageDisplayer()` and make the following changes:
-```py
-elif self.settings.preview_images_method == "urxvt-full":
-    return URXVTImageFSDisplayer()
-elif self.settings.preview_images_method == "mpv":          # add this line
-    return MPVImageDisplayer()                              # add this line
-else:
-    return ImageDisplayer()
-```
-
-Additionally edit the line containing `from ranger.ext.img_display import` to also import `MPVImageDisplayer`:
-```py
-from ranger.ext.img_display import (W3MImageDisplayer, ITerm2ImageDisplayer,
-                                    TerminologyImageDisplayer,
-                                    URXVTImageDisplayer, URXVTImageFSDisplayer, ImageDisplayer,
-                                    MPVImageDisplayer)
+        logger.info('SUCCESS')
 ```
 
 * Ensure the following lines appear in your `~/.config/ranger/rc.conf`:
@@ -177,6 +160,30 @@ set preview_script ~/path/to/your/scope.sh     # or whatever your preview script
 
 If you want mpv to support common image viewing features, see [this gist](https://gist.github.com/haasn/7919afd765e308fa91cbe19a64631d0f) for a sample mpv configuration.
 
+With your own image previewing method
+-------------------------------------
+
+Image display methods can be added via `~/.config/ranger/commands.py` by implementing `ImageDisplayer.draw()` and registering your class with a nickname to be used with `set preview_images_method`. So basically:
+
+* Add the following lines to your `~/.config/ranger/commands.py`:
+```py
+from ranger.ext.img_display import ImageDisplayer, register_image_displayer
+
+@register_image_displayer("my-image-display-method")
+class MyImageDisplayer(ImageDisplayer):
+    def draw(self, path, start_x, start_y, width, height):
+        # implement me
+```
+
+* Ensure the following lines appear in your `~/.config/ranger/rc.conf`:
+```
+set preview_images true
+set preview_images_method my-image-display-method
+set use_preview_script true
+set preview_script ~/path/to/your/scope.sh     # or whatever your preview script is
+```
+
+See `ranger/ext/img_preview.py` or the above mpv-based image preview for examples.
 
 Troubleshooting
 ---------------
