@@ -109,7 +109,7 @@ class MPVImageDisplayer(ImageDisplayer):
 
     def _launch_mpv(self, path, sock):
 
-        proc = Popen([
+        proc = subprocess.Popen([
             * os.environ.get("MPV", "mpv").split(),
             "--no-terminal",
             "--force-window",
