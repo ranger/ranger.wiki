@@ -97,7 +97,11 @@ mime ^image, has xnview,    X, flag f = setsid xnview "$@" &> /dev/null 2>&1 & d
 
 ### Bash-compatible shells
 
-If you want your shell to remember the directory you've navigated to with ranger, you can run `. ranger` or `source ranger` instead of just `ranger`. To support passing directories like `ranger /foo/bar`, you can create a shell alias like `alias ranger='source ranger ranger'` (the first argument must be the path of the executable: https://github.com/ranger/ranger/issues/2187). This runs the Bash script embedded in [the `ranger` script file](https://github.com/ranger/ranger/blob/master/ranger.py). Alternatively, you can launch ranger via [examples/shell_automatic_cd.sh’s `ranger_cd` function](https://github.com/ranger/ranger/blob/master/examples/shell_automatic_cd.sh). For the details see [#1414](https://github.com/ranger/ranger/issues/1414). Note that it works only in Bash-compatible shells, i.e. not in fish.
+If you want your shell to remember the directory you've navigated to with ranger, you can run `. ranger` or `source ranger` instead of just `ranger`.
+
+To support passing directories like `ranger /foo/bar`, you can create a shell alias like `alias ranger='source ranger ranger'` (the first argument must be the path of the executable: https://github.com/ranger/ranger/issues/2187).
+
+This runs the Bash script embedded in [the `ranger` script file](https://github.com/ranger/ranger/blob/master/ranger.py). Alternatively, you can launch ranger via [examples/shell_automatic_cd.sh’s `ranger_cd` function](https://github.com/ranger/ranger/blob/master/examples/shell_automatic_cd.sh). For the details see [#1414](https://github.com/ranger/ranger/issues/1414). Note that it works only in Bash-compatible shells, i.e. not in fish.
 
 ### Fish shell
 
