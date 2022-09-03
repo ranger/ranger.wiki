@@ -12,6 +12,19 @@ Into your `~/.config/ranger/rc.conf` file:
 
 > Maps `Ctrl-d` keyboard shortcut to `dragon -a -x %p`. (Refer to `man ranger` to learn the meaning of `%p`.)
 
+#### or use wrapper script for background running:
+
+`~/.local/bin/dragon-wrapper.sh` file
+```bash
+#!/bin/sh
+
+dragon -a -x "$@" 2>/dev/null &
+```
+
+and into `~/.config/ranger/rc.conf` file:
+
+    map <C-d> shell dragon.wrapper.sh
+
 ### 2nd method
 
 Into your `~/.config/ranger/rifle.conf`:
