@@ -64,7 +64,7 @@ For basic movement you can use the `arrow keys` or keys inspired by `vim`:
 `h` returns to the parent directory  
   
 More useful keys:  
-`i` inspect file or exit from inspecting file. Inspecting a file means to show a preview of the current file fullscreen, available for scrolling.
+`i` inspect file or exit from inspecting file. Inspecting a file means to show a preview of the current file fullscreen, available for scrolling.  
 `q` quit. You can use this key to close active tab, quit from inspecting or quit from ranger if this is the last tab. 
 
 Key bindings and hints [^](#Contents)
