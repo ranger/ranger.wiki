@@ -58,7 +58,7 @@ One place where `gtk-launch` may be preferable is when one wants to retain
 
 `xdg-open` entry yet open a file using a `.desktop` and ensure that a 
 
-specific program is used every time, even if someone changes default application association
+specific application is used every time, even if someone changes default application
 
 for that file type.
 
