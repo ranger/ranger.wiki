@@ -26,7 +26,7 @@ The reason is that these two serve different but special cases.
 
 `gtk-launch` works as follows:
 
-`gtk-launch file.name.desktop target_file.mp4`
+`gtk-launch file.name.desktop big_buck_bunny.mkv`
 
 Following is an example using smplayer.
 
