@@ -1,6 +1,6 @@
 Basically ranger is a terminal program.
 
-So any way to launch those flatpak apps has to be terminal friendly.
+So anyway to launch those flatpak apps has to be terminal friendly.
 
 There are two ways to launch flatpak apps in my knowledge.
 * `flatpak run org.gimp.GIMP`
