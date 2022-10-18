@@ -32,9 +32,19 @@ Following is an example using smplayer.
 
 `gtk-launch info.smplayer.SMPlayer.desktop big_buck_bunny.mkv`
 
+So one would add to their rifle.conf:
+
+`mime ^video|audio, X, flag f = gtk-launch info.smplayer.SMPlayer.desktop "$@"`
+
 The other way to do this is:
 
 `xdg-open target_file.mp4`
+
+For this one would add to their rifle.conf:
+
+`label open, has xdg-open = xdg-open "$@"`
+
+Note: this option is already added to rifle.conf
 
 Notice that xdg-open do not ask which `.desktop` file the user want to use.
 
