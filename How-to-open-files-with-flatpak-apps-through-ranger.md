@@ -1,3 +1,4 @@
+### Introduction :
 Basically ranger is a terminal program.
 
 So anyway to launch those flatpak apps has to be terminal friendly.
@@ -24,6 +25,7 @@ The programs we are going to use are:
 
 The reason is that these two serve different but special cases.
 
+## Using gtk-launch :
 `gtk-launch` works as follows:
 
 `gtk-launch file.name.desktop big_buck_bunny.mkv`
@@ -36,6 +38,7 @@ So one would add to their rifle.conf:
 
 `mime ^video|audio, X, flag f = gtk-launch info.smplayer.SMPlayer.desktop "$@"`
 
+## Using xdg-open :
 The other way to do this is:
 
 `xdg-open target_file.mp4`
@@ -52,7 +55,7 @@ It simply uses the default opener for that file.
 
 Whereas `gtk-launch` needs the `.desktop`'s name to be used for opening the file.
 
-Conclusion :
+## Conclusion :
 
 One place where `gtk-launch` may be preferable is when one wants to retain
 
