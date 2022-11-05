@@ -151,8 +151,8 @@ times.
 
 `ranger` supports reliable image previews in some terminals that support them
 like `urxvt`, `iTerm2`, `Kitty` and `Terminology`. To enable it, open your `rc.conf`
-file and set `preview_images_method` to `urxvt`, `iterm2`, `kitty` or `terminology`,
-depending on your terminal. For the `urxvt` method to work on Arch Linux it might be 
+file and set `preview_images_method` to `urxvt`, `iterm2`, `kitty`, or `terminology`
+depending on your terminal. You can also use `ueberzug` method to preview images. Ueberzug is a tool (python package) for displaying images on various X11 terminals. If you need it, use python package manager `pip` to install it and set `preview_images_method` to `ueberzug`. For the `urxvt` method to work on Arch Linux it might be 
 needed to install the `rxvt-unicode-pixbuf` package instead of the regular 
 `rxvt-unicode`.
 
