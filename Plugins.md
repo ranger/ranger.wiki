@@ -19,6 +19,7 @@ Add the plugins to the directory `~/.config/ranger/plugins/`.
 - [ranger-tmux](https://github.com/joouha/ranger_tmux), Tmux integration for ranger
 - [ranger-zjumper](https://github.com/ask1234560/ranger-zjumper), z integration to jump around
 - [ranger-zoxide](https://github.com/jchook/ranger-zoxide), zoxide integration for a smarter `cd` command
+- [ranger-zshz](https://github.com/rc2dev/ranger-zshz), zsh-z integration
 - [ranger_devicons](https://github.com/alexanderjeurissen/ranger_devicons), devicons plugin (file icon glyphs for ranger)
 - [ranger_keybord](https://github.com/mrgoodvin/ranger_keybord), support hotkeys for more keyboard layouts
 - [ranger-fzf-filter](https://github.com/MuXiu1997/ranger-fzf-filter), filtering files with [fzf](https://github.com/junegunn/fzf)
