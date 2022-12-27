@@ -161,6 +161,61 @@ set preview_script ~/path/to/your/scope.sh     # or whatever your preview script
 
 If you want mpv to support common image viewing features, see [this gist](https://gist.github.com/haasn/7919afd765e308fa91cbe19a64631d0f) for a sample mpv configuration.
 
+With imv
+--------
+
+Source: [guyuming76@83a7264](https://github.com/guyuming76/ranger/commit/83a7264a67f7a8c31d67aa558bf63164a8de5b6c) from [#2628](https://github.com/ranger/ranger/issues/2628)
+
+* Add the following to your `~/.config/ranger/commands.py`:
+```py
+from subprocess import Popen, PIPE, run
+import time
+
+@register_image_displayer("imv")
+class IMVImageDisplayer(ImageDisplayer):
+    """
+    Implementation of ImageDisplayer using imv
+    """
+    is_initialized = False
+
+    def __init__(self):
+        self.process = None
+
+    def initialize(self):
+        """ start imv """
+        if (self.is_initialized and self.process.poll() is None and
+                not self.process.stdin.closed):
+            return
+
+        self.process = Popen(['imv'], cwd=self.working_dir,
+                             stdin=PIPE, universal_newlines=True)
+        self.is_initialized = True
+        time.sleep(1)
+
+    def draw(self, path, start_x, start_y, width, height):
+        self.initialize()
+        run(['imv-msg', str(self.process.pid), 'close'])
+        run(['imv-msg', str(self.process.pid), 'open', path])
+
+    def clear(self, start_x, start_y, width, height):
+        self.initialize()
+        run(['imv-msg', str(self.process.pid), 'close'])
+
+    def quit(self):
+        if self.is_initialized and self.process.poll() is None:
+            self.process.terminate()
+```
+
+* Ensure the following lines appear in your `~/.config/ranger/rc.conf`:
+```
+set preview_images true
+set preview_images_method imv
+set use_preview_script true
+set preview_script ~/path/to/your/scope.sh     # or whatever your preview script is
+```
+
+* Restart ranger and navigate to an image file. \o/
+
 With your own image previewing method
 -------------------------------------
 
