@@ -10,7 +10,7 @@ Add the plugins to the directory `~/.config/ranger/plugins/`.
 - [ranger-cmus](https://github.com/maximtrp/ranger-cmus), integration with [cmus](https://cmus.github.io/) audio player
 - [ranger-devicons2](https://github.com/cdump/ranger-devicons2), icons and types (like `ls -F`) in file list
 - [ranger-fzf-marks](https://github.com/laggardkernel/ranger-fzf-marks), bookmark with fuzzy finder fzf
-- [ranger-gitplug](https://github.com/yonghie/ranger-gitplug), `git` command integration
+- [ranger-gitplug](https://github.com/vitkabele/ranger-gitplug), `git` command integration
 - [ranger-gpg](https://gitlab.com/Ragnyll/ranger-gpg), encrypt files and directories with `gpg`
 - [ranger-lame](https://github.com/madskjeldgaard/ranger-lame), for mp3 conversion
 - [ranger-mocp](https://github.com/Magicrafter13/ranger-mocp), [MoC](https://moc.daper.net/) audio player integration
