@@ -31,7 +31,7 @@ set preview_directories false
 set preview_files false
 ```
 
-## Do not put inaccessible directories in the $HOME
+## Do not put inaccessible directories in the `$HOME`
 
-Do you have a disconnected remote file system or inaccessible directory mounted directly under your $HOME ?
+Do you have a disconnected remote file system or inaccessible directory mounted directly under your `$HOME` ?
 Try moving it to a subdirectory such as `$HOME/remote/target` .
