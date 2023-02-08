@@ -168,6 +168,7 @@ Source: [guyuming76@83a7264](https://github.com/guyuming76/ranger/commit/83a7264
 
 * Add the following to your `~/.config/ranger/commands.py`:
 ```py
+from ranger.ext.img_display import ImageDisplayer, register_image_displayer
 from subprocess import Popen, PIPE, run
 import time
 
