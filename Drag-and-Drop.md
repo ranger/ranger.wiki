@@ -14,7 +14,7 @@ Into your `~/.config/ranger/rc.conf` file:
 
 #### or use wrapper script for background running:
 
-`~/.local/bin/dragon-wrapper.sh` file
+`~/.local/bin/dragon-wrapper.sh %p` file
 ```bash
 #!/bin/sh
 
