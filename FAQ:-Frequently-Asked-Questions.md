@@ -36,6 +36,6 @@ set preview_files false
 Do you have a disconnected remote file system or inaccessible directory mounted directly under your `$HOME` ?
 Try moving it to a subdirectory such as `$HOME/remote/target` .
 
-### I am seeing unintended characters to the left of object names (directory names, file names, etc.). Is there any way to get rid of this?
+## I am seeing unintended characters to the left of object names (directory names, file names, etc.). Is there any way to get rid of this?
 
 It's a tag, and it's stored in `~/.local/share/ranger/tagged`. It's created and removed by pressing `"` (a double quote key) followed by the character to (un)tag the file with.
