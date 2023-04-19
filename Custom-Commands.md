@@ -937,6 +937,46 @@ class dir_history_navigate(Command):
 
 How to invoke: `:dir_history_navigate<enter>` or even `:dir<tab><enter>`.
 
+
+### search `home` directory with fzf
+
+The following snippet searches your `home` directory for files and directories with fzf.
+
+```python
+class fzf_locate(Command):
+    """
+    :fzf_locate
+
+    Find a file using fzf.
+
+    With a prefix argument select only directories.
+
+    See: https://github.com/junegunn/fzf
+    """
+    def execute(self):
+        import subprocess
+        if self.quantifier:
+            command="locate home | fzf -e -i"
+        else:
+            command="locate home | fzf -e -i"
+        fzf = self.fm.execute_command(command, stdout=subprocess.PIPE)
+        stdout, stderr = fzf.communicate()
+        if fzf.returncode == 0:
+            fzf_file = os.path.abspath(stdout.decode('utf-8').rstrip('\n'))
+            if os.path.isdir(fzf_file):
+                self.fm.cd(fzf_file)
+            else:
+                self.fm.select_file(fzf_file)
+```
+
+To use it, add a keybinding of your liking to `rc.conf` like below:
+
+```
+map <C-g> fzf_locate
+```
+
+Credit: [ranger_file_locate_fzf.md](https://github.com/gotbletu/shownotes/blob/master/ranger_file_locate_fzf.md)
+
 ## Tags
 
 ### [tmsu](https://tmsu.org/) integration
