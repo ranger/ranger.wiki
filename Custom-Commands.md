@@ -12,7 +12,6 @@ You can get a suitable `commands.py` by running `ranger --copy-config=commands`.
 
 For integrations that don't include custom ranger commands there's [[another page|Integration with other programs]].
 
-
 # Custom commands
 
 ## mkcd (mkdir + cd)
@@ -288,6 +287,7 @@ command cat <(
 ### Visit frequently used directories
 
 #### fasd
+
 This command uses [fasd](https://github.com/clvv/fasd) to jump to a frequently visited directory with a given substring of its path.
 
 ```python
@@ -343,9 +343,11 @@ class fasd_dir(Command):
 See also [Integration with other programs](https://github.com/ranger/ranger/wiki/Integration-with-other-programs#fasd) for logging opened files to fasd.
 
 #### autojump
+
 There's also a [plugin](https://github.com/fdw/ranger-autojump) to integrate [autojump](https://github.com/wting/autojump). (See also [Ranger plugins](https://github.com/ranger/ranger/wiki/Plugins#autojump-integration-for-ranger))
 
 #### z
+
 [Plugin](https://github.com/ask1234560/ranger-zjumper) to integrate [z](https://github.com/rupa/z). (See also [Ranger plugins](https://github.com/ranger/ranger/wiki/Plugins))
 
 #### z.lua
@@ -421,9 +423,11 @@ class fzf_select(Command):
             else:
                 self.fm.select_file(selected)
 ```
+
 Now, simply bind this function to a key: `map <A-f> fzf_select`
 
 ### fzf filter and mark
+
 ```python
 class fzf_mark(Command):
     """
@@ -488,6 +492,7 @@ class fzf_mark(Command):
                 self.fm.select_file( os.path.abspath(filename) )
                 self.fm.mark_files(all=False,toggle=True)
 ```
+
 Now, simply bind this function to a key: `map xxx fzf_mark` in your `rc.conf`
 
 ### Search with fd
@@ -587,6 +592,7 @@ class fd_prev(Command):
 ```
 
 For convenience you can map these in your `~/.config/ranger/rc.conf`, get one with `ranger --copy-config=rc`.
+
 For example:
 
 ```
@@ -594,7 +600,6 @@ map <alt>/ console fd_search -d5%space # Setting the depth to a different defaul
 map <alt>n fd_next
 map <alt>p fd_prev
 ```
-
 
 ### ripgrep-all + fzf integration
 
@@ -624,7 +629,6 @@ class fzf_rga_documents_search(Command):
             fzf_file = os.path.abspath(stdout.rstrip('\n'))
             self.fm.execute_file(File(fzf_file))
 ```
-
 
 ### the_silver_searcher (Ag) integration [Not production ready]
 Use Ag to search files and display results in ranger's pager
@@ -751,6 +755,7 @@ class ag(Command):
 ```
 
 NOTE: You may need to add the following line to your commands.py:
+
 ```python
 import re
 ```
@@ -793,12 +798,13 @@ class show_files_in_finder(Command):
 ```
 
 ### [Skim](https://github.com/lotabout/skim) Integration
+
 ```python
 class sk_select(Command):
     def execute(self):
         import subprocess
         from ranger.ext.get_executables import get_executables
-        
+
         if 'sk' not in get_executables():
             self.fm.notify('Could not find skim', bad=True)
             return
@@ -812,6 +818,7 @@ class sk_select(Command):
             else:
                 self.fm.select_file(selected)
 ```
+
 Invoke it as ```:sk_select``` from ranger or bind it to a key as ``` map <C-f> sk_select ``` in rc.conf
 
 ### [broot](https://github.com/Canop/broot) integration
@@ -933,6 +940,7 @@ How to invoke: `:dir_history_navigate<enter>` or even `:dir<tab><enter>`.
 ## Tags
 
 ### [tmsu](https://tmsu.org/) integration
+
 ```python
 class tmsu_tag(Command):
     """:tmsu_tag
@@ -949,6 +957,7 @@ class tmsu_tag(Command):
 ## Copy file content
 
 ### Copy the content of image file and text file with xclip
+
 ```python
 import os
 import subprocess
