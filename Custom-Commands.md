@@ -71,7 +71,7 @@ class toggle_flat(Command):
             self.fm.thisdir.load_content()
 ```
 
-## upload files
+## Upload files
 
 This command may be used for quickly uploading a file to a server via scp.
 
@@ -1041,7 +1041,7 @@ class fzf_content_open(Command):
                 else:
                     self.fm.select_file(file_fullpath)
 
-                self.fm.execute_command(editor + " " + selected_line + " " + file_basename + " ")
+                self.fm.execute_command(editor + " " + selected_line + " " + file_basename)
 ```
 
 ## Tags
