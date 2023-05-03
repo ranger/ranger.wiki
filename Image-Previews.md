@@ -15,18 +15,16 @@ With w3mimgdisplay
 
 With ueberzug
 ------------------
-Warning: for sorry, the project is no longer maintained and pip doesn't work, please seek other options.
+The original python version of ueberzug has been discontinued but a active fork rewrriten in c++ is available and works as a drop-in replacement.
 
 * This will work with most terminals and even with tmux but requires X11. Doesn't work well with tabs.
-* Install [ueberzug](https://github.com/seebye/ueberzug). It can be installed with pip, in Debian the dependencies are:
-`libx11-dev libxtst-dev python3-docopt python3-xlib python3-pil python3-attr`
-A package is available for Arch Linux, maybe others as well.
+* Install [ueberzugpp](https://github.com/jstkdng/ueberzugpp) or on Arch Linux it is also available in the [AUR](https://aur.archlinux.org/packages/ueberzugpp). 
+
 * Add the following lines to your `~/.config/ranger/rc.conf`.
   ```
   set preview_images true
   set preview_images_method ueberzug
   ```
-* You can speed the image preview process up even more by replacing pillow with [pillow-simd](https://github.com/uploadcare/pillow-simd)
 * Restart ranger and navigate to an image file. \o/
 
 With urxvt
