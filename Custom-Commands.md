@@ -1111,5 +1111,36 @@ class YankContent(Command):
         return self._tab_directory_content()
 ```
 
+### Copy the content of an image file or a text file with wl-clipboard
+
+```python
+import os
+import subprocess
+from ranger.api.commands import Command
+from ranger.container.file import File
+from ranger.ext.get_executables import get_executables
+class YankContentWl(Command):
+    def execute(self):
+        if "wl-copy" not in get_executables():
+            self.fm.notify("wl-clipboard is not found.", bad=True)
+            return
+
+        arg = self.rest(1)
+        if arg:
+            if not os.path.isfile(arg):
+                self.fm.notify("{} is not a file".format(arg))
+                return
+            file = File(arg)
+        else:
+            file = self.fm.thisfile
+            if not file.is_file:
+                self.fm.notify("{} is not a file".format(file.relative_path))
+                return
+        if file.is_binary or file.image:
+            subprocess.check_call("wl-copy" + " < " + file.path, shell=True)
+        else:
+            self.fm.notify("{} is not an image file or a text file".format(file.relative_path))
+```
+
 ## Ranger On WSL
 🚀[ranger-wsl](https://github.com/linusic/ranger-wsl): configuration,scripts and custom commands of Ranger in the WSL environment
