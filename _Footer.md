@@ -1,1 +1,1 @@
-Hello from helix enjoyer!
+sanyokdcw has blessed this wiki
