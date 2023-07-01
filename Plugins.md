@@ -25,3 +25,4 @@ Add the plugins to the directory `~/.config/ranger/plugins/`.
 - [ranger-fzf-filter](https://github.com/MuXiu1997/ranger-fzf-filter), filtering files with [fzf](https://github.com/junegunn/fzf)
 - [ranger-quit_cd_wd](https://github.com/JohanChane/ranger-quit_cd_wd), quit ranger and keep the working directory.
 - [xattr-metadata](https://gist.github.com/mikeri/1e70a103b906163725cd025b68a84851), stores metadata in extended file attributes (instead of .metadata.json)
+- [ranger-rclone-copy](https://github.com/einsiedlerspiel/ranger-rclone-copy), rclone integration
