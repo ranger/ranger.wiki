@@ -71,3 +71,17 @@ If you have bspwm, or something similar, you probably can create a rule to spawn
 bspc rule -a dragon-term hidden=on focus=off
 bspc rule -a dragon-drop focus=off
 ```
+---
+## Alternative to dragon
+
+[ripdrag](https://github.com/nik012003/ripdrag)
+
+```
+map <C-d> shell ripdrag %p 
+```
+
+or for not interrupting current session, 
+```
+map <C-d> shell ripdrag %p -x 2>/dev/null & 
+```
+where `-x` is for exit after successful drag, and redirecting all error with `2>/dev/null` if any.
