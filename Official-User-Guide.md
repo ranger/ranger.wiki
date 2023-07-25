@@ -1,17 +1,17 @@
 Contents 
 ========
-* [Introduction](#Introduction)
-* [User interface](#User-interface-)
-* [Basic navigation](#Basic-navigation-)
+* [Introduction](#introduction)
+* [User interface](#user-interface-)
+* [Basic navigation](#basic-navigation-)
 * [Key bindings and hints](#key-bindings-and-hints-)
 * [Configuration](#configuration-)
-* [Previews](#Previews-)
-* [Tabs, Bookmarks, Travelling](#Tabs-Bookmarks-Travelling-)
-* [Selection, Macros, Tags](#Selection-Macros-Tags-)
-* [Filtering, Sorting, Directory Flattening](#Filtering-Sorting-Directory-Flattening-)
-* [File operations](#File-operations-)
-* [Using Shell and Flags](#Using-Shell-and-Flags-)
-* [More tips](#More-tips-)
+* [Previews](#previews-)
+* [Tabs, Bookmarks, Travelling](#tabs-bookmarks-travelling-)
+* [Selection, Macros, Tags](#selection-macros-tags-)
+* [Filtering, Sorting, Directory Flattening](#filtering-sorting-directory-flattening-)
+* [File operations](#file-operations-)
+* [Using Shell and Flags](#using-shell-and-flags-)
+* [More tips](#more-tips-)
 
 Introduction
 ============
