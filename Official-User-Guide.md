@@ -17,9 +17,9 @@ Introduction
 ============
 
 This guide will teach you how to efficiently use `ranger`. 
-You can use [^](#Contents)-link near top level headings, to jump back to Contents.
+You can use [^](#contents)-link near top level headings, to jump back to Contents.
 
-User interface [^](#Contents)
+User interface [^](#contents)
 ==============
 
 The main window consists of three panels by default (it's called [Miller
@@ -55,7 +55,7 @@ switch between them with either `Alt-number` or `Tab`. If you open just
 two tabs, `ranger's` tabs effectively behave just like `mc's` panels.
 And you can even open more if such need arises.
 
-Basic Navigation [^](#Contents)
+Basic Navigation [^](#contents)
 ================
 
 For basic movement you can use the `arrow keys` or keys inspired by `vim`:  
@@ -67,7 +67,7 @@ More useful keys:
 `i` inspect file or exit from inspecting file. Inspecting a file means to show a preview of the current file fullscreen, available for scrolling.  
 `q` quit. You can use this key to close active tab, quit from inspecting or quit from ranger if this is the last tab. 
 
-Key bindings and hints [^](#Contents)
+Key bindings and hints [^](#contents)
 ================================
 
 A lot of commands can be performed using key bindings, making use of the hints to find the correct mapping. 
@@ -88,7 +88,7 @@ Command hints show up whenever a mapping has multiple continuations:
 Command hints consist of keys in the left column and corresponding commands in right column. When you press a key the corresponding command is invoked or further hints are revealed.
 
 
-Configuration [^](#Contents)
+Configuration [^](#contents)
 =============================
 
 `ranger` uses 4 main configuration files:
@@ -129,7 +129,7 @@ These changes are valid for the current ranger session only.
 To do this, press the `z` key and use the command hints. For example,
 `zh` toggles showing/hiding hidden files.
 
-Previews [^](#Contents)
+Previews [^](#contents)
 ========
 
 All file previews are supplied by the `scope.sh` config file. It is a
@@ -173,7 +173,7 @@ In other words if you can generate a jpg from a file, `ranger` is
 able to show a graphical preview for it. Videos, PDFs, all sort of
 files.
 
-Tabs, Bookmarks, Travelling [^](#Contents)
+Tabs, Bookmarks, Travelling [^](#contents)
 ===========================
 
 Tabs and/or Bookmarks are used for getting quick access to some directories.
@@ -205,7 +205,7 @@ What if you need fast access to a directory, that is not in your bookmarks? In t
 can use the `:travel` command. Just type `:travel ` in your ranger console and then type
 the first letters of a directory or file. `:travel` finds matches in the current directory and automatically enters them when unique, waiting for the name of another directory or file. So, you can go travel through multiple nested directories by just partly typing their names.
 
-Selection, Macros, Tags [^](#Contents)
+Selection, Macros, Tags [^](#contents)
 ========================
 
 Selection and Macros are used in ranger to specify file(s), on which a command will be performed.
@@ -264,7 +264,7 @@ The tags may also be used to automatically enable some options in
 certain directories. Refer to the documentation of the `:setintag`
 command.
 
-Filtering, Sorting, Directory Flattening [^](#Contents)
+Filtering, Sorting, Directory Flattening [^](#contents)
 ========================================
 
 If there are too many files in the current directory, you can use filtering (`zf` or `zz`) to show only files matching your regular expression.
@@ -289,7 +289,7 @@ The argument is the maximum number of directories to flatten. Pass -1
 for no limit (use with caution!) and 0 to disable `:flat`.
 
 
-File operations [^](#Contents)
+File operations [^](#contents)
 ==============================  
 
 Opening, moving, copy-pasting
@@ -381,7 +381,7 @@ Deleting and creating
 You can delete files from selection using `:delete` command. To create file 
 or directory, use `:touch FILENAME` and `:mkdir DIRNAME` respectively
 
-Using shell and Flags [^](#Contents)
+Using shell and Flags [^](#contents)
 =====================================
 Ranger allows you to use shell. Just type your shell command in ranger's console after `:shell` and press `Enter` to run it. You can use flags there to run program/command in some special way(with root rights, in background, etc) 
 
@@ -398,7 +398,7 @@ use flag `r` to run program with root rights. You can use more than one flag at 
 To get more info about flags, go here [Ranger Man #FLAGS](https://ranger.github.io/ranger.1.html#FLAGS)
 
 
-More tips [^](#Contents)
+More tips [^](#contents)
 =========
 
 Getting Help
