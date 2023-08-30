@@ -9,6 +9,7 @@ Add the plugins to the directory `~/.config/ranger/plugins/`.
 - [ranger-autojump](https://github.com/fdw/ranger-autojump), [autojump](https://github.com/wting/autojump) integration for ranger
 - [ranger-cmus](https://github.com/maximtrp/ranger-cmus), integration with [cmus](https://cmus.github.io/) audio player
 - [ranger-devicons2](https://github.com/cdump/ranger-devicons2), icons and types (like `ls -F`) in file list
+- [ranger-fzf-filter](https://github.com/MuXiu1997/ranger-fzf-filter), interactive real-time file filtering with [fzf](https://github.com/junegunn/fzf)
 - [ranger-fzf-marks](https://github.com/laggardkernel/ranger-fzf-marks), bookmark with fuzzy finder fzf
 - [ranger-gitplug](https://github.com/vitkabele/ranger-gitplug), `git` command integration
 - [ranger-gpg](https://gitlab.com/Ragnyll/ranger-gpg), encrypt files and directories with `gpg`
@@ -22,7 +23,6 @@ Add the plugins to the directory `~/.config/ranger/plugins/`.
 - [ranger-zshz](https://github.com/rc2dev/ranger-zshz), zsh-z integration
 - [ranger_devicons](https://github.com/alexanderjeurissen/ranger_devicons), devicons plugin (file icon glyphs for ranger)
 - [ranger_keybord](https://github.com/mrgoodvin/ranger_keybord), support hotkeys for more keyboard layouts
-- [ranger-fzf-filter](https://github.com/MuXiu1997/ranger-fzf-filter), interactive real-time file filtering with [fzf](https://github.com/junegunn/fzf)
 - [ranger-quit_cd_wd](https://github.com/JohanChane/ranger-quit_cd_wd), quit ranger and keep the working directory.
 - [xattr-metadata](https://gist.github.com/mikeri/1e70a103b906163725cd025b68a84851), stores metadata in extended file attributes (instead of .metadata.json)
 - [ranger-rclone-copy](https://github.com/einsiedlerspiel/ranger-rclone-copy), rclone integration
