@@ -22,7 +22,7 @@ Add the plugins to the directory `~/.config/ranger/plugins/`.
 - [ranger-zshz](https://github.com/rc2dev/ranger-zshz), zsh-z integration
 - [ranger_devicons](https://github.com/alexanderjeurissen/ranger_devicons), devicons plugin (file icon glyphs for ranger)
 - [ranger_keybord](https://github.com/mrgoodvin/ranger_keybord), support hotkeys for more keyboard layouts
-- [ranger-fzf-filter](https://github.com/MuXiu1997/ranger-fzf-filter), filtering files with [fzf](https://github.com/junegunn/fzf)
+- [ranger-fzf-filter](https://github.com/MuXiu1997/ranger-fzf-filter), interactive real-time file filtering with [fzf](https://github.com/junegunn/fzf)
 - [ranger-quit_cd_wd](https://github.com/JohanChane/ranger-quit_cd_wd), quit ranger and keep the working directory.
 - [xattr-metadata](https://gist.github.com/mikeri/1e70a103b906163725cd025b68a84851), stores metadata in extended file attributes (instead of .metadata.json)
 - [ranger-rclone-copy](https://github.com/einsiedlerspiel/ranger-rclone-copy), rclone integration
