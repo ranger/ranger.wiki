@@ -1,0 +1,1 @@
+[Findger](https://github.com/Bellavene/findger) Plugin / script collection for macos users.
