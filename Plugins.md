@@ -26,3 +26,4 @@ Add the plugins to the directory `~/.config/ranger/plugins/`.
 - [ranger-quit_cd_wd](https://github.com/JohanChane/ranger-quit_cd_wd), quit ranger and keep the working directory.
 - [xattr-metadata](https://gist.github.com/mikeri/1e70a103b906163725cd025b68a84851), stores metadata in extended file attributes (instead of .metadata.json)
 - [ranger-rclone-copy](https://github.com/einsiedlerspiel/ranger-rclone-copy), rclone integration
+- [Findger](https://github.com/Bellavene/findger), plugin / script collection for macos Finder and mpv
