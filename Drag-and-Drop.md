@@ -85,3 +85,9 @@ or for not interrupting current session,
 map <C-d> shell ripdrag %p -x 2>/dev/null & 
 ```
 where `-x` is for exit after successful drag, and redirecting all error with `2>/dev/null` if any.
+
+## Macos Alternative to dragon
+[dragterm](https://github.com/Wevah/dragterm)
+```
+map <C-d> shell drag %p
+```
