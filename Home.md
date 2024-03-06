@@ -2,6 +2,7 @@
 
 A good place to start is the [[Official User Guide|Official User Guide]] (also available in [[Spanish|Guía oficial del usuario]]) and [[FAQ|FAQ: Frequently Asked Questions]] pages.  Then there are some places for exchanging ranger customizations:
 
+* [[Colorschemes]]
 * [[Custom key bindings|Keybindings]]
 * [[Custom linemodes|Custom linemodes]]
 * [[Custom commands and program integrations|Custom Commands]]
@@ -23,4 +24,3 @@ See also:
 
 * [[ArchWiki page|https://wiki.archlinux.org/index.php/Ranger]]
   ⚠️ The ArchWiki contains outdated information.
-* [[dotshare.it page with some color schemes|http://dotshare.it/category/fms/ranger/]]
