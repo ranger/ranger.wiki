@@ -9,8 +9,11 @@ If you're not sure where to start, you can find the default keybindings in [`rc.
 Explanation: By starting the binding with a "chain" command, we can supply multiple commands separated by ";".  The first command opens vim with the custom rc.conf and the default rc.conf as a reference in two separate tabs.  When you close vim, the second command will source the custom config, so that your changes take effect in the current ranger instance.
 
 ### Smart "cw"
-```map cw eval fm.execute_console("bulkrename") if fm.thisdir.marked_items else fm.open_console("rename ")```
+```map cw eval fm.execute_console("bulkrename") if fm.thisdir.marked_items else fm.open_console("rename " + fm.thisfile.basename)```
+Example: bulk rename with thunar
+```map <F2> eval fm.execute_console("shell thunar -B %s") if fm.thisdir.marked_items else fm.open_console("rename " + fm.thisfile.basename)```
 
+ 
 When typing cw, usually the console is opened with the content "rename " for quick renaming.  But ranger includes a feature for quickly renaming multiple files at once, the so-called "bulkrename" command.  The mapping above will check whether you have any selected files in the current directory and pick the appropriate renaming method.
 
 ### Send selected file(s) to trash
