@@ -10,7 +10,9 @@ Explanation: By starting the binding with a "chain" command, we can supply multi
 
 ### Smart "cw"
 ```map cw eval fm.execute_console("bulkrename") if fm.thisdir.marked_items else fm.open_console("rename " + fm.thisfile.basename)```
-Example: bulk rename with thunar
+
+Example: bulk rename with thunar.
+
 ```map <F2> eval fm.execute_console("shell thunar -B %s") if fm.thisdir.marked_items else fm.open_console("rename " + fm.thisfile.basename)```
 
  
