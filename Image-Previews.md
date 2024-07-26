@@ -17,7 +17,7 @@ With ueberzug
 ------------------
 The original python version of ueberzug has been discontinued but an active fork rewrriten in c++ is available and works as a drop-in replacement.
 
-* This will work with most terminals and even with tmux but requires X11. Doesn't work well with tabs.
+* This will work with most terminals and even with tmux. Doesn't work well with tabs.
 * Install [ueberzugpp](https://github.com/jstkdng/ueberzugpp) or on Arch Linux it is also available in the [AUR](https://aur.archlinux.org/packages/ueberzugpp). 
 
 * Add the following lines to your `~/.config/ranger/rc.conf`.
