@@ -27,3 +27,4 @@ Add the plugins to the directory `~/.config/ranger/plugins/`.
 - [xattr-metadata](https://gist.github.com/mikeri/1e70a103b906163725cd025b68a84851), stores metadata in extended file attributes (instead of .metadata.json)
 - [ranger-rclone-copy](https://github.com/einsiedlerspiel/ranger-rclone-copy), rclone integration
 - [findger](https://github.com/Bellavene/findger), plugin / script collection for macos Finder and mpv
+- [mount manager](https://github.com/SL-RU/mmtui?tab=readme-ov-file#ranger-file-manager), mount, umnount, CD to volumes or external drives
