@@ -1,0 +1,1 @@
+[Filepicker.vim](https://github.com/Konfekt/filepicker.vim) lets you preview / pick a file starting from the current buffer (as an alternative to the official Vim plug-in).
