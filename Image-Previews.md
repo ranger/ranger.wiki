@@ -15,10 +15,10 @@ With w3mimgdisplay
 
 With ueberzug
 ------------------
-The original python version of ueberzug has been discontinued but an active fork rewrriten in c++ is available and works as a drop-in replacement.
+The original python version of ueberzug has been discontinued but an active fork rewritten in C++ is available and works as a drop-in replacement.
 
 * This will work with most terminals and even with tmux. Doesn't work well with tabs.
-* Install [ueberzugpp](https://github.com/jstkdng/ueberzugpp) or on Arch Linux it is also available in the [AUR](https://aur.archlinux.org/packages/ueberzugpp). 
+* Install [ueberzugpp](https://github.com/jstkdng/ueberzugpp) (on Arch Linux available in the [extra repository](https://archlinux.org/packages/extra/x86_64/ueberzugpp/))
 
 * Add the following lines to your `~/.config/ranger/rc.conf`.
   ```
