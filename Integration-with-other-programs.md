@@ -78,6 +78,8 @@ If you prefer to use ranger from a separate terminal window, another approach is
 
 [vim-floaterm](https://github.com/voldikss/vim-floaterm#use-as-a-ranger-plugin) also has a ranger wrapper which allows to open ranger and pick files from within the floating/normal window. 
 
+[tree-sitter-rifleconf](https://github.com/purarue/tree-sitter-rifleconf) provides syntax highlighting for the `rifle.conf` config file.
+
 ## kakoune
 
 This text editor has commands to quickly open ranger in Tmux panes or X11 windows.
