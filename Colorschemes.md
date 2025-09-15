@@ -2,6 +2,5 @@ Apart of the [built-in color schemes](https://github.com/ranger/ranger/tree/mast
 
 - [Dracula Theme for ranger](https://draculatheme.com/ranger)
 - Find more in the [dedicated ranger colorschemes](https://github.com/ranger/colorschemes) repository
-- Find more on [dotshare.it](http://dotshare.it/category/fms/ranger/)
 
 ⚠️ ranger color schemes are code files with unlimited access to your system, check for security issues if you use them from untrusted sources! ⚠️
