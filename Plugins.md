@@ -18,7 +18,7 @@ Add the plugins to the directory `~/.config/ranger/plugins/`.
 - [ranger-oscyank](https://github.com/laggardkernel/ranger-oscyank), extend internal `yank` command with ANSI OSC 52 sequence support
 - [ranger-sox](https://github.com/madskjeldgaard/ranger-sox), SoX integration for managing, manipulating and converting audio files
 - [ranger-tmux](https://github.com/joouha/ranger_tmux), Tmux integration for ranger
-- [ranger-zjumper](https://github.com/ask1234560/ranger-zjumper), z integration to jump around
+- [ranger-zjumper](https://github.com/ananthu-sk/ranger-zjumper), z integration to jump around
 - [ranger-zoxide](https://github.com/jchook/ranger-zoxide), zoxide integration for a smarter `cd` command
 - [ranger-zshz](https://github.com/rc2dev/ranger-zshz), zsh-z integration
 - [ranger_devicons](https://github.com/alexanderjeurissen/ranger_devicons), devicons plugin (file icon glyphs for ranger)
