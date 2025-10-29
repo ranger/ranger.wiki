@@ -1137,7 +1137,12 @@ class YankContentWl(Command):
                 self.fm.notify("{} is not a file".format(file.relative_path))
                 return
         if file.is_binary or file.image:
-            subprocess.check_call("wl-copy" + " < " + file.path, shell=True)
+            with open(file.path, 'r') as f:
+                subprocess.run(
+                    ['wl-copy'],
+                    stdin=f,
+                    check=True,
+                )
         else:
             self.fm.notify("{} is not an image file or a text file".format(file.relative_path))
 ```
