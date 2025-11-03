@@ -395,7 +395,7 @@ use flag `t` to fork console program (run in a new terminal window), like this `
 use flag `f` to fork GUI program, , like this `:shell -f firefox`  
 use flag `r` to run program with root rights. You can use more than one flag at the same time, like this `:shell -rw apt update`
 
-To get more info about flags, go here [Ranger Man #FLAGS](https://ranger.github.io/ranger.1.html#FLAGS)
+To get more info about flags, go here [Ranger Man #FLAGS](https://ranger.fm/ranger.1.html#FLAGS)
 
 
 More tips [^](#contents)
