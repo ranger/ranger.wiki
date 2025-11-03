@@ -379,7 +379,7 @@ utiliza la opción `t` para abrir una consola aparte con el programa (lo ejecuta
 utiliza la opción `f` para dividir un programa con interfaz gráfica, por ejemplo `:shell -f firefox`  
 utiliza la opción `r` para ejecutar un programa con derechos de root. Puedes utilizar varias opciones al mismo tiempo, por ejemplo `:shell -rw apt update`
 
-Para obtener más información sobre estas opciones, echa un vistazo a [este enlace](https://ranger.github.io/ranger.1.html#FLAGS)
+Para obtener más información sobre estas opciones, echa un vistazo a [este enlace](https://ranger.fm/ranger.1.html#FLAGS)
 
 
 Más trucos [^](#Contenido)
