@@ -11,7 +11,7 @@ Add the plugins to the directory `~/.config/ranger/plugins/`.
 - [ranger-devicons2](https://github.com/cdump/ranger-devicons2), icons and types (like `ls -F`) in file list
 - [ranger-fzf-filter](https://github.com/MuXiu1997/ranger-fzf-filter), interactive real-time file filtering with [fzf](https://github.com/junegunn/fzf)
 - [ranger-fzf-marks](https://github.com/laggardkernel/ranger-fzf-marks), bookmark with fuzzy finder fzf
-- [ranger-gitplug](https://github.com/vitkabele/ranger-gitplug), `git` command integration
+- [ranger-gitplug](https://github.com/DogeTheBeast/ranger-gitplug), `git` command integration
 - [ranger-gpg](https://gitlab.com/Ragnyll/ranger-gpg), encrypt files and directories with `gpg`
 - [ranger-lame](https://github.com/madskjeldgaard/ranger-lame), for mp3 conversion
 - [ranger-mocp](https://github.com/Magicrafter13/ranger-mocp), [MoC](https://moc.daper.net/) audio player integration
