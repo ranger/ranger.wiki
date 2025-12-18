@@ -1166,7 +1166,7 @@ class cdf(Command):
         files_num = 0
         for dir_path, dir_names, file_names in os.walk(dir_):
             files_num += len(file_names)
-        self.fm.notify(f'\n\r{files_num} files is in {dir_}')
+        self.fm.notify(f'\n\r{files_num} files are in {dir_}')
 ```
 
 ## Ranger On WSL
