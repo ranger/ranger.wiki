@@ -1149,7 +1149,7 @@ class YankContentWl(Command):
 
 ## cdf: count files
 
-`cdf [path_to_dir]`
+`:cdf [path_to_dir]`
 
 Counts all files in the `path_to_dir` directory (and all subdirectories).
 
