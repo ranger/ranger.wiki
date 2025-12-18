@@ -1147,5 +1147,27 @@ class YankContentWl(Command):
             self.fm.notify("{} is not an image file or a text file".format(file.relative_path))
 ```
 
+## cdf: count files
+
+`cdf [path_to_dir]`
+
+Counts all files in the `path_to_dir` directory (and all subdirectories).
+
+The default `path_to_dir` is `.`.
+
+```python
+class cdf(Command):
+    def execute(self):
+        import os
+        if not self.arg(1):                                                
+            dir_ = str(self.fm.thisdir)
+        else:
+            dir_ = str(self.arg(1))
+        files_num = 0
+        for dir_path, dir_names, file_names in os.walk(dir_):
+            files_num += len(file_names)
+        self.fm.notify(f'\n\r{files_num} files is in {dir_}')
+```
+
 ## Ranger On WSL
 🚀[ranger-wsl](https://github.com/linusic/ranger-wsl): configuration,scripts and custom commands of Ranger in the WSL environment
