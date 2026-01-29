@@ -1116,36 +1116,56 @@ class YankContent(Command):
 ```python
 import os
 import subprocess
+import urllib.parse
 from ranger.api.commands import Command
 from ranger.container.file import File
 from ranger.ext.get_executables import get_executables
+
 class YankContentWl(Command):
-    def execute(self):
+    # Works with GIMP but not web browsers
+    def get_file(self):
         if "wl-copy" not in get_executables():
             self.fm.notify("wl-clipboard is not found.", bad=True)
-            return
+            raise RuntimeError()
 
         arg = self.rest(1)
         if arg:
             if not os.path.isfile(arg):
                 self.fm.notify("{} is not a file".format(arg))
-                return
+                raise RuntimeError()
             file = File(arg)
         else:
             file = self.fm.thisfile
             if not file.is_file:
                 self.fm.notify("{} is not a file".format(file.relative_path))
-                return
+                raise RuntimeError()
+        return file
+
+    def execute(self):
+        try:
+            file = self.get_file()
+        except RuntimeError:
+            return
+
         if file.image or file.mimetype.startswith('text'):
             with open(file.path, 'r') as f:
                 command = ['wl-copy']
                 if file.mimetype:
                     command.extend(['-t', file.mimetype])
-                else:
-                    self.fm.notify("Warning: No mime type found for {}, possible failure.")
-                subprocess.run(command, stdin=f, check=True,)
+                subprocess.run(command, stdin=f, check=True)
         else:
             self.fm.notify("{} is not an image file or a text file".format(file.relative_path))
+
+class YankUriWl(YankContentWl):
+    # Works with web browsers but not with GIMP
+    def execute(self):
+        try:
+            file = self.get_file()
+        except RuntimeError:
+            return
+
+        uri = "file://" + urllib.parse.quote(file.path)
+        subprocess.run(["wl-copy", "-t", "text/uri-list", uri], check=True)
 ```
 
 ## cdf: count files
