@@ -1136,13 +1136,14 @@ class YankContentWl(Command):
             if not file.is_file:
                 self.fm.notify("{} is not a file".format(file.relative_path))
                 return
-        if file.is_binary or file.image:
+        if file.image or file.mimetype.startswith('text'):
             with open(file.path, 'r') as f:
-                subprocess.run(
-                    ['wl-copy'],
-                    stdin=f,
-                    check=True,
-                )
+                command = ['wl-copy']
+                if file.mimetype:
+                    command.extend(['-t', file.mimetype])
+                else:
+                    self.fm.notify("Warning: No mime type found for {}, possible failure.")
+                subprocess.run(command, stdin=f, check=True,)
         else:
             self.fm.notify("{} is not an image file or a text file".format(file.relative_path))
 ```
