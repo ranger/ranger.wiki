@@ -1,5 +1,7 @@
 Here's a place for your custom plugins!
 
+⚠️ WARNING: Plugins have full access to your computer! Always verify the code of plugins before you run them. ⚠️
+
 Add the plugins to the directory `~/.config/ranger/plugins/`.
 
 - [feedranger](https://github.com/stefandtw/feedranger), feed reader using ranger as a UI
