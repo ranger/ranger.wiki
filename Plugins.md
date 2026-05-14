@@ -13,6 +13,7 @@ Add the plugins to the directory `~/.config/ranger/plugins/`.
 - [ranger-devicons2](https://github.com/cdump/ranger-devicons2), icons and types (like `ls -F`) in file list
 - [ranger-fzf-filter](https://github.com/MuXiu1997/ranger-fzf-filter), interactive real-time file filtering with [fzf](https://github.com/junegunn/fzf)
 - [ranger-fzf-marks](https://github.com/laggardkernel/ranger-fzf-marks), bookmark with fuzzy finder fzf
+- [fzf](https://codeberg.org/yuni/dotfiles/src/branch/master/config/ranger/plugins/fzf.py), find files with fzf
 - [ranger-gitplug](https://github.com/DogeTheBeast/ranger-gitplug), `git` command integration
 - [ranger-gpg](https://gitlab.com/Ragnyll/ranger-gpg), encrypt files and directories with `gpg`
 - [ranger-lame](https://github.com/madskjeldgaard/ranger-lame), for mp3 conversion
@@ -30,3 +31,4 @@ Add the plugins to the directory `~/.config/ranger/plugins/`.
 - [ranger-rclone-copy](https://github.com/einsiedlerspiel/ranger-rclone-copy), rclone integration
 - [findger](https://github.com/Bellavene/findger), plugin / script collection for macos Finder and mpv
 - [mount manager](https://github.com/SL-RU/mmtui?tab=readme-ov-file#ranger-file-manager), mount, umnount, CD to volumes or external drives
+- [scaffold](https://codeberg.org/yuni/dotfiles/src/branch/master/config/ranger/plugins/scaffold.py), important files/directories will always be listed at the top, and highlighted via colorscheme
