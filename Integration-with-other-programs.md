@@ -65,6 +65,12 @@ See also [[Visit frequently used directories|Custom Commands#visit-frequently-us
 
 It works across all shells, and supports ranger via the [ranger-zoxide](https://github.com/jchook/ranger-zoxide) plugin.
 
+## z
+
+Integeration with [Rupa z](https://github.com/rupa/z). 
+
+Plugin: [ranger-zjumper](https://github.com/ananthu-sk/ranger-zjumper).
+
 # Editors
 ## vim / neovim
 
